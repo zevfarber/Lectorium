@@ -85,3 +85,4 @@
 - 2026-12-26 · laxdaela-saga-068 · published · 68 units; drafted by one helper, reviewed by another in two passes against pp. 242–246; 61 new glossary forms; three LEXICON entries (ófarin, liðfæri, óðafári); the notes at 244.7 and 246.5 give the print’s reading; brekráð and um horn oss in QUESTIONS.md
 - 2026-12-26 · laxdaela-saga-069 · published · 70 units; drafted by one helper, reviewed by another in two passes against pp. 246–250; 55 new glossary forms; one LEXICON entry (mannfóli); no misprint corrected; 249.28 vin minn kept, with a note; óorðan and skinnstakkr in QUESTIONS.md
 - 2026-12-26 · laxdaela-saga-070 · published · 64 units, the end of the saga; drafted by one helper, reviewed by another in two passes against pp. 250–253; 65 new glossary forms; no LEXICON entry; the notes at 251.10 and 253.17 give the print’s reading; refði and the long hundred in QUESTIONS.md
+- 2026-12-26 · DONE · all 70 parts published; the run moves to the next work in its queue

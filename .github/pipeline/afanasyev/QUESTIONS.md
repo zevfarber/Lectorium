@@ -1002,3 +1002,11 @@
 - c-4: a thin stroke over «на него» in Afanasyev’s note of p. 227 is taken for a speck. c-6: «погоня» (p. 231) has a filled-in о that looks like е.
 - c-5: the note of p. 229 hangs in the print on the second «жеребца»; its headword in the source file is «Объѣздишь», the word before it, because «жеребца» also stands in the sentence before.
 - c-5: «Иванъ гостинный сынъ» stands three times without its hyphen (pp. 229, 230) and is kept so.
+
+## 2026-12-26 · volshebnoe-koltso-1 to -6: established
+- 5: «с̀кирду» (p. 272) has a clear grave over the с, where no accent can belong. Kept as printed, not corrected: it was probably meant for the и, but the word is also stressed on its end. The modern line needs an override (the rule would give «с́кирду»).
+- 2: «три зимы̀» (p. 264) is given with the grave accent; the stroke is thin and could be a speck. 4: «проклятаго» (p. 271) is given without a mark; the blot on its second а was read as a grave by one reader.
+- 1: «ѝзъ дому» (p. 264) is given as two words, as in the other tales; a tiny point at the line end could be a worn hyphen. «рублевъ, Мартынка» (p. 263) is corrected to a full stop through emend.json.
+- 2: «клубочакъ» for «клубочекъ» stands in Afanasyev’s own note (p. 265), not in the tale; kept in the source file, not in emend.json.
+- 2, 3, 6: «государство-въ подземельное царство» (p. 265), «не думалъ я-не гадалъ» (p. 268) and «рыба-и туда» (p. 275) have a hyphen where a dash is wanted; kept as printed.
+- 1: the note of p. 263 hangs in the print on the second «домой»; its headword in the source file is «повёзъ», the word before it, because «домой» also stands earlier.

@@ -6848,3 +6848,17 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Not checked in a source by the reviewer: that the Qurʾān does not name Japheth, and the length of a span, are from memory.
 - Advisory weighed: none. Nothing is skipped.
 - Nothing waits on the owner.
+
+## Night 654 (P1924L10–P1926L05, prepared 2026-12-26, unattended, extra run)
+- Drafted by one helper; reviewed once by a second, who translated the Arabic before reading the draft's English. A third helper published it: read the finished English once and ran the checks, but did not compare it with the pages or the Arabic again.
+- One misprint corrected: P1925L02 حريو > حرير (so in both copies).
+- P1925L21 جابرصا: taken as the city of Japheth, where Gharīb is staying; the name stands nowhere else in the archive as far as p. 1947, and P1928L22 has مدينة يافث again (noted). The legend of Jābarṣā and Jābalqā is told from general knowledge.
+- P1925L11–L12 قلل, قلة: 'mountain-tops'; they could be strongholds (noted). P1925L09 برقان: vowels ours (noted).
+- P1925L06 نودي: the spoken waddā (noted). P1925L17–L18: Barqān, who worships fire, curses the fire (noted).
+- P1924L13 مشيابين and P1925L06 قالواسمعا: two words printed as one, kept.
+- Changed in review: the note on Jābarṣā; nothing in the text.
+- Looked at by the reviewer: all the pages, half a page at a time; enlarged in both copies P1924L12–L13, P1925L02, L20–L22.
+- Qurʾān 24:41 and 38:37 were compared with the text of the verses.
+- Not checked in a source by the reviewer: Badakhshān as the source of the word balakhsh, from memory.
+- Advisory weighed: none. Nothing is skipped.
+- Nothing waits on the owner.

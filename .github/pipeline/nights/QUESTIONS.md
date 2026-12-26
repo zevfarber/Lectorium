@@ -6212,3 +6212,14 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Marks in our copy only, not written: a dot in P1868L07 الصمصام, a grey mark over the ن of P1875L13 لاسيرن, a grey stroke in P1871L16.
 - The signature at the foot of p. 1874 is not transcribed.
 - Nothing waits on the owner.
+
+## Night 616 (P1826L09–P1829L11, prepared 2026-12-26, unattended, extra run)
+- Drafted by one helper; reviewed once by the publisher, who translated the Arabic before reading the draft's English. No second review.
+- Misprints corrected (emend.json), all three the same in both copies: P1826L12 الخرح (الخرج), P1827L18 علي (على), P1828L10 يذه (يده). In the last the dot is small and touches the letter, but stands in both copies.
+- Changed in review: 'talisman' and 'charm' for raṣad (P1827L09), as in the nights before; one note that pointed to the wrong night; three more older glossary entries extended.
+- Looked at enlarged in both copies by the reviewer: P1826L11, L12, P1827L18, L23, P1828L06, L10, L14, L17. The other lines were not read again on the page by the reviewer.
+- Kept as printed and noted: P1828L06 تأخذ without an object; L14 تضيفنا against the dictionary sense; L15 وكانا اخوته; L16 ويمتنعوا; P1829L10 القصر for the house.
+- P1828L08, P1829L01 العشاء is read as supper, ʿashāʾ; ʿishāʾ, the night prayer, would also fit (noted). P1828L06 العقلة, a gag: the vowels are ours.
+- No dictionary was opened: the notes on qāʿa, abshir, zāwiya, ḥāra and the sea of Suez rest on general knowledge. The part label is ours.
+- Advisory weighed: none. Jūdar is gagged, bound and sold; nothing is skipped.
+- Nothing waits on the owner.

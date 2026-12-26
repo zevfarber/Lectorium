@@ -6292,3 +6292,15 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - The notes on Qurʾān 66:6, subḥa, mārid and ʿalā al-raʾs rest on general knowledge. The part label is ours.
 - Advisory weighed: none. Beatings only; nothing is skipped.
 - Nothing waits on the owner.
+
+## Night 622 (P1841L01–P1843L02, prepared 2026-12-26, unattended, extra run)
+- Drafted by one helper; reviewed once by the publisher, who translated the Arabic before reading the draft's English. No second review.
+- Four misprints corrected (emend.json), all seen enlarged in both copies: P1841L04 بخرج (يخرج), P1842L11 فنطرها (فنظرها), P1842L12 وايس (وليس), P1842L20 يريذ (يريد).
+- The two verse lines (P1841L11–L12) were compared with both copies enlarged, marks and all: they stand as printed. The metre, khafīf, was scanned by the reviewer; the printed vowel on the last letter of تلمني does not fit it and is kept.
+- P1841L15 امر الملك بالمسير weighed: read as Jūdar giving the king leave to go; the note gives the other reading.
+- P1842L22 سياقي and P1842L05 ادخل واخرج معه فى الكلام: the sense is taken from the story; the notes now say 'seems'.
+- Changed in review: those two notes; the note on the four words for love, which had claimed a rising order; three more older glossary entries extended.
+- Looked at by the reviewer: all the pages, half a page at a time; enlarged in both copies P1841L03, L04, L05, L06, L11, L12, L15, P1842L03, L04, L11, L12, L14, L20, L21.
+- No dictionary was opened: the notes on amān, sarāya, mahr and Āsiya rest on general knowledge. The part label is ours.
+- Advisory weighed: none. Jūdar falls in love at the sight of the king's daughter; no age is given and nothing sexual is described. Nothing is skipped.
+- Nothing waits on the owner.

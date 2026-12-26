@@ -1247,8 +1247,11 @@
    ],
    "file": "grettis-saga-065.json",
    "establish": true,
-   "status": "todo",
-   "after": "Þorbirni ǫngli."
+   "status": "established",
+   "after": "Þorbirni ǫngli.",
+   "name": "The head at Bjarg",
+   "closing": "frá honum komnir.",
+   "sha256": "771f892268fa911666614af24897fa59a88c18cefc01689bb18300ce57644379"
   },
   {
    "id": "grettis-saga-066",
@@ -1264,7 +1267,11 @@
    ],
    "file": "grettis-saga-066.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "name": "Revenge in Miklagarðr",
+   "closing": "á kveldit.",
+   "after": "frá honum komnir.",
+   "sha256": "2a4005d906b6523ac1c11308c9b08c4da23e59219cb797e616220ef19c19e62c"
   },
   {
    "id": "grettis-saga-067",
@@ -1279,7 +1286,11 @@
    ],
    "file": "grettis-saga-067.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "name": "The voice from the dungeon",
+   "closing": "enn mesti fullhugi í ǫllum framgǫngum.",
+   "after": "á kveldit.",
+   "sha256": "7da62b38a8314d19dd0d6b2120fc8aa412f5a818c2873163ee58d551b3ba0308"
   },
   {
    "id": "grettis-saga-068",
@@ -1294,7 +1305,11 @@
    ],
    "file": "grettis-saga-068.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "name": "Spes and her husband",
+   "closing": "gerðu ráð sín.",
+   "after": "enn mesti fullhugi í ǫllum framgǫngum.",
+   "sha256": "de13e2eb67468fcddd6f953e87f9e9a6b0eff4c66db3e2c171ec3d18443933c3"
   },
   {
    "id": "grettis-saga-069",
@@ -1309,7 +1324,11 @@
    ],
    "file": "grettis-saga-069.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "name": "The oath",
+   "closing": "enga rétting þessa máls.",
+   "after": "gerðu ráð sín.",
+   "sha256": "3a73b679eb0efc2a90db4d07378ec9b32334444b0086ce2fb22139e557f0909d"
   },
   {
    "id": "grettis-saga-070",
@@ -1327,7 +1346,11 @@
    ],
    "file": "grettis-saga-070.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "name": "The end of Þorsteinn and Spes",
+   "closing": "sǫgu Grettis Ásmundarsonar.",
+   "after": "enga rétting þessa máls.",
+   "sha256": "5a11e98bf8a4a102ad4659292b8988dce04238bb76c0bdf3bc8f14c25dec3983"
   }
  ]
 }

@@ -68,9 +68,9 @@
 | grettis-saga-062 | The root from the sea | chapters 79–80, pp. 274–278 | established |
 | grettis-saga-063 | A ship from Haganes | chapter 81, pp. 278–281 | established |
 | grettis-saga-064 | The last fight on Drangey | chapter 82, pp. 281–287 | established |
-| grettis-saga-065 |  | chapters 83–84, pp. 287–293 | todo |
-| grettis-saga-066 |  | chapters 85–86, pp. 293–297 | todo |
-| grettis-saga-067 |  | chapter 87, pp. 297–300 | todo |
-| grettis-saga-068 |  | chapter 88, pp. 300–306 | todo |
-| grettis-saga-069 |  | chapter 89, pp. 306–310 | todo |
-| grettis-saga-070 |  | chapters 90–93, pp. 310–315 | todo |
+| grettis-saga-065 | The head at Bjarg | chapters 83–84, pp. 287–293 | established |
+| grettis-saga-066 | Revenge in Miklagarðr | chapters 85–86, pp. 293–297 | established |
+| grettis-saga-067 | The voice from the dungeon | chapter 87, pp. 297–300 | established |
+| grettis-saga-068 | Spes and her husband | chapter 88, pp. 300–306 | established |
+| grettis-saga-069 | The oath | chapter 89, pp. 306–310 | established |
+| grettis-saga-070 | The end of Þorsteinn and Spes | chapters 90–93, pp. 310–315 | established |

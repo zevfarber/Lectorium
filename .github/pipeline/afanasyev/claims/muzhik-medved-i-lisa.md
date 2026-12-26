@@ -1,0 +1,1 @@
+2026-12-26 18:26 UTC · establishing (settler)

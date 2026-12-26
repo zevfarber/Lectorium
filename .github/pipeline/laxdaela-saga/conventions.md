@@ -184,6 +184,8 @@ Record: `../text-sources.json`.
 | Þorbjarnarson | Þorbjǫrn's-son (`l`); Þorbjarnarson (`i`) |
 | Vestfirðingar | Westfirthers (`l`); the men of the West Quarter (`i`) |
 | England (farm) | England (left; the note explains) |
+| Óláfr enn helgi (king) | Óláfr the-holy (`l`); King Óláfr the Saint (`i`) |
+| Gellir Þorkelsson | Gellir (a name here, not a nickname) |
 | Hǫlluslappi | Halla's-lout (`l`); that lout of Halla's (`i`) |
 | Vatnsfirðingabúð, Borðeyrr | the Vatnsfirðingar's booth; Borðeyrr (left) |
 | Gunnarr Þiðrandabani | Gunnarr Þiðrandi's-slayer (`l`); Gunnarr, the slayer of Þiðrandi (`i`) |
@@ -476,6 +478,11 @@ Place names stand in the Norse nominative in `l` and `i` (Raumsdalr, Sunnmœrr, 
 | spásaga | prophecy | prophecy |
 | kǫld ráð | cold counsels | cold counsels (note: hostile) |
 | sitja upp til stafa | sit up to the-posts | sit leaning against the posts |
+| málamaðr | suit-man | man taken up with lawsuits |
+| hafa allt fyrir | have all before | be the better in everything |
+| mágr (stepfather, stepson) | in-law | stepfather, stepson |
+| flutningsmaðr | pleading-man | one who speaks for (another) |
+| ganga með (+ dat., of a woman) | go with | marry |
 | hattkíla | hood | hood (note: found only here, uncertain) |
 | boðinn ok búinn | offered and ready | ready and willing |
 | teinært skip | ten-oared ship | ten-oared boat |

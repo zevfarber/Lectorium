@@ -409,6 +409,15 @@ Place names stand in the Norse nominative in `l` and `i` (Upplǫnd, Rogaland, H�
 | gagnsǫk | counter-suit | counter-charge |
 | Sandr, Grettisþúfa, Reykjastrǫnd | left, in the nominative (the note explains) |
 | forneskjumaðr | man-of-the-old-lore | man who practises the old craft |
+| Miklagarðr (note: Mikligarðr) | Miklagarðr | Miklagarðr (note once: Constantinople) |
+| Væringjar | the-Varangians | the Varangians |
+| Norðmenn | Northmen | Northmen |
+| ganga á mála | go on pay | take service for pay |
+| Mikael katalak | Mikael Katalak (left; the note gives its sense, ‘money-changer’) |
+| Grettisnautr | Grettisnautr (a short sword; left, the note explains) |
+| vápnaþing | weapon-assembly | inspection of weapons |
+| gjaldkeri, ráðsmenn (of a town) | bailiff, councilmen | bailiff, councilmen |
+| dybliza | dungeon | dungeon |
 | Gǫnguskarðsóss, Hæringshlaup | left, in the nominative (the note explains) |
 | Steinn mjǫksiglandi | Steinn Much-Sailing |
 | Þórir haustmyrkr | Þórir Autumn-Dark |

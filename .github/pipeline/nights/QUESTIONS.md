@@ -7495,3 +7495,11 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - شهرزاد runs over P2028L15 and the next line; so does the و at the end of P2033L12 and of P2034L17.
 - The running heads, catchwords and signature marks are not transcribed. Dalila the Crafty goes on; Night 702 is still open at P2035L23.
 - Nothing waits on the owner.
+
+## Night 696 (P2018L10–P2021L03, prepared 2026-12-26, unattended, extra run)
+- Drafted by one helper; reviewed once by a second, who translated the Arabic before reading the draft's English. Published by a third on 2026-12-26, who ran the checks and read the finished English once, without the page images.
+- The tale of Isḥāq and the blind man ends (P2020L16); a new tale begins under the heading P2020L17. Title from the tale the night opens with; the new tale is named from the page heading.
+- Misprints corrected (emend.json, 3 entries), seen in both copies: P2019L12 اسمغ (اسمع), P2020L12 صعدا م (صعد ام).
+- **Weighed under §0a and kept: P2018L11–L21, P2020L02–L09.** Love-play between Isḥāq and the girl in one sentence, repeated in two verses; no intercourse is told. No age is given; she is a trained singer who comes alone, drinks wine and gives the orders, and nothing suggests a child. No advisory.
+- Doubtful, noted: P2018L18 بمسخنة; P2019L17 who speaks; P2020L10 وانهض (damaged in both copies; وامض possible); P2020L08 المكببا; P2020L13 انصرفت; P2020L18 whether Ibrāhīm al-Mawṣilī is meant.
+- Nothing left out. Nothing waits on the owner.

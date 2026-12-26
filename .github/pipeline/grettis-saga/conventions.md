@@ -427,6 +427,9 @@ Place names stand in the Norse nominative in `l` and `i` (Upplǫnd, Rogaland, H�
 | undanfœrsla, fœraz undan | clearing, bring-oneself from-under | clear oneself (of a charge) |
 | byskup, biskup | bishop | bishop |
 | eiðakona | oath-woman | woman to swear with one |
+| stafkarl | beggar | beggar |
+| veisa, fen, díki (one place) | swamp-pool, mire, ditch | muddy pool, mire, pool |
+| eiðstafr | oath-wording | wording of an oath |
 | Gǫnguskarðsóss, Hæringshlaup | left, in the nominative (the note explains) |
 | Steinn mjǫksiglandi | Steinn Much-Sailing |
 | Þórir haustmyrkr | Þórir Autumn-Dark |

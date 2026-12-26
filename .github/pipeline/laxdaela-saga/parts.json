@@ -1007,8 +1007,11 @@
    ],
    "file": "laxdaela-saga-053.json",
    "establish": true,
-   "status": "todo",
-   "after": "ríða þeir inn í Dali ok fyrst heim í Tungu."
+   "status": "established",
+   "after": "ríða þeir inn í Dali ok fyrst heim í Tungu.",
+   "name": "Ten men ride south",
+   "closing": "ok svá gera þeir, dveljaz þar um hríð.",
+   "sha256": "ab7b2bc070bf00681de2a5f8980770cb76fcf263af6cbb7babd2f41bfef3f1bf"
   },
   {
    "id": "laxdaela-saga-054",
@@ -1023,13 +1026,17 @@
    ],
    "file": "laxdaela-saga-054.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "name": "The shepherd's report",
+   "closing": "at hans skal eigi á bak at leita.",
+   "after": "ok svá gera þeir, dveljaz þar um hríð.",
+   "sha256": "356ed10a6a8d4cde328861b581f4710a5e667c6146f3e4600a532e55cc2bebd4"
   },
   {
    "id": "laxdaela-saga-055",
    "seq": 55,
-   "pages": "194–197",
-   "cite": "chapter 64, pp. 194–197",
+   "pages": "194–196",
+   "cite": "chapter 64, pp. 194–196",
    "words": 858,
    "starts": "at the start of chapter 64 on p. 194",
    "ends": "at the end of chapter 64, just before chapter 65 on p. 197",
@@ -1038,7 +1045,11 @@
    ],
    "file": "laxdaela-saga-055.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "name": "The attack on the shieling",
+   "closing": "sá var at fóstri á Englandi í Reykjardal enum syðra.",
+   "after": "at hans skal eigi á bak at leita.",
+   "sha256": "58b5440f90d7f63108aba5129012a0770632de94ffcf7e99f558691bec175a2a"
   },
   {
    "id": "laxdaela-saga-056",
@@ -1054,7 +1065,11 @@
    ],
    "file": "laxdaela-saga-056.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "name": "What was promised",
+   "closing": "at hvárki var fœrt áðr né síðan.",
+   "after": "sá var at fóstri á Englandi í Reykjardal enum syðra.",
+   "sha256": "7b7fc36329db7c49908697c9d4f2bd30d4ad38ac8b7d2fcf580d1943e76f7141"
   },
   {
    "id": "laxdaela-saga-057",
@@ -1070,7 +1085,11 @@
    ],
    "file": "laxdaela-saga-057.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "name": "The blue cloak",
+   "closing": "en boðsmenn Guðrúnar enn óœðra bekk.",
+   "after": "at hvárki var fœrt áðr né síðan.",
+   "sha256": "3d684ba37a0ab7289b88054307d12758a65d273293e707aeaf34b6b35fe907d6"
   },
   {
    "id": "laxdaela-saga-058",
@@ -1085,7 +1104,11 @@
    ],
    "file": "laxdaela-saga-058.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "name": "The guest in the hat",
+   "closing": "ok et mesta mikilmenni ok góðr drengr.",
+   "after": "en boðsmenn Guðrúnar enn óœðra bekk.",
+   "sha256": "0cd1a08b8344b02b451cd5ec0dbeca3863c9565f6f0ac3038549f28f2118ba16"
   },
   {
    "id": "laxdaela-saga-059",
@@ -1100,7 +1123,8 @@
    ],
    "file": "laxdaela-saga-059.json",
    "establish": true,
-   "status": "todo"
+   "status": "todo",
+   "after": "ok et mesta mikilmenni ok góðr drengr."
   },
   {
    "id": "laxdaela-saga-060",

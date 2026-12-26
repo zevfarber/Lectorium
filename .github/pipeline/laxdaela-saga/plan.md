@@ -56,12 +56,12 @@
 | laxdaela-saga-050 | Grímr the outlaw | chapter 58, pp. 176–178 | established |
 | laxdaela-saga-051 | The meeting at Hǫfði | chapter 59, pp. 179–182 | established |
 | laxdaela-saga-052 | The leek garden | chapter 60, pp. 182–184 | established |
-| laxdaela-saga-053 |  | chapters 61–62, pp. 185–189 | todo |
-| laxdaela-saga-054 |  | chapter 63, pp. 189–194 | todo |
-| laxdaela-saga-055 |  | chapter 64, pp. 194–197 | todo |
-| laxdaela-saga-056 |  | chapters 65–66, pp. 197–200 | todo |
-| laxdaela-saga-057 |  | chapters 67–68, pp. 200–205 | todo |
-| laxdaela-saga-058 |  | chapter 69, pp. 205–208 | todo |
+| laxdaela-saga-053 | Ten men ride south | chapters 61–62, pp. 185–189 | established |
+| laxdaela-saga-054 | The shepherd's report | chapter 63, pp. 189–194 | established |
+| laxdaela-saga-055 | The attack on the shieling | chapter 64, pp. 194–196 | established |
+| laxdaela-saga-056 | What was promised | chapters 65–66, pp. 197–200 | established |
+| laxdaela-saga-057 | The blue cloak | chapters 67–68, pp. 200–205 | established |
+| laxdaela-saga-058 | The guest in the hat | chapter 69, pp. 205–208 | established |
 | laxdaela-saga-059 |  | chapter 70, pp. 208–211 | todo |
 | laxdaela-saga-060 |  | chapters 71–72, pp. 211–215 | todo |
 | laxdaela-saga-061 |  | chapter 73, pp. 215–218 | todo |

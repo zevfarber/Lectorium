@@ -2,7 +2,7 @@
 
 Generated from the repository by `.github/scripts/build_status.py` on every change to the library or a production folder. **This file is the status. Do not report status from notes, old plans, memory or scheduled-task prompts; read this file (or re-run the script).**
 
-_Last changed: 2026-12-26 19:52 UTC_
+_Last changed: 2026-12-26 19:56 UTC_
 
 Counting rule: a work is finished when its production folder has a `DONE` file, or when it has no production folder at all. Parts listed under "set aside" are in the work's `BLOCKED` file and wait for a decision; the queue moves past them.
 
@@ -31,7 +31,7 @@ Counting rule: a work is finished when its production folder has a `DONE` file, 
 - **The Story of an Orphan (Navajo)** (`orphan-story`) — FINISHED: 5 of 5 parts published
 - **Kalīla and Dimna** (`kalila`) — FINISHED: 58 of 58 parts published
 - **The Táin (The Cattle Raid of Cúailnge)** (`tain`) — FINISHED: 69 of 69 parts published
-- **Njáls saga** (`njals-saga`) — WORKING NOW: 89 of 104 parts published
+- **Njáls saga** (`njals-saga`) — WORKING NOW: 90 of 104 parts published
 - **The Poetic Edda** (`poetic-edda`) — FINISHED: 30 of 30 parts published
 - **The Prose Edda** (`prose-edda`) — FINISHED: 47 of 47 parts published
 - **Egils saga** (`egils-saga`) — waiting in line: 36 of 59 parts published
@@ -51,18 +51,18 @@ Counting rule: a work is finished when its production folder has a `DONE` file, 
 - **The Kalpasūtra** (`kalpasutra`) — FINISHED: 32 of 32 parts published
 - **Chunhyang (The Song of the Faithful Wife Chunhyang)** (`chunhyang`) — ON HOLD, source record (see below): 17 of 43 parts published
 - **Afanasyev’s Russian Fairy Tales** (`afanasyev`) — WORKING NOW: 179 of 406 parts published
-- **The Rāmāyaṇa of Vālmīki** (`ramayana`) — waiting in line: 254 of 648 parts published
+- **The Rāmāyaṇa of Vālmīki** (`ramayana`) — waiting in line: 256 of 648 parts published
 
 ## Run 4 (`queue-run4.txt`)
 
 - **The Song of the Cid** (`cid`) — FINISHED: 51 of 51 parts published
 - **The Book of Arda Viraf (Ardā Wirāz Nāmag)** (`arda-wiraz`) — FINISHED: 29 of 29 parts published
 - **The Dhammapada** (`dhammapada`) — FINISHED: 27 of 27 parts published
-- **The Śiva Purāṇa** (`shiva-purana`) — WORKING NOW: 163 of 464 parts published
+- **The Śiva Purāṇa** (`shiva-purana`) — WORKING NOW: 164 of 464 parts published
 
 ## The Nights run
 
-- **The Thousand and One Nights** — in progress: 656 nights published. Last log line: 2026-12-26T19:50Z (unattended, extra run) · Night 657 (P1930L16–P1932L16) · 36 units · nothing skipped · 481 words · check_slice + validate_night PASS · drafted
+- **The Thousand and One Nights** — in progress: 658 nights published. Last log line: 2026-12-26T19:54Z (unattended, extra run) · Night 659 (P1935L01–P1937L08) · 39 units, no verse · P1935L15–L16 SKIPPED under §0a (wedding night of a girl of seve
 
 ## Not on any queue, not finished
 

@@ -6904,3 +6904,16 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - From memory only: Qurʾān 21:15; Mount Qāf ringing the earth.
 - Advisory weighed: none; an ordinary battle. Nothing is skipped.
 - Nothing waits on the owner.
+
+## Night 658 (P1932L17–P1934L23, prepared 2026-12-26, unattended, extra run)
+- Drafted by one helper; reviewed once by a second, who translated the Arabic before reading the draft's English. A third helper published it: read the finished English once and ran the checks, but did not compare it with the pages or the Arabic again.
+- Two misprints corrected: P1933L12 با > يا; P1933L14 الصباج > الصباح.
+- P1934L11 ولوّح القحوف: the shadda is printed and the word is plain in both copies; ‘sent skulls flying’ is a guess (noted). The phrase stands nowhere else in the archive so far.
+- P1934L16 وشاذروان مفرش بالحرير, a cascade ‘spread with silk’: the English takes the silk of the floor around, a guess (noted).
+- P1933L11 كلامه: singular, though several marids speak (noted). P1933L17 ابو الجن: taken with Bāriq (noted); the vowels of Bāriq and Fāqiʿ are ours.
+- P1934L12 ونزل مختضبا: taken as Barqān falling. P1934L06 يا لَدين: the fatḥa is printed; a cry for help (noted).
+- Changed in review: khaṭafū for khaṭifū, as in the published nights; the English of two sentences (‘got the better of Barqān’; ‘a fountain basin and a cascade’, as in Night 288), with one note and one gloss; two glossary extensions.
+- Looked at by the reviewer: all the pages, half a page at a time; enlarged in both copies P1933L12, L14, P1934L11, L16.
+- From memory only: Qurʾān 71:26; the Greatest Name; Mount Qāf ringing the earth.
+- Advisory weighed: none; a night battle, and a girl admired. Nothing is skipped.
+- Nothing waits on the owner.

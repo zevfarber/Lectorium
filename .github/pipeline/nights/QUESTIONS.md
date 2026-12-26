@@ -7309,3 +7309,15 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Looked at by the reviewer: all the pages, half a page at a time; both verses and some lines of prose beside the Toronto copy.
 - From memory only: Yūnus as a singer of Medina; Hishām's dates; al-Walīd ibn Yazīd; al-Ramla founded by Sulaymān; nabīdh.
 - Nothing waits on the owner.
+
+## Night 685 (P1990L10–P1992L06, prepared 2026-12-26, unattended, extra run)
+- Drafted by one helper; reviewed once by a second, who translated the Arabic before reading the draft's English. A third helper published it: read the finished English once and ran the checks, but did not compare it with the pages or the Arabic again.
+- The tale of Yūnus the Scribe ends in it and the tale of Hārūn al-Rashīd and the girls begins (P1991L17). Title from the page heading of pp. 380–381.
+- Misprints corrected (emend.json, 2), seen in both copies: P1992L05 ملاحهتا (ملاحتها), وفصاحهتا (وفصاحتها).
+- P1990L16–L21: Yūnus is 'I' and 'he' by turns, as in Night 684; kept and noted.
+- P1991L19 واذا لهو: the l- is odd and may be a slip for هو; the same in both copies, kept, noted.
+- P1991L12 ما بقيت: read baqītu, 'as long as I live'; baqīta, 'as long as you live', is possible.
+- Verse as printed: P1991L02 طُرًا without its shadda, L04 فَاَعْطِفْ, L05 حَلَالِيْ (ḥalā lī) and سَهْرُ; all noted.
+- Looked at by the reviewer: all the pages, half a page at a time; the ten verse lines enlarged; four lines beside the Toronto copy.
+- From memory only: Yūnus al-Kātib a singer of the eighth century; al-Walīd ibn Yazīd caliph in 743, killed in 744.
+- Nothing waits on the owner.

@@ -920,3 +920,4 @@
 - tsar-devitsa-v8-2: «по вѣкъ» (p. 152) has a blot between the words which could cover a hyphen; given without one.
 - tsar-devitsa-v8-2: «какъ ударялись» (p. 154) is read with я, against «ударились» higher on the page; kept, no misprint.
 - bayka-o-shchuke-zubastoy: the mark on «стало» (p. 30) is taken for a speck, not an accent.
+- tri-tsarstva-v1 (2026-12-26, published): «русскую» (p. 46) is given without an accent, as the settler read it after enlarging it twice; at 220 dpi the stroke could pass for an acute (ру́сскую), as one of the two readers had it. The sense and the stress are the same either way.

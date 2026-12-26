@@ -7143,3 +7143,13 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Changed in review: one line of English.
 - From memory only: the dirham as about three grams; Zaʿāziʿ as violent winds; khamada of a fire.
 - Nothing waits on the owner.
+
+## Night 672 (P1961L03–P1962L12, prepared 2026-12-26, unattended, extra run)
+- Drafted by one helper; reviewed once by a second, who translated the Arabic before reading the draft's English. A third helper published it: read the finished English once and ran the checks, but did not compare it with the pages or the Arabic again. Nothing is skipped; no advisory (nothing to weigh under §0a).
+- **P1961L05, L06, L18 رومس: read rūmas, 'raft'. A guess from the context** (wood tied with ropes, pushed into the current with a man on it). The letters are plain (L05 and L18 seen in both copies, L06 in ours). The word is nowhere else in the archive so far, and no dictionary was at hand. The link with ramath, the usual word, is a guess too; both are noted as such.
+- P1962L05, L11 الكرج: read al-Kurj, the Georgians; the print has no vowels (noted). Nights 673 and after have the name again (P1962L15, P1965L08, P1970L17): keep it the same there.
+- Misprints corrected (emend.json, 3), seen in both copies: P1961L13 لبساتينية (البساتينية), P1961L21 قلعب (تلعب; the first letter is small, so the note says 'seems to have'), P1962L11 الضباح (الصباح).
+- P1961L08 تخته: 'his couch'; 'his throne' is possible (noted). P1962L03 تردّلي: read as a passive, turadda lī (noted). P1961L14 رايناه: printed without hamza, kept.
+- Changed in review: two lines of English, one note, one gloss reworded, one extension taken out.
+- From memory only: Qurʾān 22:14 and 36:82; minqāsh as a tool; the Georgians as Christians; the Oxus running into the Aral; markab as masculine; ramath.
+- Nothing waits on the owner.

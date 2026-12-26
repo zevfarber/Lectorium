@@ -6821,3 +6821,16 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Qurʾān 6:103, 21:68–69 and 39:4 were compared with the text of the verses by the reviewer; 2:20, 2:60 and 35:20–21 by the drafter.
 - Advisory weighed: none; two men are threatened with burning and come to no harm. Nothing is skipped.
 - Nothing waits on the owner.
+
+## Night 652 (P1920L11–P1922L09, prepared 2026-12-26, unattended, extra run)
+- Drafted by one helper; reviewed once by a second, who translated the Arabic before reading the draft's English, except the first eleven units (to P1921L04), whose English was seen first by mistake. A third helper published it: read the finished English once and ran the checks, but did not compare it with the pages or the Arabic again.
+- One misprint corrected: P1921L16 واعطاة > واعطاه (the dots are in both copies).
+- P1921L02 الكيلجان: the vowels, al-Kaylajān, are a guess (noted). The other marid has the same name as al-Juland's son, al-Qūrajān (noted).
+- P1920L18 غريب after ان, without the final alif: kept (noted). P1920L14 ورأسهما, singular for two heads: kept (noted).
+- P1922L02 سرادقهم: both copies have a small upright mark after the د, which is no letter; left out.
+- P1922L04 خطفوا is pointed khaṭafū: the review had made it khaṭifū; put back at publishing (text, romanization, glossary), khaṭafa being the form nearly all the published nights have (642, 646 and 647 among them). Both are Arabic.
+- P1921L22: the subject of لقصمه is taken as the man; it could be the sword.
+- Changed in review: one word of the literal line.
+- Looked at by the reviewer: all the pages, half a page at a time; enlarged in both copies P1921L16, P1922L02–L03.
+- Advisory weighed: none; an ordinary battle. Nothing is skipped.
+- Nothing waits on the owner.

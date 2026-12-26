@@ -15,3 +15,6 @@ Two independent readings of the whole chapter on the strongest model, 2026-12-26
 - The speaker line ब्रह्मोवाच stands before v. 1 and again before v. 22, where Brahmā goes on speaking.
 
 No footnotes on this chapter. A reader has underlined some words and added marks by hand.
+
+## Drafter's comparison (2026-12-26)
+The drafter compared the whole text once more with n0483 to n0485 on enlarged strips, with closer crops of v. 6 प्राप्तावांश्च, v. 17 क्रियतास्मैवच्छलं and v. 39 शोभनां: no difference. The closing line on n0485 (समाप्तोयं … ॐ नमः शिवाय ॥) was read again and stands as the second reader has it.

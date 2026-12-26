@@ -94,8 +94,8 @@
 | njals-saga-088 | Eyjólfr challenges the jury | chapter 142 (part 2 of 3), pp. 353–356 | published |
 | njals-saga-089 | Mǫrðr completes his case | chapter 142 (part 3 of 3), pp. 356–359 | published |
 | njals-saga-090 | Eyjólfr’s defence | chapter 143, pp. 359–361 | published |
-| njals-saga-091 |  | chapter 144 (part 1 of 2), pp. 361–365 | todo |
-| njals-saga-092 |  | chapter 144 (part 2 of 2), pp. 365–368 | todo |
+| njals-saga-091 | Summons to the Fifth Court | chapter 144 (part 1 of 2), pp. 361–365 | established |
+| njals-saga-092 |  | chapter 144 (part 2 of 2), pp. 366–368 | todo |
 | njals-saga-093 |  | chapter 145 (part 1 of 2), pp. 368–374 | todo |
 | njals-saga-094 |  | chapter 145 (part 2 of 2), pp. 374–379 | todo |
 | njals-saga-095 |  | chapter 146, pp. 379–384 | todo |

@@ -325,6 +325,11 @@ Place names stand in the Norse nominative in `l` and `i` (Upplǫnd, Rogaland, H�
 | skáli (Grettir's on the heath) | hall | hut |
 | sitja um (+ acc.) | sit about | lie in wait for |
 | dáðleysi | villainy | villainy |
+| Breiðafjarðardalir, Mýrar | left, in the nominative (the note explains) |
+| heiðar enar neðri | the-heaths the lower | the lower heaths |
+| hamraskarð | crag-gap | gap in the crags |
+| flokkr (a poem) | flokkr | poem (note: without a refrain) |
+| Keldhverfingar | the-Keldhverfingar | the men of Kelduhverfi |
 | Vestfirðir (narrower sense) | left, in the nominative (the note says which) |
 | Áss (in Vatnsdalr) | left, in the nominative (the note explains) |
 | krókaspjót | hooked-spear | hooked spear |

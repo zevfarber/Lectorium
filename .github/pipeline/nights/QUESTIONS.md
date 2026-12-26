@@ -6104,3 +6104,12 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - The story title stays that of the King and His Son, which ends in this night; the tale of Jūdar begins under وبلغني ايضا on p. 194. From Night 607 the title should be that of the new tale (page heading: حكاية التاجر اسمه عمر واولاده).
 - No dictionary was opened. The part label is ours. No advisory: nothing is skipped.
 - Nothing waits on the owner.
+
+## Night 607 (P1804L01–P1805L22, prepared 2026-12-26, unattended)
+- Drafted by the publisher; reviewed once by an independent helper, whose 11 points were all applied.
+- No misprints found in the text; pp. 195–196 of our scan were looked at.
+- The story title is now that of the new tale, after the page heading of pp. 195–196, حكاية جودر ابن التاجر عمر مع اخويهما. The heading's اخويهما ('the brothers of the two of them') is read اخويه, 'his two brothers'. Later nights of the tale should keep this title and the label 'Jūdar and His Brothers'.
+- Not certain, kept as printed and noted: P1804L21 يرزقني يرزقك, two verbs with nothing to join them, where a word may have dropped out; P1805L04 البحر, read 'the river' (the Nile), though 'the sea' is possible. P1805L01 لِانْتِقِام keeps the print's kasra under the qāf.
+- P1805L10 رؤف is pointed as the short form raʾuf; raʾūf written with one wāw is possible (noted).
+- No dictionary was opened: the notes on ʿaysh, on baḥr for the Nile, on hataka and on awḥasha rest on general knowledge. The part label is ours. No advisory: nothing is skipped.
+- Nothing waits on the owner.

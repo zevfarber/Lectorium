@@ -837,6 +837,7 @@ repository is the state, never this table. Run it rather than trusting what is w
 | Night 604 | P1797L13–P1799L19 | published 2026-12-25 (unattended), 51 sense units (no verse), drafted by the publisher + 1 independent review (13 points, all applied); +58 glossary entries, 47 extended, 1 corrected; emend 2. The Sandalwood Merchant ends |
 | Night 605 | P1799L20–P1801L20 | published 2026-12-26 (unattended), 49 sense units (no verse), drafted by the publisher + 1 independent review (8 points, all applied); +52 glossary entries, 25 extended; no misprints. The Libertine and the Child of Three; The Purse and the Garden-Keeper begins |
 | Night 606 | P1801L21–P1803L21 | published 2026-12-26 (unattended), 52 sense units (no verse; 2 headings), drafted by the publisher + 1 independent review (10 points, all applied); +48 glossary entries, 40 extended; 3 emends (اها→لها, المك→الملك, الصباج→الصباح). The Purse and the Garden-Keeper ends; The King and His Son ends / Jūdar and His Brothers begins |
+| Night 607 | P1804L01–P1805L22 | published 2026-12-26 (unattended), 46 sense units (1 verse block, copied as printed), drafted by the publisher + 1 independent review (11 points, all applied); +95 glossary entries, 31 extended; no emends. Jūdar and His Brothers, continued |
 
 A night runs 84–224 archived lines (about 5½ printed pages), so eight transcribed pages yield
 roughly one and a half nights. Eight units are waiting as of 2026-09-18, so the next several

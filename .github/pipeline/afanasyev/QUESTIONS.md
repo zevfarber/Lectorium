@@ -921,3 +921,6 @@
 - tsar-devitsa-v8-2: «какъ ударялись» (p. 154) is read with я, against «ударились» higher on the page; kept, no misprint.
 - bayka-o-shchuke-zubastoy: the mark on «стало» (p. 30) is taken for a speck, not an accent.
 - tri-tsarstva-v1 (2026-12-26, published): «русскую» (p. 46) is given without an accent, as the settler read it after enlarging it twice; at 220 dpi the stroke could pass for an acute (ру́сскую), as one of the two readers had it. The sense and the stress are the same either way.
+- po-shchuchyemu-velenyu: «по̀мѣряйся» (p. 231) has a stroke over the first о much thinner than the other accents of the page; given as an accent, probable only (the usual stress is помѣ́ряйся).
+- letuchiy-korabl-1: «кугь соломы» (p. 140): the letter is filled with ink; read as г, a misprint for «куль», against a reader who took it for a damaged л. The corrected text is the same either way.
+- molozhavye-yabloki-i-zhivaya-voda-a: «нриставилъ» (p. 45) is read with н, a misprint for «приставилъ»; a п filled with ink cannot be quite excluded. The corrected text is the same either way.

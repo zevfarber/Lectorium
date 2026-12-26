@@ -6739,3 +6739,15 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Not checked in a source by the reviewer: the Qurʾān echoes (8:42, 44; 111:4), from memory only; the crow of parting.
 - Advisory weighed: none; Saʿdān says in half a line that he roasted and ate the prince. Nothing is skipped.
 - Nothing waits on the owner.
+
+## Night 648 (P1910L20–P1913L07, prepared 2026-12-26, unattended, extra run)
+- Drafted by one helper; reviewed once by a second, who translated the Arabic before reading the draft's English. A third helper published it: read the finished English once and ran the checks, but did not compare it with the pages or the Arabic again.
+- Three misprints corrected: P1910L22 وقيلوا > وقبلوا; P1911L07 الاشراو > الاشرار; P1912L21 مائ > مائة. All plain in both copies.
+- P1913L02 فاعمل السيف: read as a passive, fa-uʿmila, 'the sword was set to work' (the draft had fa-aʿmala, 'did its work'); elsewhere men 'set the sword to work' (P1904L02, P497L02). The vowels are ours (noted).
+- P1912L13 القراح: al-qirāḥ, 'full-grown' horses, as a plural of qāriḥ; form and vowels a guess (noted). Plain in both copies; found nowhere else in the archive. Print kept.
+- P1913L04 العنان: al-ʿanān, 'the clouds'. P1912L14–L16: 'until the earth quaked' stands twice; kept (noted).
+- Changed in review: that one word in the pointing, the word-for-word, the English and its note; two new glossary entries changed.
+- Looked at by the reviewer: all the pages, half a page at a time; enlarged in both copies P1910L21–L22, P1911L07, L17–L18, P1912L13, L15, L20–L21, P1913L02, L04.
+- Not checked in a source by the reviewer: the Qurʾān echoes (20:47, 6:103, 39:5, 3:21, 55:19), from memory only; aslim taslam, Hūd and Ṣāliḥ, the age of a qāriḥ.
+- Advisory weighed: none; an ordinary battle. Nothing is skipped.
+- Nothing waits on the owner.

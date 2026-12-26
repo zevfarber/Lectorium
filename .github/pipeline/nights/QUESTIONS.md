@@ -6131,3 +6131,12 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - The page headings of pp. 200–201 name the second Maghribi عبد الاحد and the third عبد الصمد. The text of this night does not name them, so neither does the story.
 - No dictionary was opened: the notes on sāgha, on fī dāhiya, on al-ʿāqiba lak and on taʿīshu raʾsuka rest on general knowledge. The part label is ours. No advisory: nothing is skipped.
 - Nothing waits on the owner.
+
+## Night 610 (P1811L01–P1812L14, prepared 2026-12-26, unattended)
+- Drafted by the publisher; reviewed once by an independent helper: 17 points, 16 applied; the other asked for no change.
+- Misprint corrected (emend.json, 1): P1811L02 جوذرا (جودرا), seen in our scan.
+- Kept as printed and noted: P1811L03 الذين, with one lām, read as the dual alladhayn because of غرقا.
+- Not certain: P1811L15 الكهين الابطن, pointed al-Kahīn al-Abṭan (noted); P1811L17 الشمردل, pointed al-Shamardal (noted); P1811L07 والعفاريت, read as a nominative, 'and the ifrits', though a genitive, 'the marids of the jinn and of the ifrits', is possible (not noted). Later nights should keep the same forms of the names.
+- دائرة الفلك is 'the Circle of the Heavens' and المكحلة 'the kohl-jar'; the Red King is al-Malik al-Aḥmar. Later nights should keep these.
+- No dictionary was opened: the notes on raṣad, shamardal, insiyāb, abṭan and the Red King rest on general knowledge. The part label is ours. No advisory: nothing is skipped.
+- Nothing waits on the owner.

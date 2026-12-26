@@ -6392,3 +6392,16 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - The Qurʾān references (6:103, 89:11, 51:41, 7:73 and 7:77, 65:3, 87:19) were compared with the Arabic by the drafter, not again by the reviewer. The notes on Shaddād, Nimrod, the khāfiqān and the farāʾiṣ rest on general knowledge; no source was opened.
 - Advisory weighed: none. Nothing is skipped.
 - Nothing waits on the owner.
+
+## PDF 1922–1929 (pp. 1900–1907, vol. 3 pp. 291–298, archived 2026-12-26, unattended)
+- **Two readings by two helpers, each blind to the other.** A program compared them: 5 lines differed, 2 of them only in spacing, 2 in a final ى/ي, 1 in one vowel mark of the verse. A third helper settled them on enlarged crops of our scan beside the Toronto copy, looked in the same way at all thirteen verse lines and about thirty other places, and then read the whole once more against half-page images of our scan. The other final ى/ي and the separate final ه/ة were enlarged by the two readers, not again by the third.
+- Settled for the first reader (4 lines): P1907L02 علي and P1907L11 علي (dots run into the bowl; looked at also on the untreated scan, where two ends show under each; L11 is the less certain); P1902L18 مادبرته (closed up in both copies); P1904L11 وأٰخذ الشجعان (the print has the space in the wrong place, وأٰخذا لشجعان, in both copies; written by the word).
+- Settled for the second reader (1 line): P1902L03 اِنّيَ (one kasra only, under the alif, in both copies; none under the ن).
+- Looked at and kept, still open: P1907L02 فامرهم (a second, smaller speck beside the dot in both copies: could be قامرهم; the sense wants ف); P1902L15 خيامهم (the second م is broken to specks in both copies); P1901L16 على (a single lump under the bowl); P1903L12 ضربا (the ر stands apart from the ض); P1900L05 ملؤا (the hamza stands between و and ا); P1904L19 الى (its ل is broken in both and looks like انى).
+- Looked at and kept, clear in both copies, probably misprints: P1900L15 المسلون (المسلمون); P1901L05 واعلمو (واعلموا); P1901L14 شده without dots (شدة); P1901L15 سيوفيهم (سيوفهم); P1903L05 طنث (طنت); P1903L16 علي مكرنا (على); P1905L15 وسحيوه (وسحبوه).
+- Verse, marks as printed in both copies: P1901L23 وِذِكْرِي (kasra under the و) and الْحضَرْ (no mark on the ح); P1905L05 جِنَانَا (one fatha at the end); P1905L08 وَتَفَزَعُ (four fathas, no sukun); P1905L09 السّبَاعَ (no kasra under the س); P1905L10 تَثِقُ (damma). A lone stroke before P1901L23 is in both copies and is not written.
+- Damaged or specked in our copy, clean in the Toronto copy: P1901L12 طرحت; P1901L14 وجوامرد; P1904L22 صيحة; P1905L20 الى; P1905L21 غنيمة; P1907L08 فاصطف; P1907L14 في. Faint or blotted in both: P1902L16 عددكم; P1904L08 انفصلوا; P1904L23 وانشد.
+- Printed closed up and left so: P1901L05 بماجرى. Printed close or with the space in the wrong place and written by the word: P1900L12 بارواحهم; P1902L16 ولا تناموا; P1906L07 لا يتركوا; P1906L15 ولا تبرد; P1906L17 لاقتلنك; P1906L19 منعزلا عن; P1907L15 القرفان.
+- The small alif over a final ى is not written, as before, except in تَخْشٰى (P1905L01, L09), where it stands above the word.
+- The running heads and the signature at the foot of p. 1906 are not transcribed.
+- Nothing waits on the owner.

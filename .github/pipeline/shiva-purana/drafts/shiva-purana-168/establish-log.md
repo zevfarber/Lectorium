@@ -17,3 +17,6 @@ Two independent readings of the whole chapter on the strongest model, 2026-12-26
 - Gaps: v. 22 प्रदत्त ताम्बूलं, v. 35 ज्योतिः स्वरूपकः. Close: v. 6 सब्रह्मापि, v. 37 सदासाक्षी.
 
 No footnotes of the print were seen.
+
+## Looked at once more by the drafter (26 Dec 2026)
+- The leaves were read against this text once more on enlarged strips (r1/strips130.py), at reading speed: no difference.

@@ -7108,3 +7108,15 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - From memory only: the 'white face' of honour and the 'black face' of disgrace.
 - Advisory weighed: none; an ordinary battle. Nothing is skipped.
 - Nothing waits on the owner.
+
+## Night 669 (P1955L03–P1957L07, prepared 2026-12-26, unattended, extra run)
+- Drafted by one helper; reviewed once by a second, who translated the Arabic before reading the draft's English. A third helper published it: read the finished English once and ran the checks, but did not compare it with the pages or the Arabic again.
+- Misprint corrected (emend.json, 1), seen in both copies: P1955L07 ححجاح (جحجاح).
+- P1955L19 مكرّا: only the shadda is printed; read mikarran, 'charging again and again' (noted). P1955L21 ولوّا: both copies print the shadda over the w; we set it over the l, wallaw (noted). No emend entry, since only a mark moves.
+- P1955L06 القراح: al-qirāḥ, the guess of Night 663. P1957L04 شفقنا: shafaqnā; shafiqnā is as good.
+- P1955L14, L16 علي with dots: read ʿalā. P1956L06 'to their tents': taken as the victors' tents.
+- P1956L12 يسطحوه is blurred in our copy, clean in Toronto.
+- No advisory (war, forced conversion, a beating); nothing skipped.
+- Looked at by the reviewer: all the pages, half a page at a time; about twenty lines beside the Toronto copy.
+- From memory only: mikarr in the old poets; the raṭl as about a pound; ṭayyib 'alive and well'; sayyaba of beasts.
+- Nothing waits on the owner.

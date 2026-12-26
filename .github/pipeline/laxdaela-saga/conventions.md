@@ -188,6 +188,10 @@ Record: `../text-sources.json`.
 | Gellir Þorkelsson | Gellir (a name here, not a nickname) |
 | Drangar (on Skógarstrǫnd) | left; the note explains |
 | Steinþórr Þorláksson | Steinþórr Þorlákr's-son (`l`); Steinþórr Þorláksson (`i`); not Steinþórr Óláfsson |
+| Sarpsborg | left; the note explains |
+| Mikligarðr | Mikligarðr (left; note: Constantinople) |
+| Væringjar | the Varangians (note) |
+| Garðskonungr | the-Garðr-king (`l`); the king of Garðr (`i`); note: the Greek emperor |
 | Hǫlluslappi | Halla's-lout (`l`); that lout of Halla's (`i`) |
 | Vatnsfirðingabúð, Borðeyrr | the Vatnsfirðingar's booth; Borðeyrr (left) |
 | Gunnarr Þiðrandabani | Gunnarr Þiðrandi's-slayer (`l`); Gunnarr, the slayer of Þiðrandi (`i`) |
@@ -491,6 +495,11 @@ Place names stand in the Norse nominative in `l` and `i` (Raumsdalr, Sunnmœrr, 
 | manna forræði | charge of men | (being) in charge of men (note) |
 | ganga suðr | go south | go south (note) |
 | miskunnarmaðr | mercy-man | one who lives on others’ mercy |
+| ganga á mála | go on contract | enter (someone’s) pay |
+| bindaz e-m á hendr | bind oneself on (someone’s) hands | bind oneself to (someone’s) service |
+| nafnbót | title | title |
+| bœjarseta | town-stay | lodgings in the town |
+| kuggr | trading-ship | merchant ship (note: a cog) |
 | hattkíla | hood | hood (note: found only here, uncertain) |
 | boðinn ok búinn | offered and ready | ready and willing |
 | teinært skip | ten-oared ship | ten-oared boat |

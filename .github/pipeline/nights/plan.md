@@ -866,6 +866,7 @@ repository is the state, never this table. Run it rather than trusting what is w
 | Night 633 | P1870L19–P1873L04 | published 2026-12-26 (unattended), 36 sense units (no verse), drafted by one helper + 1 review by another helper; +65 glossary entries, 27 extended; two misprints corrected. ʿAjīb and Gharīb, continued |
 | Night 634 | P1873L05–P1876L07 | published 2026-12-26 (unattended), 46 sense units (no verse), drafted by one helper + 1 review by another helper; +86 glossary entries, 28 extended; one misprint corrected; P1874L16–L17 left out under §0a. ʿAjīb and Gharīb, continued |
 | Night 635 | P1876L08–P1878L22 | published 2026-12-26 (unattended), 39 sense units (no verse), drafted by one helper + 1 review by another helper; +72 glossary entries, 14 extended; two misprints corrected. ʿAjīb and Gharīb, continued |
+| Night 636 | P1879L01–P1881L11 | published 2026-12-26 (unattended), 36 sense units (no verse), drafted by one helper + 1 review by another helper; +91 glossary entries, 12 extended; no misprint found. ʿAjīb and Gharīb, continued |
 
 A night runs 84–224 archived lines (about 5½ printed pages), so eight transcribed pages yield
 roughly one and a half nights. Eight units are waiting as of 2026-09-18, so the next several

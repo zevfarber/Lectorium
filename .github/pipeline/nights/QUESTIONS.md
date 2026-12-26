@@ -6657,3 +6657,19 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - The notes on rakʿa, the 'brown' lance and al-ṭamān and the reference to Qurʾān 14:29 rest on general knowledge; no source was opened.
 - Advisory weighed: none. Battle in stock phrases. Nothing is skipped.
 - Nothing waits on the owner.
+
+## Night 642 (P1893L09–P1895L20, prepared 2026-12-26, unattended, extra run)
+- Drafted by one helper; reviewed once by a second, who translated the Arabic before reading the draft's English. A third helper published it: read the finished English once and ran the checks, but did not compare it with the pages or the Arabic again.
+- Two misprints corrected: P1893L20 قحان > قحطان; P1894L11 ولاقاة > ولاقاه.
+- P1893L13 وتنعس روائحه: kept as printed, tunʿisu, 'its scents make drowsy'; the sīn is clear in both copies. وتنعش, 'revive', may be what was meant (noted). The draft had corrected it; the reviewer took that back.
+- P1893L14 العكوس: 'reverses', of fortune; a guess (noted).
+- P1893L22–P1894L01 شر مكان: read sharru makānin, after Qurʾān 12:77; the exact sense is uncertain (noted).
+- P1894L09 جلة من الجلل: julla, read as the Egyptian word for a cannon-ball; a guess, no dictionary opened. قلة, 'peak', would be another reading (noted). The jīm is clear in both copies.
+- P1894L14 فنزلت … فغاصت: feminine for the mace (noted). P1894L16 بحر سرجه: 'the hollow of his saddle' (noted).
+- The vowels of al-Jamraqān are a guess, as in Night 634 (noted).
+- Changed in review: the word above in every layer; one romanization; one English phrase; five other new glossary entries reworded, six older ones extended.
+- Changed by the publisher: a stray quotation mark taken out of the literal line at P1893L22–P1894L01.
+- Looked at by the reviewer: all the pages, half a page at a time; enlarged in both copies P1893L13, L20, P1894L01, L09, L11, L15.
+- The Qurʾān references and the notes on the idol of dates, ʿajwa and jīra rest on general knowledge; no source was opened.
+- Advisory weighed: none. Women are taken captive, told in a few words. Nothing is skipped.
+- Nothing waits on the owner.

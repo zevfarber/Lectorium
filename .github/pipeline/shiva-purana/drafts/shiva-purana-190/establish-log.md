@@ -18,3 +18,7 @@ Two independent readings of the whole chapter on the strongest model, 2026-12-26
 ## Printed as it stands
 - v. 7 कडूंत्या; v. 32 °वृत्तातं (without the dot).
 - Gaps: v. 28 स्त्रीभावमु पलंभिता, v. 58 °रनुमा नैश्च. Close: v. 5 दोस्सहस्रंत्वया, v. 6 किमनेनापिसहस्रेण, v. 8 वरुणश्चापिगोपालो, v. 9 कुबेरस्तुसैरन्ध्री, v. 13 वचईदृशम्, v. 53 °माधवीमधु.
+
+## Looked at once more by the drafter (26 Dec 2026)
+- The leaves were read against this text once more on enlarged strips (r1/strips130.py), at reading speed and not letter by letter: no difference. The lines at the fold (foot of n0621, head of n0622) are pressed flat.
+- Zoomed: the footnote on v. 30 सखिभिः: ङीविभाव°, as settled, by shape; still NOT CERTAIN.

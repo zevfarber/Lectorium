@@ -6234,3 +6234,14 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - No dictionary was opened: the notes on qawwāṣ, jirāya, najʿ, Jeddah, ṭawāf and Shams al-Dawla rest on general knowledge. The part label is ours.
 - Advisory weighed: none. The brothers beat their mother and are tortured, without detail; nothing is skipped.
 - Nothing waits on the owner.
+
+## Night 618 (P1831L17–P1833L20, prepared 2026-12-26, unattended, extra run)
+- Drafted by one helper; reviewed once by the publisher, who translated the Arabic before reading the draft's English. No second review.
+- Misprints corrected (emend.json), all the same in both copies: P1832L04 عندة (عنده), P1833L01 وفال (وقال), L06 والجراهر (والجواهر), L07 علي (على), L09 و set again as ولم on L10 (dropped), L10 يخرح (يخرج), L14 وخرح (وخرج), L19 اتسلي (اتسلى).
+- P1833L19 weighed: two dots stand below the last letter in both copies, and 'I console myself' is the only reading that fits (an order to the two brothers would need another ending). Corrected as اتمني was in Night 598.
+- Changed in review: nothing in the translation or the notes.
+- Looked at enlarged in both copies by the reviewer: P1832L04, L15, P1833L01, L06, L07, L09, L10, L14, L17, L18, L19. The other lines were not read again on the page by the reviewer.
+- Kept as printed and noted: P1832L20 اعدائك with the hamza seat of the genitive; P1833L17 فطأطأ in the singular for the two brothers.
+- No dictionary was opened: the notes on ṭawāf, the sand-tray, ʿaysh, dhimma and wusʿ, and the references Qurʾān 12:10, 12:15 and Genesis 37, rest on general knowledge. The part label is ours.
+- Advisory weighed: none; nothing is skipped.
+- Nothing waits on the owner.

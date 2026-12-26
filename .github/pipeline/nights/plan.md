@@ -921,6 +921,7 @@ repository is the state, never this table. Run it rather than trusting what is w
 | Night 688 | P1998L07–P2000L18 | published 2026-12-26 (unattended), 45 sense units (13 verse lines), drafted by one helper + 1 review by another helper; +106 glossary entries, 19 extended; two misprints corrected; a new tale begins at P2000L05 (Hārūn al-Rashīd and Jamīl ibn Maʿmar). Abū Isḥāq al-Mawṣilī and Abū Murra ends / Hārūn al-Rashīd and Jamīl ibn Maʿmar begins |
 | Night 689 | P2000L19–P2003L10 | published 2026-12-26 (unattended), 46 sense units (four verse lines), drafted by one helper + 1 review by another helper; +100 glossary entries, 19 extended; three misprints corrected. Hārūn al-Rashīd and Jamīl ibn Maʿmar, continued |
 | Night 690 | P2003L11–P2005L13 | published 2026-12-26 (unattended), 37 sense units (no verse), drafted by the publisher + 1 independent review; +60 glossary entries, 25 extended; two misprints corrected. Hārūn al-Rashīd and Jamīl ibn Maʿmar, continued |
+| Night 691 | P2005L14–P2008L02 | published 2026-12-26 (unattended), 48 sense units (seven verse lines), drafted by one helper + 1 review by another helper; +84 glossary entries, 12 extended; one misprint corrected; a new tale begins at P2007L11 (the Bedouin before Muʿāwiya). Hārūn al-Rashīd and Jamīl ibn Maʿmar ends / The Bedouin before Muʿāwiya begins |
 
 A night runs 84–224 archived lines (about 5½ printed pages), so eight transcribed pages yield
 roughly one and a half nights. Eight units are waiting as of 2026-09-18, so the next several

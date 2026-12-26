@@ -167,6 +167,8 @@ Record: `../text-sources.json`.
 | Hafragil, Mjósyndi, Norðrsel | left; the note explains |
 | Hafratindar, Skorey | left; the note explains |
 | Þórhǫllusynir, Ósvífrssynir, Óláfssynir | Þórhalla's-sons (`l`); the sons of Þórhalla (`i`), and so on |
+| Hólmgǫngu-Ljótr, Auðun festargarmr | Duel-Ljótr, Auðun Chain-Dog |
+| Víðdœlir | Víðidalr-men (`l`); the men of Víðidalr (`i`) |
 | Gizorr hvíti | Gizorr the White |
 | Síðu-Hallr | Síðu-Hallr (`l`); Hallr of Síða (`i`) |
 | Guðmundr enn ríki | Guðmundr the Powerful (`l`); the Mighty (`i`) |
@@ -394,5 +396,10 @@ Place names stand in the Norse nominative in `l` and `i` (Raumsdalr, Sunnmœrr, 
 | nón | nones | mid-afternoon (note) |
 | eptirmál | after-suit | the right to seek redress for a killing |
 | jarðhús | earth-house | underground hiding-place |
+| stallari | marshal | marshal |
+| sættarfundr | settlement-meeting | meeting to make peace |
+| lúka upp gerðum | close up awards | announce the terms (note) |
+| ferjandi | to-be-ferried | (one who) may be given passage abroad (note) |
+| ógildr | without-compensation | for whom nothing is to be paid |
 
 The famous exchange near the end (Guðrún and her son Bolli) is known in English almost word for word: build it from the grammar alone.

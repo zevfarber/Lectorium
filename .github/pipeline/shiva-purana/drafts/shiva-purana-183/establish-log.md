@@ -19,3 +19,7 @@ Two independent readings of the whole chapter on the strongest model, 2026-12-26
 - Gap: v. 19 °भुशुंडी भिरथो, v. 26 °नामंतः पुरे. Close: v. 2 ततोवीरक°, v. 20 °पादपैश्चदिव्यैर्, v. 23 पितामहंतु, v. 34 °प्रभवाच, v. 47 °दस्तिविमुंच.
 
 No footnotes of the print were seen.
+
+## Looked at once more by the drafter (26 Dec 2026)
+- The leaves were read against this text once more on enlarged strips (r1/strips130.py), at reading speed and not letter by letter: no difference. The second half of v. 5 at the foot of n0597 and the first line of n0598 are pressed flat at the fold and were read with the help of the sense.
+- Zoomed: v. 33 नैर्ऋति at the end of the line of print (a tiny speck after it, no dot), घोरचापा on the next line: no gap or join can be seen. °हस्ता: a mark stands over the last letter, smaller than a true dot; a fleck by size and sense, as settled.

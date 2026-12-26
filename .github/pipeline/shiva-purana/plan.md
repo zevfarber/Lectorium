@@ -145,7 +145,7 @@
 | shiva-purana-139 |  |  | published |
 | shiva-purana-140 |  |  | published |
 | shiva-purana-141 |  |  | published |
-| shiva-purana-142 |  |  | todo |
+| shiva-purana-142 |  |  | established |
 | shiva-purana-143 |  |  | todo |
 | shiva-purana-144 |  |  | todo |
 | shiva-purana-145 |  |  | todo |

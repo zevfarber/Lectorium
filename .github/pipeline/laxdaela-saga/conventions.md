@@ -195,6 +195,8 @@ Record: `../text-sources.json`.
 | Hellu-Narfi | Hellu-Narfi (left; the note explains) |
 | Hellu-Narfason | Hellu-Narfi's-son (`l`); the son of Hellu-Narfi (`i`) |
 | Svarfaðardalr, Skeið | left; the note explains |
+| Mǫðruvellir, Galmarstrǫnd, Krossar | left; the note explains |
+| Þorsteinn Narfason | Þorsteinn Narfi's-son (`l`); Þorsteinn Narfason (`i`); of Háls |
 | Magnús enn góði | Magnús the Good |
 | Arnórr jarlaskáld | Arnórr jarls'-poet (`l`); Arnórr Jarls'-Poet (`i`) |
 | Ari enn sterki | Ari the Strong |
@@ -542,6 +544,11 @@ Place names stand in the Norse nominative in `l` and `i` (Raumsdalr, Sunnmœrr, 
 | verðgangr | begging | vagrancy (note) |
 | brekráð | grasping-plot | trying to extort (note) |
 | skelmir | rogue | rogue |
+| sjálfdœmi | self-judgment | leave (someone) to set the terms himself (note) |
+| stólkonungr | throne-king | the Emperor (note: the Greek emperor) |
+| láta sér fátt um finnaz | let to-oneself few about be-found | take little notice, show little pleasure |
+| gullhringr | gold-ring | gold ring (note: for the arm; fingrgull is for the finger) |
+| leysa í brott með gjǫfum | release in away with gifts | send on (his) way with gifts |
 | nauðleytamenn | kinsfolk-men | those closely bound (to him) |
 | staðr (of a church) | church-place | church estate |
 | einsetukona | hermitess | anchoress |

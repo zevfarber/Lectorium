@@ -7441,3 +7441,18 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - P2009L10–L11 (the husband tormented until he divorces) weighed under rule 0a and kept: one sentence, nothing described. No advisory.
 - Looked at by the reviewer: both pages, half a page at a time; the ten verse lines and six prose lines beside the Toronto copy.
 - Nothing waits on the owner.
+
+## Night 693 (P2010L01–P2013L16, prepared 2026-12-26, unattended, extra run)
+- Drafted by one helper; reviewed once by a second, who translated the Arabic before reading the draft's English. Published by a third on 2026-12-26, who ran the checks and read the finished English once, without the page images.
+- The Bedouin before Muʿāwiya ends (P2012L12); a new tale begins under the heading P2012L13. Title from the tale the night opens with, as in Night 692; the new tale is named from the page heading of pp. 403–404.
+- Misprints corrected (emend.json, 2), seen in both copies: P2012L18 المهالية (المهالبة), P2013L04 كالسبح (كالسبج).
+- P2012L18: that the Mahāliba are a quarter of Basra is a guess from the sentence, and the note says so.
+- P2012L09 وانا له صحبة: kept as printed; loosely built, perhaps a slip, noted.
+- P2012L12 ودفعها: 'gave her' or 'gave them' (the dirhams), noted.
+- P2010L13, L14, L19 ذيبان: Dhībān, as the verse points it; Dhubyān is the name one expects, noted.
+- P2012L20: a small cluster of dots between العينين and زجاء, in both copies, is a printer's divider; it is not in the archive and not in the text.
+- P2013L07 حيرانة: the alif is broken in both copies.
+- Verse as printed, noted: P2010L11 يَمِيْنَا, L21 وَاِحْسَانٍ; P2011L01 حَرَاَمَا and بِاِسْمِ, L15 مَلَكٍ (malikin meant), L16 هَمِّ; P2012L07 وَصِاحِبِ, التَّاج, درْهَم; P2013L10 مُرْسِلً. A few smaller ones only in the glossary.
+- P2013L10: 'sends out a pattern' is a guess at the sense.
+- From general knowledge only: al-Khalīʿ as the poet al-Ḥusayn ibn al-Ḍaḥḥāk; the Mirbad. Muḥammad ibn Sulaymān al-Rabīʿī is not identified.
+- Nothing left out, no advisory. Nothing waits on the owner.

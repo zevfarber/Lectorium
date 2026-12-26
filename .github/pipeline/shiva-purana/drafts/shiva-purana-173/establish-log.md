@@ -16,3 +16,7 @@ Two independent readings of the whole chapter on the strongest model, 2026-12-26
 - Gap: v. 15 दनु स्साध्वी. Close: v. 10 दूतःपरम°, v. 12 शंखचूडस्यशंकरः, v. 19 पुराज्ञात्वा.
 
 No footnotes of the print were seen.
+
+## Looked at once more by the drafter (26 Dec 2026)
+- The leaves were read against this text once more on enlarged strips (r1/strips130.py), at reading speed: no difference.
+- V. 18 गोपेंष्वेव, v. 33 भक्षितं, v. 42 प्रह्रादार्थं and v. 44 सर्वेश्वर्यास् zoomed: as settled. In v. 42 the joined letter was not set beside another one again. In v. 44 the free mark left of the e-sign stays open to doubt.

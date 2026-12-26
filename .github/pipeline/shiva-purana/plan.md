@@ -178,11 +178,11 @@
 | shiva-purana-172 |  |  | established |
 | shiva-purana-173 |  |  | established |
 | shiva-purana-174 |  |  | established |
-| shiva-purana-175 |  |  | todo |
-| shiva-purana-176 |  |  | todo |
-| shiva-purana-177 |  |  | todo |
-| shiva-purana-178 |  |  | todo |
-| shiva-purana-179 |  |  | todo |
+| shiva-purana-175 |  |  | established |
+| shiva-purana-176 |  |  | established |
+| shiva-purana-177 |  |  | established |
+| shiva-purana-178 |  |  | established |
+| shiva-purana-179 |  |  | established |
 | shiva-purana-180 |  |  | todo |
 | shiva-purana-181 |  |  | todo |
 | shiva-purana-182 |  |  | todo |

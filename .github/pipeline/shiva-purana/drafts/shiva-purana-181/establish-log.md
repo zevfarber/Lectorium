@@ -17,3 +17,8 @@ Two independent readings of the whole chapter on the strongest model, 2026-12-26
 ## Printed as it stands
 - v. 5 हरि वैरप्रियो (no dot); v. 15 ममूढबुद्धिः; v. 33 विविशुमृगेन्द्रम्; v. 34 °समग्ररखिलैस्; v. 35 प्रवीरयोवर्रिरवेण; v. 36 मृगेन्द्र (the sense wants मृगेन्द्रं); v. 38 अनेकेर् and °सारवद्भि (without visarga).
 - Gap: v. 19 परिपूर्ण कामस्. Close: v. 15 प्रताप्यलोकान्, v. 22 तेते, v. 27 रवौसोऽपि, v. 33 इवाग्निंरूपा°.
+
+## Looked at once more by the drafter (26 Dec 2026)
+- The leaves were read against this text once more on enlarged strips (r1/strips130.py), at reading speed and not letter by letter: no difference.
+- Zoomed: v. 35 प्रवीरयोवर्रिरवेण (one stem only between व and र, the i-sign and the r-hook both clear): as settled. Footnotes of n0591: note 1 begins with ल and one more upright stem, then °डर्थे, then लु..र्षं with a clear dot; "लोडर्थे लुङार्षं" remains the best guess and suits the wish in v. 16. Note 2 "प्रथमार्षी ।".
+- v. 5 हरि वैरप्रियो need not be a misprint: harivairapriyaḥ is a good compound, printed with a gap. v. 15 °ब्रवीदेव ममूढबुद्धिः is only a wrong word division for अब्रवीदेवममूढबुद्धिः.

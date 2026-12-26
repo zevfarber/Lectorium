@@ -856,6 +856,7 @@ repository is the state, never this table. Run it rather than trusting what is w
 | Night 623 | P1843L03–P1844L22 | published 2026-12-26 (unattended), 27 sense units (no verse), drafted by one helper + 1 review by the publisher; +63 glossary entries, 12 extended; no misprint. Jūdar and His Brothers, continued |
 | Night 624 | P1845L01–P1848L09 | published 2026-12-26 (unattended), 50 sense units (no verse), drafted by one helper + 1 review by the publisher; +120 glossary entries, 11 extended; two misprints corrected. Jūdar and His Brothers ends / ʿAjīb and Gharīb begins |
 | Night 625 | P1848L10–P1851L05 | published 2026-12-26 (unattended), 45 sense units (four of verse), drafted by one helper + 1 review by the publisher; +121 glossary entries, 22 extended; six misprints corrected. ʿAjīb and Gharīb, continued |
+| Night 626 | P1851L06–P1854L04 | published 2026-12-26 (unattended), 44 sense units (no verse), drafted by one helper + 1 review by the publisher; +106 glossary entries, 21 extended; five misprints corrected. ʿAjīb and Gharīb, continued |
 
 A night runs 84–224 archived lines (about 5½ printed pages), so eight transcribed pages yield
 roughly one and a half nights. Eight units are waiting as of 2026-09-18, so the next several

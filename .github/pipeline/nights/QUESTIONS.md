@@ -6728,3 +6728,14 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Not checked in a source by the reviewer: the Qurʾān echoes (48:26, 79:32), from memory only; the notes on Rudayna, al-Sharā, Yaʿrub, the white hair on the black bull and murrān.
 - Advisory weighed: none; Saʿdān has a slain man roasted and eats him, in one sentence, as in Nights 636 and 639. Nothing is skipped.
 - Nothing waits on the owner.
+
+## Night 647 (P1908L09–P1910L19, prepared 2026-12-26, unattended, extra run)
+- Drafted by one helper; reviewed once by a second, who translated the Arabic before reading the draft's English. A third helper published it: read the finished English once and ran the checks, but did not compare it with the pages or the Arabic again.
+- Four misprints corrected: P1908L20 تومه > قومه; P1909L12 نقالوا > فقالوا; P1909L16 رجعوهم > رجعوا هم (two words); P1910L12 العسكر ان > العسكران. All plain in both copies; at P1910L12 the gap is there in both, and the verb after it is plural: 'the two armies saw the dust'.
+- P1910L10 ادرع: 'clad in mail', a guess (noted). P1908L21 يا كلب اكلب: 'dog of dogs' (noted).
+- P1909L18 الكواكب السيار without its ending for the rhyme; P1909L04 تمطع; P1909L02 جيعان: print kept, noted.
+- Changed in review: two new glossary entries reworded, one more older one extended. The text, English and notes were left as drafted.
+- Looked at by the reviewer: all the pages, half a page at a time; enlarged in both copies P1908L17–L20, P1909L12, L16, L18, P1910L03, L12.
+- Not checked in a source by the reviewer: the Qurʾān echoes (8:42, 44; 111:4), from memory only; the crow of parting.
+- Advisory weighed: none; Saʿdān says in half a line that he roasted and ate the prince. Nothing is skipped.
+- Nothing waits on the owner.

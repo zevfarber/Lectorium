@@ -6431,3 +6431,19 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - The Qurʾān references (3:67, 13:4) and the notes on ʿĀd and Shaddād, Sābūr, the Daylamites and dayr rest on general knowledge; no source was opened.
 - Advisory weighed: none. Fakhr Tāj says in one clause that she fears for her maidenhood, and the ghoul swears he has not touched her. Nothing is skipped.
 - Nothing waits on the owner.
+
+## PDF 1930–1937 (pp. 1908–1915, vol. 3 pp. 299–306, archived 2026-12-26, unattended)
+- **Two readings by two helpers, each blind to the other.** A program compared them: 12 lines differed, 8 of them only in spacing, 4 in letters. A third helper settled them on enlarged crops of our scan beside the Toronto copy, looked in the same way at about sixty other places, and then read the whole once more against half-page images of our scan. The other final ى/ي and the separate final ه/ة were enlarged by the two readers, not again by the third.
+- Settled for the first reader, letters (3 lines): P1911L07 الاشراو (for الاشرار; the last letter has the head of a و in our scan and on the untreated scan, and is the narrow و of وداروا in L01; in the Toronto copy it is only thick and could be ر: still open); P1913L10 ظائفة (for طائفة; a dot in the ط in both copies); P1914L22 المديفة (for المدينة; a thick loop with one dot in both copies).
+- Settled for the first reader, printed closed up in both copies and left so (8 lines): P1908L13 مالها; P1910L08 الجلندان; P1910L21 السعيدان; P1913L09 السعيدان; P1914L07 مالي; P1914L11 يابني; P1915L01 ماجرى; P1915L11 مالهم.
+- Settled for the second reader (1 line): P1909L16 رجعوهم (for رجعوا هم; no alif in either copy).
+- Looked at and kept, clear in both copies, probably misprints: P1908L20 تومه (قومه); P1909L12 نقالوا and P1914L13 نقال (فقالوا, فقال: a bare tooth with one dot); P1910L03 والميسره without dots; P1910L22 وقيلوا (وقبلوا); P1909L05 علي and P1911L18 علي (على); P1911L23 الهدي (الهدى); P1912L21 مائ at the end of the line, without its ة (مائة); P1914L02 والكندز (والكندر); P1915L05 بغضهم (بعضهم); P1915L19 يذي (يدي; the dot is small).
+- Looked at and kept, still open: P1912L23 فهزوا and P1915L18 فدعا (the head of the ف is very small in both copies, could be ن); P1912L12 حتي and P1915L15 في (the dots run into the bowl; on the untreated scan two ends show under each); P1912L09 ثأر (a further dot under the first tooth in both copies, not written); P1913L07 خيامها (the ي is misshapen in both).
+- Marks in both copies that belong to no letter and are not written: over the لا of P1914L13 سلاحكم; before P1911L20 رب نوح; after P1912L11 دينه. P1911L13 على (the first): the ل is broken from its foot in both copies.
+- Damaged or specked in our copy, clean in the Toronto copy: P1912L11 سهيم; P1914L17 الكفار; P1915L20 رموه.
+- Marks printed on prose words and kept: P1914L02 نبهّه (the shadda stands over the first ه); P1914L12 ابيّضُ; P1912L08 ارسلْ; P1914L19 فدوّى; the small alif of P1911L05 القيٰمة and P1911L19 الرحمٰن.
+- Printed with the space in the wrong place and written by the word: P1908L21 اكلب; P1909L13 قد اقبل; P1909L19 لاكلنى; P1909L20 ما راينا; P1910L02 ولاضربن; P1910L07 واصطفوا للحرب; P1911L08 وقووا قلوبكم; P1911L21 وهود وابراهيم.
+- P1913L05 ends with a lone و, kept at the end of the line as printed.
+- The small alif over a final ى is not written, as before.
+- The running heads (two lines on p. 1914) and the signature at the foot of p. 1914 are not transcribed.
+- Nothing waits on the owner.

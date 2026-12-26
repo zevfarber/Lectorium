@@ -337,6 +337,12 @@ Place names stand in the Norse nominative in `l` and `i` (Upplǫnd, Rogaland, H�
 | bœli | lair | lair |
 | vágestr | harm-guest | guest who means trouble |
 | leggjaz (in water) | lay oneself | swim |
+| Bjǫrn í Hitardal | Bjǫrn in Hitardalr | Bjǫrn of Hitardalr |
+| Ǫlduhryggr, Hitardalr, Flysjuhverfi, Hraun, Grettishaf (by Hitará) | left, in the nominative (the note explains) |
+| afburðarmaðr | outstanding-man | outstanding man |
+| réttir | the-round-up | the round-up |
+| klæðsekkr | clothes-bag | clothes-bag |
+| heljarmaðr | man-of-Hel | man from Hel |
 | Vestfirðir (narrower sense) | left, in the nominative (the note says which) |
 | Áss (in Vatnsdalr) | left, in the nominative (the note explains) |
 | krókaspjót | hooked-spear | hooked spear |

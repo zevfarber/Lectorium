@@ -6151,3 +6151,11 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - P1812L19 تقويم is read as a reckoning from the stars, and على وجه (P1812L20, P1813L13) as 'through the presence and luck of'. No dictionary was opened: the notes on these, on ghalbān and on 'on my neck' rest on general knowledge.
 - The part label is ours. No advisory: nothing is skipped.
 - Nothing waits on the owner.
+
+## Night 612 (P1813L17–P1816L13, prepared 2026-12-26, unattended, extra run)
+- Drafted by one helper; reviewed once by the publisher, who translated the Arabic before reading the draft's English. No second review.
+- Changed in review: the opening now says 'on my shoulders', as Night 611 does for the same sentence; one needless glossary extension dropped and one added (تقول).
+- Looked at enlarged in both copies: P1814L10, L21–L22, P1815L03, L07. The other lines were not read again on the page by the reviewer.
+- Not certain: P1814L22 قل له يكفي is read qul, Jūdar speaking to himself; P1815L14 الى المغرب is read 'until sunset', with 'towards the Maghrib' given in the note; P1814L07 حاله is taken as the Maghribi's, not Jūdar's.
+- No misprint found. No dictionary was opened: the notes on baṭṭāl, buqja, sattār, awḥasha and Fez and Meknes rest on general knowledge. The part label is ours. No advisory: nothing is skipped.
+- Nothing waits on the owner.

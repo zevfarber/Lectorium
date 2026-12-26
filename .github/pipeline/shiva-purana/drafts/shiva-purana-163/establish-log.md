@@ -20,3 +20,6 @@ Two independent readings of the whole chapter on the strongest model, 2026-12-26
 ## Footnotes of the print, not in the text
 - n0550: 1, to वा (v. 6): लोपश्शाकल्यस्येति यलोपः. 2: सौदासः, by its sense to मित्रसहो (v. 10); no number was found in the line.
 - n0552: 1, over गाणपत्यम् (v. 37): आर्षोऽयम्.
+
+## Drafter's comparison (2026-12-26)
+The drafter compared the whole text once more with n0550 to n0552 on enlarged strips (r1/strips130.py), at reading speed: no difference. V. 12 विविधांस् (zoomed): the bowl of the first व is open at the left, so that it looks like त्रिविधां°; व by sense, as the readers (the same worn व stands in शिव v. 19, तव v. 26, बन्धो v. 28). Not certain. V. 14: both marks of महावीरशिष्यः are plain on the strip; left as the settler decided.

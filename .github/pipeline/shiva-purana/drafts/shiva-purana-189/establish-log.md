@@ -21,3 +21,8 @@ Two independent readings of the whole chapter on the strongest model, 2026-12-26
 ## Printed as it stands
 - The speaker line शंकर उवाच before v. 22, though the verse is narrative; it runs into बालेयः without a daṇḍa. v. 12 has no daṇḍa before its number. v. 11 °संह्रादाप्रह्राद°; v. 17 वाणासुर°; v. 19 °बाद्येन and °तोपयत्तं; v. 29 दृदृशुश्; v. 43 बहुध (for बहुधा; the व of विहर्तुं is broken); v. 45 कामारिः वृणुयाद्; v. 46 °मादताः (perhaps for °मादृताः).
 - Gaps: v. 8 °कन्या स्सुशीलिकाः, v. 33 पुष्पके सरधूसराः, v. 37 प्रति ज्ञाय, v. 46 गौरि रूपेण. Close: v. 8 °मितादक्ष°, v. 10 ज्येष्ठोहिरण्याक्षो, v. 17 शिवभक्तस्यचामराः, v. 18 सापत्न्यादुःखितास्, v. 27 °पुरेचक्रे, v. 46 वीक्षणंगौरि.
+
+## Looked at once more by the drafter (26 Dec 2026)
+- The leaves were read against this text once more on enlarged strips (r1/strips130.py), at reading speed and not letter by letter: no difference. The lines at the fold (foot of n0617, head of n0618, foot of n0619, head of n0620) are pressed flat and were read with the help of the sense.
+- Zoomed: v. 17 वाणासुर° (open loop), v. 19 °बाद्येन and °तोपयत्तं (still not certain: no cross-stroke is seen, unlike मूषे in v. 57), v. 29 दृदृशुश्, v. 46 °मादताः: as settled.
+- v. 55 चोक्तमप्रभम् (zoomed): क्त, not the त्त of सत्तमाः in v. 11. Printed as it stands; the sense wants चोत्तमप्रभम्. Not listed above until now.

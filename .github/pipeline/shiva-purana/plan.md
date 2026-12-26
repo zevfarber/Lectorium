@@ -209,10 +209,10 @@
 | shiva-purana-203 |  |  | todo |
 | shiva-purana-204 |  |  | todo |
 | shiva-purana-205 |  |  | todo |
-| shiva-purana-206 |  |  | todo |
-| shiva-purana-207 |  |  | todo |
-| shiva-purana-208 |  |  | todo |
-| shiva-purana-209 |  |  | todo |
+| shiva-purana-206 |  |  | established |
+| shiva-purana-207 |  |  | established |
+| shiva-purana-208 |  |  | established |
+| shiva-purana-209 |  |  | established |
 | shiva-purana-210 |  |  | todo |
 | shiva-purana-211 |  |  | todo |
 | shiva-purana-212 |  |  | todo |

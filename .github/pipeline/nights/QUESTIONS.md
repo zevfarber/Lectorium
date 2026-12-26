@@ -7068,3 +7068,16 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Advisory weighed: none. Nothing is skipped.
 - At publishing: one line of English, 'We hear and obey', worded as in the nights around it.
 - Nothing waits on the owner.
+
+## Night 666 (P1949L04–P1950L11, prepared 2026-12-26, unattended, extra run)
+- **Skipped under §0a (owner's ruling 2026-10-16), following the precedents of Nights 432, 634 and 659:** P1950L05–P1950L06, two lines. They tell of the wedding night of Gharīb and Mahdiyya. In omit.json and gaps.json; advisory: "This night contains a passage, skipped for now, in which the tale tells of the wedding night of Gharīb, whom it has put at about fifteen." Whole lines are left out, so the remark that no such wedding had been held, his ten days in Kūfa and the start of his charge to his uncle go too, and the next unit begins in mid-sentence.
+- The ground is an inference, and reversible: this night gives no age. Night 625 puts Gharīb at about fifteen, and only months are told of since. No age for Mahdiyya was found in Nights 624–666.
+- Kept: Kawkab al-Ṣabāḥ embraces him and he stays with her a day and a night (P1949L21–P1950L01); nothing sexual is told. No later line referring back to the passage was found in the archive to P1971; later nights are each to be weighed.
+- Drafted by one helper; reviewed once by a second, who translated the Arabic before reading the draft's English. A third helper published it: read the finished English once and ran the checks, but did not compare it with the pages or the Arabic again.
+- No misprint corrected. P1949L22 هنينه, listed as a possible misprint when the page was archived: the letters are the same in both copies; read hannaynahu, 'they wished him joy', with y for the hamza (noted).
+- P1950L08 العسكر: a small mark over the س in both copies, not of the same shape; kept as archived.
+- P1949L17 بصلبه: 'crucified', as in Night 650; the note says how he is hung.
+- Changed in review: the advisory's wording and three glosses; nothing in the text.
+- Looked at by the reviewer: all the pages, half a page at a time; beside the Toronto copy P1949L21, L22, P1950L08.
+- From memory only: jāmiʿ as the mosque of the Friday prayer.
+- Nothing waits on the owner.

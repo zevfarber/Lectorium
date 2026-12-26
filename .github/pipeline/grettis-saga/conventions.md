@@ -366,6 +366,11 @@ Place names stand in the Norse nominative in `l` and `i` (Upplǫnd, Rogaland, H�
 | trǫllkona, flagðkona | troll-woman, ogress | troll-woman, ogress |
 | Bárðardalsmenn | the-Bárðardalr-men | the men of Bárðardalr |
 | gljúfr (pl.) | gorge | gorge |
+| Mǫðruvellir, Drangey, Holtavǫrðuheiðr, Brattabrekka | left, in the nominative (the note explains) |
+| Guðmundr enn ríki | Guðmundr the powerful | Guðmundr the Powerful |
+| heptisax | shaft-sword | shaft-sword |
+| undir forsinn, undir forsinum | under the-waterfall | behind the waterfall (where the cave is meant) |
+| landhreinsun | land-cleansing | cleansing of the land |
 | Vestfirðir (narrower sense) | left, in the nominative (the note says which) |
 | Áss (in Vatnsdalr) | left, in the nominative (the note explains) |
 | krókaspjót | hooked-spear | hooked spear |

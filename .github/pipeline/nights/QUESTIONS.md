@@ -6590,3 +6590,18 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Aslim taslam was seen in the letter to Heraclius in al-Bukhārī. The notes on Mayyāfāriqīn, iʿtaqala and Qurʾān 20:47 rest on general knowledge; no source was opened.
 - Advisory weighed: none. Nothing is skipped.
 - Nothing waits on the owner.
+
+## Night 638 (P1883L12–P1885L18, prepared 2026-12-26, unattended, extra run)
+- Drafted by one helper; reviewed once by a second, who translated the Arabic before reading the draft's English. A third helper published it: read the finished English once and ran the checks, but did not compare it with the pages or the Arabic again.
+- Two misprints corrected: P1883L21 بالسيوب > بالسيوف; P1884L08 بالحلمة > بالحملة.
+- P1883L22 القداح: read al-qidāḥ, 'arrow-shafts', of lean horses; a guess, al-qaddāḥ, 'striking sparks', is possible (noted). The letters are clear in both copies.
+- P1884L14 عبد سهيم: kept, 'Suhaym's slave'; the story wants Suhaym himself, and عبد may be a slip, perhaps for عند ذلك (noted).
+- P1885L08 اتجرد: the draft had a-tajarradu; the review reads a-tujarridu, 'do you draw (the sword)', and gives the other in the note.
+- P1883L18, L20 كؤوس: 'drums', cymbals possible, as for الكاسات in Night 636 (noted). P1885L01 شغله بالبنج: 'dosed it with', by the sense (noted).
+- P1885L02 سبقت رأسه رجليه: 'his head outran his feet'; Night 314 reads the same words the other way (noted).
+- P1885L05 حلّهِ and P1885L13 آلهه: kept as printed (noted). P1883L18 بالاعتكار: the speck over the ع is in our copy only, not in Toronto.
+- Changed in review: اتجرد; the notes on القداح, عبد and سبقت رأسه; four new glossary entries reworded, four older ones extended.
+- Looked at by the reviewer: all the pages, half a page at a time; enlarged in both copies P1883L17, L18, L20–L22, P1884L14, P1885L01, L05, L08, L13.
+- The notes on Qurʾān 3:190, jurd, shaṭāra and vinegar against bhang rest on general knowledge; no source was opened.
+- Advisory weighed: none. Nothing is skipped.
+- Nothing waits on the owner.

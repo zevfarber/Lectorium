@@ -330,6 +330,13 @@ Place names stand in the Norse nominative in `l` and `i` (Upplǫnd, Rogaland, H�
 | hamraskarð | crag-gap | gap in the crags |
 | flokkr (a poem) | flokkr | poem (note: without a refrain) |
 | Keldhverfingar | the-Keldhverfingar | the men of Kelduhverfi |
+| Bjǫrn Hitdœlakappi | Bjǫrn Hitardalr-People's-Champion | Bjǫrn, Champion of the Hitardalr People |
+| Bersi goðlauss | Bersi Godless | Bersi the Godless |
+| Hólmr, Hitará, Fagraskógafjall, Hitarnes | left, in the nominative (the note explains) |
+| Mýramenn | the-Mýrar-men | the men of Mýrar |
+| bœli | lair | lair |
+| vágestr | harm-guest | guest who means trouble |
+| leggjaz (in water) | lay oneself | swim |
 | Vestfirðir (narrower sense) | left, in the nominative (the note says which) |
 | Áss (in Vatnsdalr) | left, in the nominative (the note explains) |
 | krókaspjót | hooked-spear | hooked spear |

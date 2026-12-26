@@ -21,3 +21,7 @@ Two independent readings of the whole chapter on the strongest model, 2026-12-26
 
 ## Footnote of the print (n0565), not in the text
 - 1, over राधया (v. 31): सहेति शेषः. Small and pressed flat in the fold.
+
+## Looked at once more by the drafter (26 Dec 2026)
+- The leaves were read against this text once more on enlarged strips (r1/strips130.py), at reading speed: no difference.
+- Vv. 40 हरे and 44 प्रणम्येंश zoomed: as settled. In v. 40 the bar over र is like the one in त्वत्तो; not beyond doubt.

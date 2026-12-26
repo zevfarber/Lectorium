@@ -2,7 +2,7 @@
 
 Generated from the repository by `.github/scripts/build_status.py` on every change to the library or a production folder. **This file is the status. Do not report status from notes, old plans, memory or scheduled-task prompts; read this file (or re-run the script).**
 
-_Last changed: 2026-12-26 09:55 UTC_
+_Last changed: 2026-12-26 10:34 UTC_
 
 Counting rule: a work is finished when its production folder has a `DONE` file, or when it has no production folder at all. Parts listed under "set aside" are in the work's `BLOCKED` file and wait for a decision; the queue moves past them.
 
@@ -62,7 +62,7 @@ Counting rule: a work is finished when its production folder has a `DONE` file, 
 
 ## The Nights run
 
-- **The Thousand and One Nights** — in progress: 607 nights published. Last log line: 2026-12-26T08:33Z (unattended) · Night 608 (P1806L01–P1808L13) · 57 units, no verse · nothing skipped · 662 words · check_slice + validate_night PASS · drafted 
+- **The Thousand and One Nights** — in progress: 608 nights published. Last log line: 2026-12-26T10:32Z (unattended) · Night 609 (P1808L14–P1810L23) · 57 units, no verse · nothing skipped · 623 words · check_slice + validate_night PASS · drafted 
 
 ## Not on any queue, not finished
 

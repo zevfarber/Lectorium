@@ -14,3 +14,6 @@ Two independent readings of the whole chapter on the strongest model, 2026-12-26
 - v. 17 खलुः; v. 33 वरवीर खिलाधुना; v. 47 जलधंर (dot on ध); colophon नामाष्टदशो°.
 - Gaps: v. 30 °मिहा गतः, v. 35 °च्चैः श्रवा. Close: v. 2 सर्वप्रभुंप्रभुम्, v. 6 °र्हिनारदम्, v. 45 सुरम्याहि, °सुन्दरीनाम्ना.
 - v. 25: flecks like a colon after हेतुं, not printed.
+
+## Drafter's comparison (2026-12-26)
+The drafter compared the whole text once more with n0531 to n0533 on enlarged strips: no difference. Zoomed again: v. 12 सुबलिष्टेन, v. 29 क्वापीं°, v. 39 °श्रेष्टं, v. 51 इत्युक्त्वा (closed ring).

@@ -15,3 +15,6 @@ Two independent readings of the whole chapter on the strongest model, 2026-12-26
 - Gaps: v. 33 दुःखश्वासान् विमु°, v. 50 °प्रभा वाच्च, v. 51 प्रबो ध्यमानोपि. Close: v. 10 प्रापकुत्रचित्, v. 47 आगताखे.
 
 No footnotes of the print.
+
+## Drafter's comparison (2026-12-26)
+The drafter compared the whole text once more with n0544 to n0547 on enlarged strips (r1/strips130.py), at reading speed: no difference. Closer crops of v. 49 (the second joined sign has a bar more, द्द; still not quite certain) and v. 32 °संजीवयैनं (the small mark after व is a fleck).

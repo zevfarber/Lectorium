@@ -6807,3 +6807,17 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Printed closed up and left so: P1958L03 ماجرى, P1958L08 ماجرى, P1959L03 لايشارككما, P1959L15 ياقوم, P1960L18 فماجاء, P1961L10 ماله, P1961L21 لاحول ولاقوة, P1963L18 ولابد.
 - The running heads (two lines on pp. 1961 and 1963) and the signature at the foot of p. 1962 are not transcribed.
 - Nothing waits on the owner.
+
+## Night 651 (P1918L01–P1920L10, prepared 2026-12-26, unattended, extra run)
+- Drafted by one helper; reviewed once by a second, who translated the Arabic before reading the draft's English. A third helper published it: read the finished English once and ran the checks, but did not compare it with the pages or the Arabic again.
+- No misprint corrected.
+- P1918L03 وجداه: 'they (two) found him' is taken of Gharīb and Suhaym; it could be the marids (noted).
+- P1918L12–L14: Gharīb swears that he shot no bird, though Night 650 says he and Suhaym did; the tale does not explain it (noted).
+- P1919L08 وانطفئت: pointed inṭafiʾat after the printed ئ (noted). P1919L13 اقتلكم: plural for two (noted).
+- P1919L03, L14, L16: our scan shows a dot over ح in نوح, الحطب, الصباح; the Toronto copy has none. Specks: the archive is right.
+- P1918L02 خطفا: the review changed khaṭafā to khaṭifā; put back to khaṭafā at publishing (text, romanization, glossary), the form nearly all the published nights have (642, 646 and 647 among them).
+- Changed in review: one English sentence; two notes; one glossary extension dropped.
+- Looked at by the reviewer: all the pages, half a page at a time; enlarged in both copies P1918L03, L21, P1919L04, L08, L11, L12, L14, L16–L17, P1920L07.
+- Qurʾān 6:103, 21:68–69 and 39:4 were compared with the text of the verses by the reviewer; 2:20, 2:60 and 35:20–21 by the drafter.
+- Advisory weighed: none; two men are threatened with burning and come to no harm. Nothing is skipped.
+- Nothing waits on the owner.

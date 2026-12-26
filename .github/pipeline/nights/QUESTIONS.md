@@ -6223,3 +6223,14 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - No dictionary was opened: the notes on qāʿa, abshir, zāwiya, ḥāra and the sea of Suez rest on general knowledge. The part label is ours.
 - Advisory weighed: none. Jūdar is gagged, bound and sold; nothing is skipped.
 - Nothing waits on the owner.
+
+## Night 617 (P1829L12–P1831L16, prepared 2026-12-26, unattended, extra run)
+- Drafted by one helper; reviewed once by the publisher, who translated the Arabic before reading the draft's English. No second review.
+- Misprints corrected (emend.json), all four the same in both copies: P1829L14 ارشلوه (ارسلوه), P1830L04 فقال (فقالت), P1831L05 الخرايات (الجرايات), P1831L08 علي (على).
+- P1830L04 weighed: both copies clearly print فقال, but the answer 'you two are my sons' can only be the mother's, so it is corrected and noted.
+- Changed in review: 'talisman' and 'charm' for raṣad (P1830L16); 'put the brothers in prison' for an unclear 'them' (P1831L04); three more older glossary entries extended.
+- Looked at enlarged in both copies by the reviewer: P1829L13, L14, P1830L04, L19, L20, P1831L03, L05, L08, L09, L10. The other lines were not read again on the page by the reviewer.
+- Kept as printed and noted: P1829L20 يا امي said by two; P1830L03 تفرحي, تحزني as statements, not commands (a command is possible); P1830L19 the clipped خوف الفضيحة; P1831L03 the shadda on the qāf; P1831L07 the genders of ريح and مركب.
+- No dictionary was opened: the notes on qawwāṣ, jirāya, najʿ, Jeddah, ṭawāf and Shams al-Dawla rest on general knowledge. The part label is ours.
+- Advisory weighed: none. The brothers beat their mother and are tortured, without detail; nothing is skipped.
+- Nothing waits on the owner.

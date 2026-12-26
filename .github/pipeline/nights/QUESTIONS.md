@@ -7334,3 +7334,15 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Looked at by the reviewer: all the pages, half a page at a time; the twelve verse lines enlarged; one line beside the Toronto copy.
 - From memory only: al-Aṣmaʿī of Baṣra, died about 830; the chief's tent in the middle of the camp.
 - Nothing waits on the owner.
+
+## Night 687 (P1994L15–P1998L06, published 2026-12-26, unattended, extra run)
+- Drafted by one helper; reviewed once by a second, who wrote a translation of the Arabic before reading the draft's English and then published it. No third reader.
+- The tale of al-Aṣmaʿī and the three girls ends in it and the tale of Abū Isḥāq al-Mawṣilī and Abū Murra begins (P1997L07). Title from the page heading of p. 385.
+- Misprints corrected (emend.json, 2): P1995L13 شيح (شيخ), P1997L21 اسجاق (اسحاق).
+- Verse as printed, noted: P1995L08 اَلَّا (اِلَّا), P1996L02 يَخْفِيْنَ, P1996L03 عَرُوَبٌ and عَزِيْزًةٌ, P1996L08 وَاَهَلِيْ; P1995L10 ليلة has no marks and is pointed by us.
+- P1995L22 كَبكَرَاتِ: read ka-bukrāt, 'like the first hours', a guess (noted). P1996L01 min al-raʾy, 'in good sense', a guess (noted).
+- P1998L04 تزيد: kept without a note; Night 688 repeats the line with تزيدني.
+- Weighed under §0a (P1995L10, P1996L08, P1997L03–L04): the youngest sister's verse calls her beloved her bedfellow; no act is described and nothing says that she is a child; nothing skipped, no advisory.
+- Looked at by the reviewer: all the pages, half a page at a time; fourteen of the seventeen verse lines enlarged whole; a few lines beside the Toronto copy.
+- From memory only: Ibrāhīm al-Mawṣilī died in 804; the ṭaylasān; the raṭl as a cup; the by-name as too familiar.
+- Nothing waits on the owner.

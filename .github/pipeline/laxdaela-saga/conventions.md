@@ -500,6 +500,11 @@ Place names stand in the Norse nominative in `l` and `i` (Raumsdalr, Sunnmœrr, 
 | nafnbót | title | title |
 | bœjarseta | town-stay | lodgings in the town |
 | kuggr | trading-ship | merchant ship (note: a cog) |
+| kirkjuviðr | church-wood | church timber |
+| mustari | minster | minster (note: chief church) |
+| drepa skeggi niðr | dip beard down | dip one’s beard (note: drown) |
+| brent silfr | burnt silver | refined silver (note) |
+| á framreitum | on fore-beds | to hand (note) |
 | hattkíla | hood | hood (note: found only here, uncertain) |
 | boðinn ok búinn | offered and ready | ready and willing |
 | teinært skip | ten-oared ship | ten-oared boat |

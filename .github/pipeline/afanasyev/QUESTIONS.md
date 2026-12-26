@@ -935,3 +935,9 @@
 - molozhavye-yabloki-i-zhivaya-voda-c-1: the mark on «во̀инъ» (p. 55) is thin and grown into the letter; given as an accent, probable only. A similar tick on «вода» (p. 54) is taken for a speck.
 - molozhavye-yabloki-i-zhivaya-voda-c-1, -c-2: two closing quotation marks that nothing opened (pp. 53, 56) are taken out, as in zhar-ptitsa-i-sery-volk. The one on p. 53 ends a speech that began with a dash.
 - By the same test «нриставилъ» in molozhavye-yabloki-i-zhivaya-voda-a (p. 45) may also be a filled п; left as it was established, since the corrected text is the same.
+
+## 2026-12-26 · nesmeyana-tsarevna, tereshichka, zhar-ptitsa-i-vasilisa-tsarevna-a, -b: established
+- zhar-ptitsa-i-vasilisa-tsarevna-b: «короткое» (p. 141) has a thin detached stroke high over the third о; one reader took it for an acute («коротко́е»). Given without an accent, probable only.
+- zhar-ptitsa-i-vasilisa-tsarevna-a: «ступай-|попрощайся» (p. 138) is divided at the line end; the hyphen is kept, but the print may have meant nothing by it. The same word is not found within a line of the tale.
+- nesmeyana-tsarevna: «кого деньгами» (p. 284) has a stroke grown into the top of the г; taken for a speck, since it does not stand over a vowel.
+- tereshichka: «отпоили» (p. 122) has a п open at the top; read as a worn letter, no misprint.

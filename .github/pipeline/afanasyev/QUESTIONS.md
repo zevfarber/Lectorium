@@ -969,3 +969,6 @@
 - volshebnoe-zerkaltso-b-3: «православные» (footnote, p. 21): the first letter is filled with ink and looks like н; given as п, from the sense. «Кто йдетъ?» (footnote, p. 22) is kept.
 - nochnye-plyaski: thin strokes over «пора» and «будто» (p. 278) are taken for specks, not accents.
 - Two footnotes of the second telling hang in the print on words that also come earlier in the same part; their headwords in the source files are neighbouring words of the same sentence («память», «спальню»).
+
+## 2026-12-26 · tsarevna-lyagushka-v7: published
+- «жены» is ‘wives’ (said жёны) in units 11, 20 and 44, and ‘of a wife’ (жены́) in 36. `mtHere` holds one modern form for a whole tale, so the modern line and `say` have «жены» everywhere; the notes to 11, 36 and 44 say which is which. To be settled before this tale is voiced.

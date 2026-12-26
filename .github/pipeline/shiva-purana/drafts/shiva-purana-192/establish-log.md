@@ -14,3 +14,7 @@ Two independent readings of the whole chapter on the strongest model, 2026-12-26
 ## Printed as it stands
 - v. 18 °र्वह्वीभिः; v. 20 विनाशयन् (singular); v. 22 °शंभूतेजसा; v. 23 चायुक्तं; v. 28 विसृजज्ज्वरम्; v. 33 शक्त्यां; v. 34 स्कंदप्राप्तिहतस्; v. 35 तस्थेपि; v. 37 महतारं; v. 47 लोकेशो.
 - Gaps: v. 13 सिद्धचा रणाः, v. 14 यदुवं शिनाम्. Close: v. 24 चब्रह्मास्त्रं, v. 37 निजघानतम्.
+
+## Looked at once more by the drafter (26 Dec 2026)
+- The leaves were read against this text once more on enlarged strips (r1/strips130.py), at reading speed and not letter by letter, without zooms: no difference.
+- v. 37 महतारं is no misprint: mahatā aram, 'with great (speed), swiftly'.

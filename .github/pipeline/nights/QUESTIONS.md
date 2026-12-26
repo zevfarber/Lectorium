@@ -6632,3 +6632,15 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - The notes on ghull, the 'flower' of a candle, mashʿal, nibāl and nushshāb rest on general knowledge; no source was opened.
 - Advisory weighed: none. A ghoul has a dead champion roasted and eats him, translated plainly, as in Night 636. Nothing is skipped.
 - Nothing waits on the owner.
+
+## Night 640 (P1888L08–P1890L15, prepared 2026-12-26, unattended, extra run)
+- Drafted by one helper; reviewed once by a second, who translated the Arabic before reading the draft's English. A third helper published it: read the finished English once and ran the checks, but did not compare it with the pages or the Arabic again.
+- Two misprints corrected: P1889L08 فيهما > فيهم (the same phrase has فيهم at P1888L21); P1890L10 نقال > فقال.
+- P1889L23: 'from nightfall until the next day' follows a battle that lasted till morning; the teller does not keep count (noted).
+- P1889L17: the hundred horsemen set to guard ʿAjīb are not mentioned again; that they rode out too is a guess (noted).
+- P1889L19: السبب is read as the predicate and غلامه سيار as the subject, since سيار has no alif.
+- Changed in review: Suhaym al-Layl as in the nights before; one wrong vowel in the romanization; 'hideous' for ما اشنعه; two new glossary entries reworded, four older ones extended.
+- Looked at by the reviewer: all the pages, half a page at a time; enlarged in both copies P1889L07, L08, L12, L13, P1890L02, L10, L11.
+- The notes on tahlīl and takbīr, the stirrup-runner and al-Jabbār rest on general knowledge; no source was opened.
+- Advisory weighed: none. A prisoner is whipped, told in one line. Nothing is skipped.
+- Nothing waits on the owner.

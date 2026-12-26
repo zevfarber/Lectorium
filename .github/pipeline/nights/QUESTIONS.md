@@ -6257,3 +6257,14 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Printed with the space in the wrong place and written by the word: P1876L10 مستجيرا بك; P1876L12 حجر امه; P1877L01 اياها فارسل; P1882L19 علينا واترك; and names and words spread out on pp. 1880–1882.
 - The signature at the foot of p. 1882 and the short rule at the foot of p. 1878 are not transcribed.
 - Nothing waits on the owner.
+
+## Night 619 (P1833L21–P1836L08, prepared 2026-12-26, unattended, extra run)
+- Drafted by one helper; reviewed once by the publisher, who translated the Arabic before reading the draft's English. No second review.
+- Misprints corrected (emend.json), all the same in both copies: P1834L12 والخرح (والخرج), L14 وجاو (وجاء), L16 الموصود (المرصود), L19 جمعيه (جميعه).
+- Changed in review: 'do not hold it against us this time' for 'do not punish us' (P1834L05); three more older glossary entries extended (to leave a thing; bi- of the one met; 'that she keep').
+- Looked at enlarged in both copies by the reviewer: P1834L07, L12, L14, L16, L19, P1835L04, L13, L20, the verse L21, P1836L05, L06. The other lines were not read again on the page by the reviewer.
+- Read by the sense, other readings possible: P1834L07 اما يبالي 'has he no fear?'; P1835L04 لم يتكلف عليه شيء as a passive, 'nothing was spent on it'.
+- Kept as printed and noted: P1836L05 ليس شيء, without 'in it'; the verse as pointed in print, its last word in the nominative for the rhyme (said in the glossary).
+- No dictionary was opened: the notes on ʿirḍ, liquid gold, mamlūk, Sind, the lock and the caliph's title, and the reference Qurʾān 12:98, rest on general knowledge; the metre was scanned by hand as basīṭ. The part label is ours.
+- Advisory weighed: none. Girls and boys are snatched away by jinn to be slaves; nothing sexual is described and nothing is skipped.
+- Nothing waits on the owner.

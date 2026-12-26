@@ -6179,3 +6179,14 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Kept as printed and noted: P1817L16 فقال, singular where two are speaking; P1817L17 جودر without the accusative ending; P1816L17 فقل لنا على ما تشتهي.
 - No dictionary was opened: the notes on ʿazīma, amān, qaṣaba and ādamī rest on general knowledge. The part label is ours. No advisory: nothing is skipped.
 - Nothing waits on the owner.
+
+## Night 614 (P1818L20–P1820L22, prepared 2026-12-26, unattended, extra run)
+- Drafted by one helper; reviewed once by the publisher, who translated the Arabic before reading the draft's English. No second review.
+- Misprints corrected (emend.json), both the same in both copies: P1819L21 تنسي (تنسى), P1820L05 الكفوز (الكنوز).
+- Changed in review: 'charms' for 'talismans' in the idiomatic line at P1819L16; 'over his head' in the literal line at P1819L19; one needless glossary extension dropped.
+- Looked at enlarged in both copies: P1818L21–L22, P1819L05, L14, L19, L21, P1820L05, L10, L14, L16. The other lines were not read again on the page by the reviewer.
+- Kept as printed and noted: P1819L14 تجمع (clear in both copies; تخلع is probably meant) and بالقتال (perhaps بالقتل); P1819L19 مقلد, whose last letter is damaged in both copies.
+- P1820L10 وحملُتك: the print's ḍamma stands over the lām; it is read with the tāʾ, ḥamaltuka.
+- No dictionary was opened: the notes on ʿalqa, ḥayṭ, khallīk, libās and ʿawra rest on general knowledge. The part label is ours.
+- Advisory weighed: none. Jūdar makes a phantom in his mother's shape undress at sword's point; nothing sexual is described and nothing is skipped, and runbook 0a ties the advisory to a skipped passage.
+- Nothing waits on the owner.

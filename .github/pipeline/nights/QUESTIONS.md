@@ -6862,3 +6862,17 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Not checked in a source by the reviewer: Badakhshān as the source of the word balakhsh, from memory.
 - Advisory weighed: none. Nothing is skipped.
 - Nothing waits on the owner.
+
+## Night 655 (P1926L06–P1928L12, prepared 2026-12-26, unattended, extra run)
+- Drafted by one helper; reviewed once by a second, who translated the Arabic before reading the draft's English (units 1-2 excepted). A third helper published it: read the finished English once and ran the checks, but did not compare it with the pages or the Arabic again.
+- P1927L20 هذا ليوم, plain in both copies: kept and read la-yawmun, ‘truly a day’, because the printed letters give a sound sense. It may be a slip for هذا اليوم (the note says so); the same threat has اليوم at P1939L05 and P1942L14. No misprint is corrected in this night.
+- P1927L13 غيرّ: the shadda stands over the ر; read ghayyara (noted).
+- P1928L06 واشفى العليل: plain in both copies; ashfā for shafā, and al-ʿalīl where the usual phrase has al-ghalīl; kept (noted).
+- P1926L15 بن without alif: kept (noted). P1927L11 نادي with dots: read nādā.
+- P1926L18–L19 وغيره باطل: read as a clause of its own, wa-ghayruhu bāṭilun.
+- P1927L22 فخطفها: pointed khaṭafa, not khaṭifa as the reviewed draft had it: changed at publishing in text, romanization and glossary, to agree with the form nearly all the published nights have (642, 646 and 647 among them). Both are Arabic.
+- Changed in review: that pointing, and the note that went with the old one; one older glossary entry extended.
+- Looked at by the reviewer: all the pages, half a page at a time; enlarged in both copies P1926L17–L18, P1927L11, L19–L20, P1928L06.
+- Not checked in a source by the reviewer: li-llāhi darruh and ikhsaʾ, explained from general knowledge.
+- Advisory weighed: none; an ordinary battle. Nothing is skipped.
+- Nothing waits on the owner.

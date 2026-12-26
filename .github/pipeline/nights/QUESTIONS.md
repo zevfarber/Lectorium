@@ -7120,3 +7120,15 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Looked at by the reviewer: all the pages, half a page at a time; about twenty lines beside the Toronto copy.
 - From memory only: mikarr in the old poets; the raṭl as about a pound; ṭayyib 'alive and well'; sayyaba of beasts.
 - Nothing waits on the owner.
+
+## Night 670 (P1957L08–P1959L05, prepared 2026-12-26, unattended, extra run)
+- **The name of the lord of Shīrāz.** He is وردشاه (Ward Shāh) all through this night, in the running heads of pp. 349–350 and in Night 671, but خرد شاه (Khirad Shāh) in Night 633; in Night 668 Ward Shāh is Sābūr's son. Kept as printed with a note that one name has probably been mistaken for the other; no emend entry. Night 671 should do the same.
+- Drafted by one helper; reviewed once by a second, who translated the Arabic before reading the draft's English. A third helper published it: read the finished English once and ran the checks, but did not compare it with the pages or the Arabic again.
+- Misprint corrected (emend.json, 1), seen in both copies: P1958L07 ومقاهم (وسقاهم).
+- P1958L09 'my wife': taken as Fakhr Tāj, whom he had asked for in 633 (noted). P1957L17 فاتوا طائعين: the people of the castles, not named.
+- P1958L16 قسمنا: qisminā, 'our share'; qasminā is possible. P1958L21 حطا فى: 'laid into', from the context. P1959L01 مجرد الخيل: 'nothing but their horses' or 'bareback' (noted). P1959L04 ولمّا: lammā, 'the two gathered up' (noted).
+- P1958L17–L18 علي four times with dots: read ʿalā.
+- No advisory; nothing skipped.
+- Looked at by the reviewer: all the pages, half a page at a time; thirteen lines beside the Toronto copy.
+- From memory only: Qurʾān 14:29; mā baqītu with a verb and ḥakā ʿalā as everyday Arabic; the diviner's sand tray.
+- Nothing waits on the owner.

@@ -396,6 +396,10 @@ Place names stand in the Norse nominative in `l` and `i` (Upplǫnd, Rogaland, H�
 | trygðamál | pledge-words | pledge |
 | Reykjanes (on Skagafjǫrðr) | left, in the nominative (the note explains) |
 | griðkona, griðka | servant-woman | servant woman |
+| Gǫnguskarðsóss, Hæringshlaup | left, in the nominative (the note explains) |
+| Steinn mjǫksiglandi | Steinn Much-Sailing |
+| Þórir haustmyrkr | Þórir Autumn-Dark |
+| útlegðarverk | outlawry-deed | deed that deserves outlawry |
 | Vestfirðir (narrower sense) | left, in the nominative (the note says which) |
 | Áss (in Vatnsdalr) | left, in the nominative (the note explains) |
 | krókaspjót | hooked-spear | hooked spear |

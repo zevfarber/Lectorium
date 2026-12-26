@@ -886,3 +886,5 @@
 - vasilisa-popovna: «шелепетье» (pp. 54, 55) is in neither Dahl nor Ushakov. Decided meanwhile: ‘girls’ frippery’, called a guess in the note and the glossary. A dictionary of the Urals or Siberian dialects might settle it.
 - vasilisa-popovna: the stresses of единова, довѣдома, эвдакаго, шелепетья, крыльчикѣ, ягинишна and Тихановъ are not confirmed (marked in the glossary), nor is that of передбанокъ; to be looked at before the voice reads the tale.
 - lisichka-sestrichka-i-volk: the long footnote with three other tellings (pp. 20–22) is summed up in the note of unit 38, not translated in full. The stress of повыбросала (given as повы́бросала) is not confirmed.
+- koshchey-bezsmertnoy-v2-2, unit 60 (p. 251): «колдася ужь кличутъ кличъ»; Afanasyev’s footnote gives only “когда”. Translated from the context as “for ever so long”, and marked as a guess in the note and the glossary.
+- English spelling: “Koshchei” in every title (parts.json changed for v2-1, v2-2, v7, v8).

@@ -961,3 +961,11 @@
 - «(в)змолился» (42) leaves a stray “(” before взмолился in `say` and `tr`: mtHere takes in only a closing bracket. The build and the checks were not changed. The same as shut-2, unit 28.
 - дивье чарство (34, 55, 59; also b-2, 80): "the Maidens' Realm" is a guess; the notes to 34 and to b-2, 80 say so.
 - «живая вода» is "the water of life" in the first telling, as in the title, and "the living water" here, as in other tales; a note to 4 joins the two.
+
+## 2026-12-26 · volshebnoe-zerkaltso-a, -b-1, -b-2, -b-3, nochnye-plyaski: established
+- volshebnoe-zerkaltso-a: «шпильку, панёсъ» (p. 10) has a thin slanting stroke over the comma, and one reader read a semicolon; given as a comma. The «1» of «ч. 1» in the note to «цякавосць» (p. 8) could also be a Roman I.
+- volshebnoe-zerkaltso-b-1: «сердце. Пусть» (p. 12) has a second point high to the right of the full stop; given as a full stop, not a colon.
+- volshebnoe-zerkaltso-b-2: the footnote on p. 16 begins «Въ ругомъ спискѣ», a misprint for «другомъ». emend.json serves the text of the tale only, so the source file keeps the print, and the note to the reader should give the right word and say so.
+- volshebnoe-zerkaltso-b-3: «православные» (footnote, p. 21): the first letter is filled with ink and looks like н; given as п, from the sense. «Кто йдетъ?» (footnote, p. 22) is kept.
+- nochnye-plyaski: thin strokes over «пора» and «будто» (p. 278) are taken for specks, not accents.
+- Two footnotes of the second telling hang in the print on words that also come earlier in the same part; their headwords in the source files are neighbouring words of the same sentence («память», «спальню»).

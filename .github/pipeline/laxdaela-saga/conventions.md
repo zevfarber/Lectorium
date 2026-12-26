@@ -198,6 +198,12 @@ Record: `../text-sources.json`.
 | Húsafell | left; the note explains |
 | Róiskelda | Róiskelda (`l`); Roskilde (`i`) |
 | Hrólfr kraki | Hrólfr kraki (`l`); Hrólfr Kraki (`i`) |
+| Arnórr kerlingarnef | Arnórr Old-Woman's-Nose |
+| Þórólfr stertimaðr / stœrimaðr | Þórólfr showy-man / proud-man (`l`); the Showy / the Proud (`i`); the notes explain |
+| Skagafjǫrðr, Miklabœr, Marbœli, Hof, Hjaltadalr, Þúfur, Reykir, Þverá, Urðskriðuhólar | left; the note explains |
+| Marbœlingar | the Marbœli-people (`l`); the people of Marbœli (`i`) |
+| Norðlendingar | Northlanders |
+| Guðdala-Starri | Guðdalir-Starri (`l`); Starri of Guðdalir (`i`) |
 | Sarpsborg | left; the note explains |
 | Mikligarðr | Mikligarðr (left; note: Constantinople) |
 | Væringjar | the Varangians (note) |
@@ -526,6 +532,12 @@ Place names stand in the Norse nominative in `l` and `i` (Raumsdalr, Sunnmœrr, 
 | erfidrápa | memorial-poem | memorial poem |
 | ganga suðr (til Róms) | walk south | go south (note: a pilgrimage) |
 | þjónosta (to the dying) | the-service | the last rites |
+| systrungr | mother's-sister's-child | cousin (whose mothers are sisters) |
+| þingmaðr | thing-man | thingman |
+| andvirki | stacks | stacks (of hay, note) |
+| virki | stronghold | wall (round a farm) |
+| lýsa vígi á hǫnd e-m | declare the-killing on hand to | declare (someone) guilty of killing |
+| skógarmenn | forest-men | outlaws |
 | ganga á mála | go on contract | enter (someone’s) pay |
 | bindaz e-m á hendr | bind oneself on (someone’s) hands | bind oneself to (someone’s) service |
 | nafnbót | title | title |

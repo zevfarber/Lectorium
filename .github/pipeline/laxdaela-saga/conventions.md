@@ -163,6 +163,8 @@ Record: `../text-sources.json`.
 | Sverðskelda | left (note: “Sword's Bog”) |
 | Sælingsdalstunga | left (note: the farm Tunga in Sælingsdalr) |
 | Hvítadalr, Svínadalr | left; the note explains |
+| Án hrísmagi | Án Brushwood-Belly |
+| Hafragil, Mjósyndi, Norðrsel | left; the note explains |
 | Gizorr hvíti | Gizorr the White |
 | Síðu-Hallr | Síðu-Hallr (`l`); Hallr of Síða (`i`) |
 | Guðmundr enn ríki | Guðmundr the Powerful (`l`); the Mighty (`i`) |
@@ -381,5 +383,8 @@ Place names stand in the Norse nominative in `l` and `i` (Raumsdalr, Sunnmœrr, 
 | handsala | handsel | make over by handshake |
 | vaðmál | homespun | homespun (note: used as money) |
 | fimtadagr | fifth-day | Thursday (note) |
+| svínsminni | pig's-memory | a pig's memory (note: a short one) |
+| við annan mann | with second man | with one other (man) |
+| sitja fyrir | sit before | lie in wait for |
 
 The famous exchange near the end (Guðrún and her son Bolli) is known in English almost word for word: build it from the grammar alone.

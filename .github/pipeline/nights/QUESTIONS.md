@@ -6700,3 +6700,16 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Qurʾān references compared with the text of the verses: 3:155, 3:166, 8:41, 39:23, 15:87, 34:10, 14:29. The notes on the high nose and the liver rest on general knowledge.
 - Advisory weighed: none; an ordinary battle. Nothing is skipped.
 - Nothing waits on the owner.
+
+## Night 645 (P1900L19–P1903L08, prepared 2026-12-26, unattended, extra run)
+- Drafted by one helper; reviewed once by a second, who translated the Arabic before reading the draft's English. A third helper published it: read the finished English once and ran the checks, but did not compare it with the pages or the Arabic again.
+- Four misprints corrected: P1901L05 واعلمو > واعلموا; P1901L14 شده > شدة (the two dots are missing in both copies); P1901L15 سيوفيهم > سيوفهم; P1903L05 طنث > طنت.
+- P1903L07 الحيلة: the horses 'hear the trick'; perhaps a slip for الجلبة, 'the din'. More than a guess would be needed to change it: kept as printed (noted).
+- P1902L20, P1903L04 القلاقل: 'rattles', by the root; which kind is not clear (noted).
+- P1902L15 وقال لهم: the speaker is not named; al-Qūrajān, by the sense (noted). P1902L16 عددكم: read ʿudadakum, 'your gear'.
+- Verse, print kept and noted: wi-dhikrī for wa-dhikrī, fa-yaḍḥū for fa-yuḍḥū.
+- Changed in review: two English sentences ('came to blows', and 'by himself', which is not in the Arabic); the note on the horses; one new glossary entry reworded, two older ones extended.
+- Looked at by the reviewer: all the pages, half a page at a time; enlarged in both copies P1901L05, L14, L15, L23, P1902L01–L04, P1903L05, L07.
+- Qurʾān 26:54 (shirdhima) was compared with the text of the verse.
+- Advisory weighed: none; al-Juland has the men who fled killed and thrown to the dogs, in one line. Nothing is skipped.
+- Nothing waits on the owner.

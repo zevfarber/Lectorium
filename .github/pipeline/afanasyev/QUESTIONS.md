@@ -995,3 +995,10 @@
 - b-1: the loose stroke over «отдать» (p. 214) and the one over «динь» (p. 215) are taken for specks; b-2: «дитки» (p. 216) has a broken и that could be taken for е.
 - The second telling is in Ukrainian and is handled as the earlier Ukrainian tales (source line: Russian voice, translation from the Ukrainian; notes give the modern Ukrainian word). Its mixed Russian and Ukrainian forms are kept; nothing is corrected.
 - The English titles have “Part VI” in the brackets, because no. 23 of Part V has the same English title with first and second tellings of its own. The printed titles differ only in word order.
+
+## 2026-12-26 · tsar-morskoy-i-vasilisa-premudraya-v6-c-1 to -c-6: established
+- c-4: three marks are corrected through emend.json: «передомъ, Вошелъ» (p. 225; the mark has the tail of a comma, one reader took it for a full stop), the closing quotation mark after «хорошо будетъ!» (p. 226), which nothing opened, and the point in «за единую ночь. вырубить» (p. 227). The last is a clear round point at the line end; it could also be a comma worn to a point, but no comma belongs there either.
+- c-6: «не́ пройдти» (p. 232) is given with the acute accent. The mark is well shaped and stands exactly over the letter, but it could be a speck; the second «не» («не проѣхати») has none.
+- c-4: a thin stroke over «на него» in Afanasyev’s note of p. 227 is taken for a speck. c-6: «погоня» (p. 231) has a filled-in о that looks like е.
+- c-5: the note of p. 229 hangs in the print on the second «жеребца»; its headword in the source file is «Объѣздишь», the word before it, because «жеребца» also stands in the sentence before.
+- c-5: «Иванъ гостинный сынъ» stands three times without its hyphen (pp. 229, 230) and is kept so.

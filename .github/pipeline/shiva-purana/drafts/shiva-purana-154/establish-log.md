@@ -16,3 +16,6 @@ Two independent readings of the whole chapter on the strongest model, 2026-12-26
 - Close: v. 40 युयुधुस्तेसुरा°. Gaps: v. 18 °मर्त्य दुःखा°, v. 28 °संभव त्वाच्च, v. 29 °श्शंख चक्र°.
 
 No footnotes on this chapter.
+
+## Drafter's comparison (2026-12-26)
+The drafter compared the whole text once more with the leaves on enlarged strips: no difference. Zoomed again: v. 7 °मुप्रेन्द्रा°.

@@ -6917,3 +6917,17 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - From memory only: Qurʾān 71:26; the Greatest Name; Mount Qāf ringing the earth.
 - Advisory weighed: none; a night battle, and a girl admired. Nothing is skipped.
 - Nothing waits on the owner.
+
+## Night 659 (P1935L01–P1937L08, prepared 2026-12-26, unattended, extra run)
+- **Skipped under §0a (owner's ruling 2026-10-16), following the precedents of Nights 432 and 634:** P1935L15–P1935L16, two lines. They tell of the wedding night of Kawkab al-Ṣabāḥ, whom P1935L14 puts at seventeen. In omit.json and gaps.json; advisory: "This night contains a passage, skipped for now, in which the tale tells of the wedding night of a girl of seventeen." Whole lines are left out, so her feelings about her father's death and the start of the order to pull the palace down (P1935L16) go too, and the next unit begins in mid-sentence.
+- The boundary is a judgment, and reversible. Kept: Gharīb's wish to marry her and his love for her (P1935L04–L09), and one clause on how the Blue King carried off and forced her mother (P1935L11; no age is given for the mother). Night 660 does not refer back to the passage; later nights are each to be weighed.
+- Drafted by one helper; reviewed once by a second, who translated the Arabic before reading the draft's English. A third helper published it: read the finished English once and ran the checks, but did not compare it with the pages or the Arabic again.
+- No misprint corrected. P1935L07 فشكره has two small points on the ه in both copies: read as -hu.
+- P1936L03 تتعب سرك: read tutʿibu sirraka, 'trouble yourself'; tatʿabu sirruka is possible. ولم أٰخذ: lam used for the future, noted.
+- P1936L19 سر: a thin stroke like an a-vowel stands over the س in both copies; the sense wants sir, 'go'.
+- P1935L11 خطفها: pointed khaṭafa, not khaṭifa as the reviewed draft had it: changed at publishing in text, romanization and glossary. About twenty published places have khaṭafa; Claude chose it, not Zev. Both are Arabic.
+- P1937L07 سبب عجيب: that a play on ʿAjīb's name is meant is only a suggestion, and the note says so.
+- Changed in review: one line of the English and one glossary entry; nothing in the text.
+- Looked at by the reviewer: all the pages, half a page at a time; beside the Toronto copy P1935L13, L16, P1936L03, L18–L19.
+- From memory only: the Daylam as a people south of the Caspian, 'a blower of a fire' for 'nobody', and the sea-horse as a wonder of the Nights.
+- Nothing waits on the owner.

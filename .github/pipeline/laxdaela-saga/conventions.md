@@ -170,6 +170,7 @@ Record: `../text-sources.json`.
 | Hólmgǫngu-Ljótr, Auðun festargarmr | Duel-Ljótr, Auðun Chain-Dog |
 | Víðdœlir | Víðidalr-men (`l`); the men of Víðidalr (`i`) |
 | Dǫnustaðir, Steinþórr gróslappi | left; the note explains |
+| Þorsteinn svarti | Þorsteinn the Black |
 | Gizorr hvíti | Gizorr the White |
 | Síðu-Hallr | Síðu-Hallr (`l`); Hallr of Síða (`i`) |
 | Guðmundr enn ríki | Guðmundr the Powerful (`l`); the Mighty (`i`) |
@@ -408,5 +409,9 @@ Place names stand in the Norse nominative in `l` and `i` (Raumsdalr, Sunnmœrr, 
 | kappsmaðr | man-of-zeal | man of (very) great pride |
 | mœðgin | mother-and-son | mother and son |
 | auðkvisi | degenerate | failure (in a family) |
+| ganga á sættir | go on settlements | break a settlement |
+| hvatamaðr | urging-man | (one) who urges (it) on |
+| brýning | whetting | whetting |
+| koma fyrir (of a man) | come for | pay for (note: be killed in return) |
 
 The famous exchange near the end (Guðrún and her son Bolli) is known in English almost word for word: build it from the grammar alone.

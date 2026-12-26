@@ -891,14 +891,17 @@
    ],
    "file": "laxdaela-saga-047.json",
    "establish": true,
-   "status": "todo",
-   "after": "Barði þar um sumarit, þat sem eptir var."
+   "status": "established",
+   "after": "Barði þar um sumarit, þat sem eptir var.",
+   "name": "Barði's answer",
+   "closing": "Þeir segja hana ráða mundu.",
+   "sha256": "9202dbfa56a3b18d5ac042aade0cf56ad5fb455d741012d7b23d47ef010e7999"
   },
   {
    "id": "laxdaela-saga-048",
    "seq": 48,
-   "pages": "168–172",
-   "cite": "chapter 55, pp. 168–172",
+   "pages": "168–171",
+   "cite": "chapter 55, pp. 168–171",
    "words": 1144,
    "starts": "at the start of chapter 55 on p. 168",
    "ends": "at the end of chapter 55, just before chapter 56 on p. 172",
@@ -907,7 +910,11 @@
    ],
    "file": "laxdaela-saga-048.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "name": "The shieling",
+   "closing": "Síðan hvarf hon aptr.",
+   "after": "Þeir segja hana ráða mundu.",
+   "sha256": "b764e898105ec7f00e8553b8caff292403aae4fb0a8579afdc8fd70666a412dc"
   },
   {
    "id": "laxdaela-saga-049",
@@ -923,13 +930,17 @@
    ],
    "file": "laxdaela-saga-049.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "name": "The sword Skǫfnungr",
+   "closing": "sér hann hjá vatni einu miklu skála ok sœkir þangat til.",
+   "after": "Síðan hvarf hon aptr.",
+   "sha256": "2da4492abc5f695b221b56ff52e380e189243f8f6f4f903592a2facf1bcb2841"
   },
   {
    "id": "laxdaela-saga-050",
    "seq": 50,
-   "pages": "176–179",
-   "cite": "chapter 58, pp. 176–179",
+   "pages": "176–178",
+   "cite": "chapter 58, pp. 176–178",
    "words": 858,
    "starts": "at the start of chapter 58 on p. 176",
    "ends": "at the end of chapter 58, just before chapter 59 on p. 179",
@@ -938,7 +949,11 @@
    ],
    "file": "laxdaela-saga-050.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "name": "Grímr the outlaw",
+   "closing": "heyra, hvat þar geriz til tíðenda, meðan Þorkell er utan.",
+   "after": "sér hann hjá vatni einu miklu skála ok sœkir þangat til.",
+   "sha256": "8cc00eb99cdbf1d74d9b44f474b70a8791746ca604496fdf2187d38308e2bedb"
   },
   {
    "id": "laxdaela-saga-051",
@@ -953,13 +968,17 @@
    ],
    "file": "laxdaela-saga-051.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "name": "The meeting at Hǫfði",
+   "closing": "Ríða nú ǫll saman um daginn út til Helgafells.",
+   "after": "heyra, hvat þar geriz til tíðenda, meðan Þorkell er utan.",
+   "sha256": "db6a28e35ed6a89411cd303849899791dc2c2c723cc039e33c2254fbd03c9bcb"
   },
   {
    "id": "laxdaela-saga-052",
    "seq": 52,
-   "pages": "182–185",
-   "cite": "chapter 60, pp. 182–185",
+   "pages": "182–184",
+   "cite": "chapter 60, pp. 182–184",
    "words": 910,
    "starts": "at the start of chapter 60 on p. 182",
    "ends": "at the end of chapter 60, just before chapter 61 on p. 185",
@@ -968,7 +987,11 @@
    ],
    "file": "laxdaela-saga-052.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "name": "The leek garden",
+   "closing": "ríða þeir inn í Dali ok fyrst heim í Tungu.",
+   "after": "Ríða nú ǫll saman um daginn út til Helgafells.",
+   "sha256": "e31f78810097133cc6239df22fa87deed5ce455aaa03369b60355914e5f19da4"
   },
   {
    "id": "laxdaela-saga-053",
@@ -984,7 +1007,8 @@
    ],
    "file": "laxdaela-saga-053.json",
    "establish": true,
-   "status": "todo"
+   "status": "todo",
+   "after": "ríða þeir inn í Dali ok fyrst heim í Tungu."
   },
   {
    "id": "laxdaela-saga-054",

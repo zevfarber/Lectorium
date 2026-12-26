@@ -50,12 +50,12 @@
 | laxdaela-saga-044 | Svínadalr | chapter 49, pp. 155–159 | established |
 | laxdaela-saga-045 | Óláfr's settlement | chapters 50–51, pp. 159–163 | established |
 | laxdaela-saga-046 | Þorgerðr rides west | chapters 52–53, pp. 163–166 | established |
-| laxdaela-saga-047 |  | chapter 54, pp. 166–168 | todo |
-| laxdaela-saga-048 |  | chapter 55, pp. 168–172 | todo |
-| laxdaela-saga-049 |  | chapters 56–57, pp. 172–176 | todo |
-| laxdaela-saga-050 |  | chapter 58, pp. 176–179 | todo |
-| laxdaela-saga-051 |  | chapter 59, pp. 179–182 | todo |
-| laxdaela-saga-052 |  | chapter 60, pp. 182–185 | todo |
+| laxdaela-saga-047 | Barði's answer | chapter 54, pp. 166–168 | established |
+| laxdaela-saga-048 | The shieling | chapter 55, pp. 168–171 | established |
+| laxdaela-saga-049 | The sword Skǫfnungr | chapters 56–57, pp. 172–176 | established |
+| laxdaela-saga-050 | Grímr the outlaw | chapter 58, pp. 176–178 | established |
+| laxdaela-saga-051 | The meeting at Hǫfði | chapter 59, pp. 179–182 | established |
+| laxdaela-saga-052 | The leek garden | chapter 60, pp. 182–184 | established |
 | laxdaela-saga-053 |  | chapters 61–62, pp. 185–189 | todo |
 | laxdaela-saga-054 |  | chapter 63, pp. 189–194 | todo |
 | laxdaela-saga-055 |  | chapter 64, pp. 194–197 | todo |

@@ -7369,3 +7369,15 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Closed up and left so: P2004L01 انهامحبوبته; P2005L05 لكان (لك ان); P2005L10 الّاوقد; P2005L15, P2007L12, P2008L04 and P2010L02 السعيدان; P2005L19 ينظرهافى; P2006L03 اوعاقها; P2006L09 الّاما; P2006L19 ميتابين; P2007L20 مظلومالانصرنه; P2007L21 لاتمنعه; P2008L20 مابي; P2009L10 لااطلقها; P2009L11 الّاطلاقها; P2010L05 دعابدواة; P2011L10 مايكفيك; P2011L11 قدمات; P2011L12 بشرّبال; P2011L21 مقرّبانك and مقرّبانه. Wrongly divided and written by the word: P2011L12 ما بالك, P2011L13 بعدلك, P2011L20 هَوَاهَا غَدَا.
 - The running heads and the signature at the foot of p. 2010 are not transcribed. Heading: P2007L11 وحكي ايضا (a new tale, inside Night 691). Night 693 is still open at P2011L21.
 - Nothing waits on the owner.
+
+## Night 689 (P2000L19–P2003L10, prepared 2026-12-26, unattended, extra run)
+- Drafted by one helper; reviewed once by a second, who translated the Arabic before reading the draft's English. Published by a third on 2026-12-26, who ran the checks and read the finished English once, without the page images.
+- One tale, Hārūn al-Rashīd and Jamīl ibn Maʿmar, continued. Title from the page heading of pp. 391–392; pp. 393–394 are headed حكاية جميل قدام هارون الرشيد عن فتى من بني عذرة, a possible title from Night 690 on.
+- Misprints corrected (emend.json, 3), seen in both copies: P2001L03 قاقمت (فاقمت), P2001L20 فاقتي (ناقتي), P2003L08 الديباح (الديباج).
+- P2001L09 وعيّ: kept; ʿayy is a verbal noun of ʿawā, 'howl' (Lisān al-ʿArab, Tāj al-ʿArūs), noted.
+- P2001L19 في صدرها: 'in the heart of it'; the front of the plain is possible, noted.
+- P2002L21 السوأل: the hamza on the alif is the print's, as in Nights 570 and 680; kept, noted.
+- Verse as printed: P2002L15 بِاهِتُ, L16 ثَابِتٌ (the rhyme wants -tu; the sign lies on its side but is -un in both copies), L18 لَهَ; all noted.
+- Looked at by the reviewer: all the pages, half a page at a time; the four verse lines and four prose lines beside the Toronto copy.
+- From memory only: riqqat al-ḥāshiya as fine breeding; the pupil as the small figure in the eye.
+- Nothing waits on the owner.

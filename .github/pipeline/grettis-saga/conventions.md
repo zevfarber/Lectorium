@@ -355,6 +355,9 @@ Place names stand in the Norse nominative in `l` and `i` (Upplǫnd, Rogaland, H�
 | Hraundœlir | the-Hraundalr-people | the Hraundalr people |
 | blendingr | half-breed | half-troll |
 | þurs | giant | giant |
+| Áss (in Borgarfjǫrðr) | left, in the nominative (the note explains) |
+| Hallmundarkviða | Hallmundarkviða | the Lay of Hallmundr |
+| hamarsbúi | cliff-dweller | cliff-dweller |
 | Vestfirðir (narrower sense) | left, in the nominative (the note says which) |
 | Áss (in Vatnsdalr) | left, in the nominative (the note explains) |
 | krókaspjót | hooked-spear | hooked spear |

@@ -22,3 +22,7 @@ Two independent readings of the whole chapter on the strongest model, 2026-12-26
 - Gaps: v. 16 मन्दर शैल°, v. 19 भयं करः, v. 20 विलेलि हानो, v. 34 गतान्व योऽहं. Close: v. 29 तुमहेश्वरस्य, v. 35 तेनापिभवेत्, v. 37 समाराध्यपुरा°, v. 43 ततस्तुदेवैर्, v. 46 °राजंस्वमंधकं.
 
 No footnotes of the print were seen.
+
+## Looked at once more by the drafter (26 Dec 2026)
+- The leaves were read against this text once more on enlarged strips (r1/strips130.py), at reading speed and not letter by letter: no difference.
+- Zoomed: v. 34 गतान्व योऽहं (gap clear), v. 36 प्रवर्तेत पशून् स्वतेजसः and v. 37 समाराध्यपुरात्रिपंकजं (त्रि, worn): as settled. The second halves of vv. 36 and 37 are lines of twelve syllables (jagatī) and scan so; they are not lines with something added.

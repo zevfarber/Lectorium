@@ -18,3 +18,8 @@ Two independent readings of the whole chapter on the strongest model, 2026-12-26
 ## Printed as it stands
 - v. 8 °पदांवुजम्; v. 16 कत्तृणान्; v. 34 युधाः (the sense wants धृतायुधाः); v. 41 दुःष्करं; colophon द्वितीतायां.
 - Gaps: v. 16 स मस्तान्, v. 17 गजाइ वहरिभ्यश्च (for गजा इव हरिभ्यश्च), v. 34 धृता युधाः. Close: v. 20 रक्षरक्षाभितोविप्र, v. 36 विनेदुरसुराःसर्वे, v. 42 °तांस्तान्हिमृतान्.
+
+## Looked at once more by the drafter (26 Dec 2026)
+- The leaves were read against this text once more on enlarged strips (r1/strips130.py), at reading speed and not letter by letter: no difference. The lines at the fold (foot of n0607, head of n0608) are pressed flat and were read with the help of the sense.
+- Zoomed: v. 8 °पदांवुजम्: a clean open loop, व, as settled. v. 39 बुद्धिमंतश्च: the loop is pinched and partly filled, unlike the व of विचार्य beside it; a worn ब, as settled. v. 26 तद्गुणान्: the u-sign is there, unlike मद्गणान् in v. 21.
+- Footnote to v. 50: the print has आकित्व°; अकित्त्व° may be meant (the form has the strong vowel, ववर्षुः for ववृषुः).

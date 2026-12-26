@@ -7222,3 +7222,15 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Looked at by the reviewer: all the pages, half a page at a time; nine lines beside the Toronto copy.
 - From memory only: Qurʾān 19:26, 55:14; kohl for the newborn. The vowels of Ṣalṣāl and Dāl are ours.
 - Nothing waits on the owner.
+
+## Night 679 (P1973L11–P1975L02, prepared 2026-12-26, unattended, extra run)
+- Drafted by one helper; reviewed once by a second, who translated the Arabic before reading the draft's English. A third helper published it: read the finished English once and ran the checks, but did not compare it with the pages or the Arabic again.
+- Misprints corrected (emend.json, 5 entries for 4 misprints), each seen in both copies: P1973L14 لا طرقات (الطرقات, two entries); P1973L22 سمرقنذ (سمرقند); P1974L02 الامول (الاموال); P1974L09 ووصلث (ووصلت).
+- P1973L19–L20 نورين: a city not identified; Nūrīn is a guess (noted).
+- P1973L21 وركب: Murād Shāh, or the lord of Nūrīn with as many again (noted).
+- P1974L16 لا يبرز: read as a prohibition; 'none comes out' is possible. نادى there has one small dot in both copies, kept as archived.
+- P1974L07 gives Zilzāl forty thousand marids; Night 677 has smaller numbers. Left as it stands.
+- Kept joined: لانعلم, ياقوم, وارادان.
+- Looked at by the reviewer: all the pages, half a page at a time; fifteen lines beside the Toronto copy.
+- From memory only: Balkh in Khurāsān; Akhlāṭ on Lake Van; the seven earths; kissing the knee as submission; ikhsaʾ as said to a dog.
+- Nothing waits on the owner.

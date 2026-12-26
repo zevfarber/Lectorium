@@ -7095,3 +7095,16 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - From memory only: the Quran's words on creating and shaping, and ḥizb Allāh; Rustam as the hero of Persian legend; dhubāb of a sword; libās as drawers.
 - At publishing: the note on P1950L17 now also says that Night 661 has Fakhr Tāj at Kūfa, which does not go with what Rustam tells here. The contradiction is the edition's own.
 - Nothing waits on the owner.
+
+## Night 668 (P1953L01–P1955L02, prepared 2026-12-26, unattended, extra run)
+- Drafted by one helper; reviewed once by a second, who translated the Arabic before reading the draft's English. A third helper published it: read the finished English once and ran the checks, but did not compare it with the pages or the Arabic again.
+- No misprints corrected.
+- P1953L08 ومر: the letter after the و is blotted in both copies; read murra, 'go along'.
+- P1953L09 من عسكره: taken as Gharīb's army (noted). P1953L14 آمنين: why the Persians felt safe without Rustam is not said (noted).
+- P1954L08–L09 ورد شاه, وردشاه: the vowels of Ward Shāh are ours (noted). P1954L19 علي: printed with dots, read ʿalā.
+- P1953L05 واهلكه واخرب: read as plain imperfects after la-asīranna, and ukharribu; ukhribu is possible.
+- Changed in review: one line of English, one note, three glosses reworded, one extension added.
+- Looked at by the reviewer: all the pages, pp. 344–345 half a page at a time; beside the Toronto copy P1953L07–L09, part of P1954L14, P1955L01–L02.
+- From memory only: the 'white face' of honour and the 'black face' of disgrace.
+- Advisory weighed: none; an ordinary battle. Nothing is skipped.
+- Nothing waits on the owner.

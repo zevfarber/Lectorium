@@ -740,6 +740,10 @@ Record: `../text-sources.json`.
 | lagarétting | law-righting (`l`); point of law (`i`) |
 | kjósa sókn undir sik | choose under oneself (`l`); reserve to oneself the right to prosecute (`i`) |
 | e-m bregðr í brún | start in the-brow (`l`); be taken aback (`i`) |
+| sakaraðili | the-suit's-plaintiff (`l`); the rightful plaintiff (`i`) |
+| verja lýriti | forbid by-a-ban (`l`); forbid by lawful ban (`i`) |
+| láta dœma (vǫrnina) | let judge (`l`); have (the defence) put to judgment (`i`) |
+| hvárirtveggju váttarnir | both-sets-of the-witnesses (`l`); both sets of witnesses (`i`) |
 
 Place names stand in the Norse nominative in `l` and `i` (Vǫllr, Rangárvellir, Laxárdalr, Hvítá, Vík).
 

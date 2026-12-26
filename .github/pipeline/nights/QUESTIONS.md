@@ -7234,3 +7234,15 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Looked at by the reviewer: all the pages, half a page at a time; fifteen lines beside the Toronto copy.
 - From memory only: Balkh in Khurāsān; Akhlāṭ on Lake Van; the seven earths; kissing the knee as submission; ikhsaʾ as said to a dog.
 - Nothing waits on the owner.
+
+## Night 680 (P1975L03–P1977L15, prepared 2026-12-26, unattended, extra run)
+- Drafted by one helper; reviewed once by a second, who translated the Arabic before reading the draft's English. A third helper published it: read the finished English once and ran the checks, but did not compare it with the pages or the Arabic again.
+- **A new tale begins inside this night** (P1976L16, heading وحكي ايضا). As in Night 624, the night keeps the title of the tale that ends; 681 takes the new one. The part name gives both. The name is written ʿAbd Allāh, as in the earlier nights. ʿUtba's father الجبان is read al-Jabbān, a guess (noted).
+- Misprint corrected (emend.json, 1), seen in both copies: P1976L08 غليهما (عليهما).
+- P1975L12 اي شيء وصفك: read as waṣfuka, 'your description' (noted). P1976L08 هو وولده: read with 'his doings'; 'rebuked him, him and his son' is as good.
+- Verse copied with its marks; odd ones kept and noted: P1977L01 دَنفِ, L02 مُتَوَقِّدٌ, L03 فْالْبَدْرُ, L08 وَاَهْتَاجَ, L10 وَمُوَازِرٌ, L11 الْهُوَانُ. P1976L22 is translated by the print's wasāwisu; wasāwisa is possible (noted).
+- P1976L09, the king and his son crucified, is told in one word: no advisory, nothing skipped.
+- Kept joined: السعيدان, عبدالله. سوأل kept with its hamza (noted).
+- Looked at by the reviewer: all the pages; three lines of p. 367 and P1977L01–L15 except L06 beside the Toronto copy.
+- From memory only: ālāʾ in Sura 55; Kisrā = Khosrow; the night phantom as a theme of love poetry. Metre scanned by hand on most lines, not all.
+- Nothing waits on the owner.

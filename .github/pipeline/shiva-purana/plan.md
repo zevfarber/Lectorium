@@ -153,11 +153,11 @@
 | shiva-purana-147 |  |  | established |
 | shiva-purana-148 |  |  | established |
 | shiva-purana-149 |  |  | established |
-| shiva-purana-150 |  |  | todo |
-| shiva-purana-151 |  |  | todo |
-| shiva-purana-152 |  |  | todo |
-| shiva-purana-153 |  |  | todo |
-| shiva-purana-154 |  |  | todo |
+| shiva-purana-150 |  |  | established |
+| shiva-purana-151 |  |  | established |
+| shiva-purana-152 |  |  | established |
+| shiva-purana-153 |  |  | established |
+| shiva-purana-154 |  |  | established |
 | shiva-purana-155 |  |  | todo |
 | shiva-purana-156 |  |  | todo |
 | shiva-purana-157 |  |  | todo |

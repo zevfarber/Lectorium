@@ -7539,3 +7539,13 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Kept as printed and noted: P2030L23 علي for على; P2031L09 اخطب ابنتك without li-. P2028L19 لتتبرك kept, as in Night 699.
 - Doubtful, noted: P2030L20 حمل (ḥimal, our vowels); P2030L23 العقوص and تشن (sense from the context).
 - Nothing waits on the owner.
+
+## Night 701 (P2031L18–P2034L04, prepared 2026-12-26, unattended, extra run)
+- Drafted by one helper; reviewed once by a second, who translated the Arabic before reading the draft's English. Published by a third on 2026-12-26, who ran the checks and read the finished English once, without the page images.
+- **Skipped under §0a (owner's ruling 2026-10-16), following Nights 697 and 698:** P2032L04–P2032L05, two lines of innuendo on the dyer's appetite for both sexes, told as he catches sight of the young woman and the merchant's son. In omit.json and gaps.json; advisory: "This night contains a passage, skipped for now, in which a grown man’s sexual appetite is described as he catches sight of a young woman and a beardless youth, whose age the tale does not give."
+- Why: no act is told and no age is given, so this is a judgment, decided meanwhile, and a close one; in doubt the stricter reading was taken. The owner may rule otherwise.
+- Kept: the dyer's saying about butter on a pastry (P2032L14–L15), which may carry the same innuendo but does not say so; the undressing (P2033), which is a theft of clothes.
+- Misprints corrected (emend.json, 7 entries): P2031L22 بعيد اعنها (بعيدا عنها), P2032L09 وانار بيتهما (وانا ربيتهما), P2032L19 قمرحبا (فمرحبا), P2033L17 ققلت (فقلت), P2034L01 حوأبحك (حوائجك).
+- Rare words settled from Dozy's Supplement, which cites these lines: P2032L10 خسعا (near to ruin), P2033L07 ابهل (for ابله).
+- Doubtful, noted: P2032L13 اسكن; P2033L12 ستر.
+- Nothing waits on the owner.

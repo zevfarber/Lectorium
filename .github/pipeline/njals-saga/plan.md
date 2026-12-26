@@ -91,8 +91,8 @@
 | njals-saga-085 | Ásgrímr asks for support | chapter 139, pp. 339–343 | published |
 | njals-saga-086 | The suits are declared at the Law Rock | chapters 140–141, pp. 343–348 | published |
 | njals-saga-087 | Mǫrðr presents his case | chapter 142 (part 1 of 3), pp. 348–353 | published |
-| njals-saga-088 |  | chapter 142 (part 2 of 3), pp. 353–355 | todo |
-| njals-saga-089 |  | chapter 142 (part 3 of 3), pp. 355–359 | todo |
+| njals-saga-088 | Eyjólfr challenges the jury | chapter 142 (part 2 of 3), pp. 353–356 | established |
+| njals-saga-089 |  | chapter 142 (part 3 of 3), pp. 356–359 | todo |
 | njals-saga-090 |  | chapter 143, pp. 359–361 | todo |
 | njals-saga-091 |  | chapter 144 (part 1 of 2), pp. 361–365 | todo |
 | njals-saga-092 |  | chapter 144 (part 2 of 2), pp. 365–368 | todo |

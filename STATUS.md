@@ -2,7 +2,7 @@
 
 Generated from the repository by `.github/scripts/build_status.py` on every change to the library or a production folder. **This file is the status. Do not report status from notes, old plans, memory or scheduled-task prompts; read this file (or re-run the script).**
 
-_Last changed: 2026-12-26 20:10 UTC_
+_Last changed: 2026-12-26 20:12 UTC_
 
 Counting rule: a work is finished when its production folder has a `DONE` file, or when it has no production folder at all. Parts listed under "set aside" are in the work's `BLOCKED` file and wait for a decision; the queue moves past them.
 
@@ -50,15 +50,15 @@ Counting rule: a work is finished when its production folder has a `DONE` file, 
 - **Book of the Dead of Ani** (`ani`) — FINISHED: 51 of 51 parts published
 - **The Kalpasūtra** (`kalpasutra`) — FINISHED: 32 of 32 parts published
 - **Chunhyang (The Song of the Faithful Wife Chunhyang)** (`chunhyang`) — ON HOLD, source record (see below): 17 of 43 parts published
-- **Afanasyev’s Russian Fairy Tales** (`afanasyev`) — WORKING NOW: 183 of 409 parts published
-- **The Rāmāyaṇa of Vālmīki** (`ramayana`) — waiting in line: 259 of 648 parts published
+- **Afanasyev’s Russian Fairy Tales** (`afanasyev`) — WORKING NOW: 184 of 409 parts published
+- **The Rāmāyaṇa of Vālmīki** (`ramayana`) — waiting in line: 261 of 648 parts published
 
 ## Run 4 (`queue-run4.txt`)
 
 - **The Song of the Cid** (`cid`) — FINISHED: 51 of 51 parts published
 - **The Book of Arda Viraf (Ardā Wirāz Nāmag)** (`arda-wiraz`) — FINISHED: 29 of 29 parts published
 - **The Dhammapada** (`dhammapada`) — FINISHED: 27 of 27 parts published
-- **The Śiva Purāṇa** (`shiva-purana`) — WORKING NOW: 170 of 464 parts published
+- **The Śiva Purāṇa** (`shiva-purana`) — WORKING NOW: 171 of 464 parts published
 
 ## The Nights run
 

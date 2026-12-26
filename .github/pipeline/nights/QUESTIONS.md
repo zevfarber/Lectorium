@@ -7346,3 +7346,15 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Looked at by the reviewer: all the pages, half a page at a time; fourteen of the seventeen verse lines enlarged whole; a few lines beside the Toronto copy.
 - From memory only: Ibrāhīm al-Mawṣilī died in 804; the ṭaylasān; the raṭl as a cup; the by-name as too familiar.
 - Nothing waits on the owner.
+
+## Night 688 (P1998L07–P2000L18, prepared 2026-12-26, unattended, extra run)
+- Drafted by one helper; reviewed once by a second, who translated the Arabic before reading the draft's English. A third helper published it: read the finished English once and ran the checks, but did not compare it with the pages or the Arabic again.
+- The tale of Abū Isḥāq al-Mawṣilī and Abū Murra ends in it and the tale of Hārūn al-Rashīd and Jamīl ibn Maʿmar begins (P2000L05). Title from the page heading of pp. 389–390.
+- Misprints corrected (emend.json, 2), seen in both copies: P2000L04 ناخذتها (فاخذتها), P2000L12 ووأيته (ورأيته).
+- Verse as printed: P1999L07 وَالَّرَنْدِ and L08 وَاَبْدَتَ, noted; L02 فعُدْنَ (a small dark block in place of the vowel, in both copies), L07 بالْبَانِ, L09 دَنى and يَمَلّ, L10 الدَارِ, only in the glossary.
+- P1999L03 فَرِيْقًا: 'a company now gone' is our reading; the Arabic says only 'a company'. L02 اَبِيْنُ with bi-: 'laid my secrets bare'; ubīnu would be usual, the print has a.
+- P1999L01 اللِّوَا: taken as the winding sands; it can also be a place.
+- The three lines P1999L09–L11 are also in Night 417, with small differences of pointing.
+- Looked at by the reviewer: all the pages, half a page at a time; the 13 verse lines and seven prose lines enlarged beside the Toronto copy.
+- From memory only: Abū Murra a by-name of Iblīs; Jamīl died about 701; rand taken for the bay; the wording of the greeting to a caliph.
+- Nothing waits on the owner.

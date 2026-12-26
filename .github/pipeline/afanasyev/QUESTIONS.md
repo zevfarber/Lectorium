@@ -844,3 +844,8 @@
 - «кули-мули» is translated "hotch-potch", a guess from the context; no source for the word was found.
 - «съ первыхъ-то годовъ» (p. 242) does not fit a story in which only a year or so has passed; kept as printed and translated as it stands.
 - «пошла-сбросила» (p. 241): the hyphen is worn to a point; one of the two readings took it for a space.
+
+## 2026-12-26 · tsarevna-lyagushka-b (Part II no. 23, second telling)
+- Decided meanwhile, from knowledge, no dictionary opened: «пихтель» is a pestle (the note says "seems"; its stress is not certain); «крылушка» may be singular or plural.
+- Afanasyev’s footnote 9 (the crayfish brings back the egg) is translated in full in the note of the unit where the egg is taken out of the duck; the note at the first «яичко» points to it.
+- For the voice, when audio is resumed: «известь» is the verb извести́, not и́звесть; the stress of «спаги» (спаги́) and of «за маре» (за́ маре) may be misplaced.

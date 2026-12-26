@@ -191,6 +191,13 @@ Record: `../text-sources.json`.
 | Ljáeyrr, Steingrímsfjǫrðr | left; the note explains |
 | Bjarnarey, Stafey, Skǫfnungsey | left; the note explains |
 | Bolli enn prúði | Bolli the Splendid |
+| Magnús enn góði | Magnús the Good |
+| Arnórr jarlaskáld | Arnórr jarls'-poet (`l`); Arnórr Jarls'-Poet (`i`) |
+| Ari enn sterki | Ari the Strong |
+| Skógverjakyn | the-Skógar-people's-kin (`l`); the family of the people of Skógar (`i`) |
+| Húsafell | left; the note explains |
+| Róiskelda | Róiskelda (`l`); Roskilde (`i`) |
+| Hrólfr kraki | Hrólfr kraki (`l`); Hrólfr Kraki (`i`) |
 | Sarpsborg | left; the note explains |
 | Mikligarðr | Mikligarðr (left; note: Constantinople) |
 | Væringjar | the Varangians (note) |
@@ -512,6 +519,13 @@ Place names stand in the Norse nominative in `l` and `i` (Raumsdalr, Sunnmœrr, 
 | vǫluleiði | sibyl’s-grave | sibyl’s grave |
 | pellsklæði | costly-stuff-clothes | clothes of costly silk (note: probably) |
 | glaðel | lance | lance |
+| nauðleytamenn | kinsfolk-men | those closely bound (to him) |
+| staðr (of a church) | church-place | church estate |
+| einsetukona | hermitess | anchoress |
+| lagamaðr | law-man | man of law |
+| erfidrápa | memorial-poem | memorial poem |
+| ganga suðr (til Róms) | walk south | go south (note: a pilgrimage) |
+| þjónosta (to the dying) | the-service | the last rites |
 | ganga á mála | go on contract | enter (someone’s) pay |
 | bindaz e-m á hendr | bind oneself on (someone’s) hands | bind oneself to (someone’s) service |
 | nafnbót | title | title |

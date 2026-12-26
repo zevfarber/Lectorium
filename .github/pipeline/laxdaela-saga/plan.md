@@ -68,9 +68,9 @@
 | laxdaela-saga-062 | The dream of the beard | chapter 74, pp. 218–221 | established |
 | laxdaela-saga-063 | The price of Hjarðarholt | chapter 75, pp. 221–224 | established |
 | laxdaela-saga-064 | The ferry at Easter | chapters 76–77, pp. 224–228 | established |
-| laxdaela-saga-065 |  | chapter 78, pp. 228–234 | todo |
-| laxdaela-saga-066 |  | chapters 79–80, pp. 234–238 | todo |
-| laxdaela-saga-067 |  | chapters 81–83, pp. 238–242 | todo |
-| laxdaela-saga-068 |  | chapter 84, pp. 242–246 | todo |
-| laxdaela-saga-069 |  | chapters 85–86, pp. 246–250 | todo |
-| laxdaela-saga-070 |  | chapters 87–88, pp. 250–253 | todo |
+| laxdaela-saga-065 | The one she loved most | chapter 78, pp. 228–233 | established |
+| laxdaela-saga-066 | The grey bull | chapters 79–80, pp. 234–238 | established |
+| laxdaela-saga-067 | A friend in the north | chapters 81–83, pp. 238–242 | established |
+| laxdaela-saga-068 | Two summonses at a haystack | chapter 84, pp. 242–246 | established |
+| laxdaela-saga-069 | Gifts on the road | chapters 85–86, pp. 246–250 | established |
+| laxdaela-saga-070 | The ice on the river | chapters 87–88, pp. 250–253 | established |

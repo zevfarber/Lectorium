@@ -21,3 +21,9 @@ Two independent readings of the whole chapter on the strongest model, 2026-12-26
 - n0414, number 1: आत्मनेपदमार्षम्. It belongs to chapter 49, v. 38 (see the log of part 142).
 
 No reader's ink on this chapter. The library's digital stamp lies over vv. 24–25 on n0415; the letters are legible.
+
+## Third comparison (drafter, 2026-12-26, in scratch)
+The whole text compared once with the leaves n0414 to n0417 on strips: no difference. v. 14 the ligature again read ह्नु; v. 27 ष by sense, as before; the stray dots are flecks. v. 31 शिवां शम्भुं: both dots clear. v. 21 षोडशारं is ṣoḍaśa + aram, 'sixteen, quickly' (vv. 22–23 name sixteen ladies): no misprint.
+
+## Fourth comparison (reviewer, 2026-12-26)
+The whole text compared once by eye with the leaves n0414 to n0417 on overlapping strips, before the draft's English was opened: no difference. The dots listed above were seen again and taken as flecks; nothing was enlarged further.

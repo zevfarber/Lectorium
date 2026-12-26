@@ -21,3 +21,9 @@ Two independent readings of the whole chapter on the strongest model, 2026-12-26
 
 ## Footnotes of the print, not in the text
 - n0529, 1, over धनुषं (v. 6): पुंस्त्वमार्षम् (from the first reader's notes). n0530, 1, over नादयन् (v. 33): पृथक्कर्तृत्वमाश्रित्यैकवचनम्.
+
+## Drafter's comparison (2026-12-26)
+The drafter compared the whole text once more with the leaves on enlarged strips: no difference. Zoomed again: vv. 4, 24, 27, 40, 44. V. 24: the last letters of the half-verse are worn; the sign after र can be read ी (then °धरी), as the log says.
+
+## Reviewer (2026-12-26)
+V. 41 °मेतन्ददस्व is no misprint: etam + dadasva, with -m written -n before d-, 'this' agreeing with the masculine varam.

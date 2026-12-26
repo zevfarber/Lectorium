@@ -949,3 +949,10 @@
 - Guesses, marked in the notes: сима as "wall" (the print glosses it only крѣпость), "poods" for the seven-hundred mace, "chimes" for прозвончики, the trapdoor for западня, лоушка = ловушка.
 - Stresses not confirmed in a dictionary, to be looked at before the voice reads the tale: растанье, тожно, сима, прозвончикъ, навохрить, лопоть, лоушка, шелкову (marked uncertain in the glossary); отселя, негораздо, ягишна (not marked).
 - The shared entry for «по» lacks ‘after, upon’ (по пріѣздѣ) and has no room for it under 260 characters.
+
+## 2026-12-26 · vedma-i-solntseva-sestra, tsarevna-lyagushka-v7, finist-yasny-sokol-v7-1, -2: established
+- vedma-i-solntseva-sestra: «старъ-человѣкъ, а съѣстъ» (p. 281) has only a point in the print; given as a worn comma, probable only. «принялся̀» (p. 281): one reader took the mark for a speck; given as an accent.
+- tsarevna-lyagushka-v7: «до тогда-бъ и спрашивала» (p. 173) is corrected to «да тогда-бъ»; the о is clear. «ѣла я-кушала» (p. 169), with its hyphen after я, is kept.
+- finist-yasny-sokol-v7-1: a closing quotation mark that nothing opened (p. 4) is taken out, as in zhar-ptitsa-i-sery-volk. «чуть ни прыгнула» (p. 2) is kept, though one expects «не».
+- finist-yasny-sokol-v7-2: «слышалъ» (p. 6) has a stub under the ш, and one reader read «слыщалъ»; given as a damaged ш. If it is a щ, it is a misprint and the corrected text is the same. «не ѣздила» (p. 7): a thin detached stroke over the е, which one reader took for an acute, is taken for a speck.
+- The English titles of finist-yasny-sokol-v7-1 and -2 are the same as those of the tale from Part VIII (finist-yasny-sokol-1, -2), as with the other tales that stand in two parts of the edition.

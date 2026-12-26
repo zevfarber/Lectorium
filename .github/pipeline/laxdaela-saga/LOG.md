@@ -63,3 +63,4 @@
 - 2026-12-26 · laxdaela-saga-053, 054, 055, 056, 057, 058 · established · chapters 61 to 69, pp. 185–208 · two independent readings from the page images: no letter or mark different; a third helper read all the pages once against the text at 230 dpi and the doubtful places on zooms · corrected: 188.20, 190.16, 195.6, 197.16, 204.14 (QUESTIONS.md) · last page of 055 put right in parts.json · pinned
 - 2026-12-26 · laxdaela-saga-049 · published · 63 units; drafted by one helper, reviewed by another in two passes against pp. 172–176; 70 new glossary forms; one LEXICON entry (vinfengis)
 - 2026-12-26 · laxdaela-saga-050 · published · 45 units; drafted by one helper, reviewed by another in two passes against pp. 176–178; 57 new glossary forms; no LEXICON entry
+- 2026-12-26 · laxdaela-saga-051 · published · 48 units; drafted by one helper, reviewed by another in two passes against pp. 179–182; 54 new glossary forms; one LEXICON entry (illfúsastr)

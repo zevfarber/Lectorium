@@ -177,6 +177,7 @@ Record: `../text-sources.json`.
 | Eyrbyggjar | the Eyrbyggjar (`l`); the people of Eyrr (`i`) |
 | Hǫrðadalr, Áss, Kroppr, Tvídœgra, Fiskivǫtn | left; the note explains |
 | Skǫfnungr | Skǫfnungr (left; the note explains) |
+| Haukadalsá, Hǫfði (crag), Lœkjarskógr, Skógarstrǫnd | left; the note explains |
 | Gizorr hvíti | Gizorr the White |
 | Síðu-Hallr | Síðu-Hallr (`l`); Hallr of Síða (`i`) |
 | Guðmundr enn ríki | Guðmundr the Powerful (`l`); the Mighty (`i`) |
@@ -436,6 +437,12 @@ Place names stand in the Norse nominative in `l` and `i` (Raumsdalr, Sunnmœrr, 
 | málavǫxtr | state-of-the-case | how things stand |
 | þungr hugr | heavy mind | ill will |
 | ákafamaðr | impetuous-man | hot-headed man |
+| spánnýr | brand-new | quite new |
+| rekin ván / borin ván | driven hope / borne hope | no hope (left) |
+| ættvíg | family-killings | killings within the family |
+| friðkaup | peace-purchase | price to pay for peace |
+| undirmál | under-words | crafty words |
+| samlendr | in-the-same-land | in this land (note: two meanings) |
 | koma fyrir (of a man) | come for | pay for (note: be killed in return) |
 
 The famous exchange near the end (Guðrún and her son Bolli) is known in English almost word for word: build it from the grammar alone.

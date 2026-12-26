@@ -2,7 +2,7 @@
 
 Generated from the repository by `.github/scripts/build_status.py` on every change to the library or a production folder. **This file is the status. Do not report status from notes, old plans, memory or scheduled-task prompts; read this file (or re-run the script).**
 
-_Last changed: 2026-12-26 21:14 UTC_
+_Last changed: 2026-12-26 21:33 UTC_
 
 Counting rule: a work is finished when its production folder has a `DONE` file, or when it has no production folder at all. Parts listed under "set aside" are in the work's `BLOCKED` file and wait for a decision; the queue moves past them.
 
@@ -51,18 +51,18 @@ Counting rule: a work is finished when its production folder has a `DONE` file, 
 - **The Kalpasūtra** (`kalpasutra`) — FINISHED: 32 of 32 parts published
 - **Chunhyang (The Song of the Faithful Wife Chunhyang)** (`chunhyang`) — ON HOLD, source record (see below): 17 of 43 parts published
 - **Afanasyev’s Russian Fairy Tales** (`afanasyev`) — WORKING NOW: 201 of 418 parts published
-- **The Rāmāyaṇa of Vālmīki** (`ramayana`) — waiting in line: 274 of 648 parts published
+- **The Rāmāyaṇa of Vālmīki** (`ramayana`) — waiting in line: 280 of 648 parts published
 
 ## Run 4 (`queue-run4.txt`)
 
 - **The Song of the Cid** (`cid`) — FINISHED: 51 of 51 parts published
 - **The Book of Arda Viraf (Ardā Wirāz Nāmag)** (`arda-wiraz`) — FINISHED: 29 of 29 parts published
 - **The Dhammapada** (`dhammapada`) — FINISHED: 27 of 27 parts published
-- **The Śiva Purāṇa** (`shiva-purana`) — WORKING NOW: 183 of 464 parts published
+- **The Śiva Purāṇa** (`shiva-purana`) — WORKING NOW: 185 of 464 parts published
 
 ## The Nights run
 
-- **The Thousand and One Nights** — in progress: 675 nights published. Last log line: 2026-12-26T21:12Z (unattended, extra run) · Night 676 (P1968L01–P1969L19) · 34 units · nothing skipped (P1969L01–L10 weighed under 0a, kept) · 416 words · check
+- **The Thousand and One Nights** — in progress: 681 nights published. Last log line: 2026-12-26T21:31Z (unattended, extra run) · PDF 2018–2025 (pp. 1996–2003) · 174 lines, 27 of verse · two readings by two helpers, each blind to the other; compa
 
 ## Not on any queue, not finished
 

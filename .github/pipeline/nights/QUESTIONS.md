@@ -7523,3 +7523,12 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Misprints corrected (emend.json, 3 entries), seen in both copies: P2025L11 ضاحبا (صاحبا), P2025L14 لكلو احد (لكل واحد).
 - Doubtful, noted: P2025L16 درك البر; P2025L18 رسمِ; P2026L02 مناصف; P2024L11 الْقَمَرِانِ (kept as printed).
 - Nothing waits on the owner.
+
+## Night 699 (P2026L18–P2028L16, prepared 2026-12-26, unattended, extra run)
+- Drafted by one helper; reviewed once by a second, who translated the Arabic before reading the draft's English (the label and the first unit excepted). Published by a third on 2026-12-26, who ran the checks and read the finished English once, without the page images.
+- The tale of Dalīla goes on; no new heading. Title as in Night 698, from the page headings.
+- Misprints corrected (emend.json, 8 entries), seen in the scan: P2026L22 وحن (وحسن), P2027L05 حمرو صفر (حمر وصفر), P2027L22 مبب (سبب), P2028L02 السفرا تزوج (السفر اتزوج), P2028L06 تأخدي (تأخذي), P2028L12 زوحة (زوجة). All but P2027L05 were seen by the reviewer in the second copy too; P2027L05 by the drafter.
+- Kept as printed: P2027L03 ثلٰثه, P2027L04 رأية, P2028L15 لتتبرك (good Arabic: ‘so that she may have her blessing’).
+- **Weighed under §0a and kept: P2027L12–P2028L03.** A married couple quarrel over having no child; no act is told, and nothing suggests that the wife is a child. Night 250 has the same quarrel. No advisory.
+- Doubtful, noted: P2028L01 والعاقة (as in Night 250); P2027L23 الصوف, what it is pounded for; P2027L08 مقوصرا; P2027L07 منصف, its vowels; P2027L22 لاذكر, dhakar or dhikr. P2028L11 وقلن: the two dots run together.
+- Nothing left out. Nothing waits on the owner.

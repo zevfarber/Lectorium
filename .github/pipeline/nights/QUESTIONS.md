@@ -6405,3 +6405,16 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - The small alif over a final ى is not written, as before, except in تَخْشٰى (P1905L01, L09), where it stands above the word.
 - The running heads and the signature at the foot of p. 1906 are not transcribed.
 - Nothing waits on the owner.
+
+## Night 628 (P1857L11–P1860L06, prepared 2026-12-26, unattended, extra run)
+- Drafted by one helper; reviewed once by the publisher, who translated the Arabic before reading the draft's English. No second reviewer.
+- Two misprints corrected: P1858L03 a و set twice over the line break; P1858L12 أٰخرة > أٰخره.
+- P1858L16 قطاعة: read quṭāʿa, 'scum'; qaṭṭāʿa, 'robbers', is possible, and the note says so. Both copies have the same bare letters.
+- P1857L17–L18 هندي: taken as the father's name; خلفه as 'begot him', with 'left him behind' in the note.
+- P1858L04 فاسأل: read 'I ask'; the command 'ask!' is possible (noted). P1858L08 مجوهرا: 'of watered steel', with 'set with jewels' in the note; no dictionary was opened.
+- P1859L02 حتى عرفت: 'I wished to know' is taken from the sense (noted). P1859L08 فلحون: the vowels are a guess (noted). P1859L11 طنتّ: the print's shadda is kept where it stands.
+- Changed in review: the notes on Hindī, on 'I ask', on قطاعة, on حتى عرفت and on the curse by the sun; three new glossary entries reworded, four more older ones extended.
+- Looked at by the reviewer: all the pages, half a page at a time; enlarged in both copies P1858L16 only.
+- The Qurʾān references (11:59, 22:3, 66:6) were compared with the Arabic by the drafter, not again by the reviewer. The notes on al-Hind son of Ham, thunderbolt iron, the muṣḥaf, the burquʿ and jāh rest on general knowledge; no source was opened.
+- Advisory weighed: none. Nothing is skipped.
+- Nothing waits on the owner.

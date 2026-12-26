@@ -1,0 +1,926 @@
+{
+ "id": "lisa-i-zayats",
+ "title": "Лиса и заяцъ",
+ "titleEn": "The Fox and the Hare",
+ "language": "Russian",
+ "langCode": "ru-RU",
+ "work": "Народныя русскія сказки",
+ "workEn": "Afanasyev’s Russian Fairy Tales",
+ "workGloss": "Russian Folk Tales",
+ "part": "The Fox and the Hare",
+ "vyp": "I",
+ "no": "1c",
+ "source": "Народныя русскія сказки, ed. A. N. Afanasyev, first edition (8 parts, Moscow 1855–63). This tale: Выпуски I и II, 3rd printing (изданіе 3-е, дополненное, К. Солдатенкова), Moscow, Gracheva i Komp., 1863; Part I, no. 1, variant c, pp. 25–26 (Oxford copy, digitized by Google; Internet Archive narodnyiarusski01afangoog). Transcribed from the page images; the 1863 spelling (ѣ, і, final ъ) and the printer’s stress marks are kept exactly. Read aloud in standard modern Russian (Moscow norm) from the modern spelling. Fresh translation made directly from the Russian.",
+ "about": "The third of the five fox tales that open the first part of Afanasyev’s collection, all printed under the one heading Лиса, ‘The Fox’; the table of contents calls this one Лиса и заяцъ. A fox whose house of ice has melted takes over the hare’s house of bast, and one animal after another offers to turn her out. The 1863 spelling is kept exactly (ѣ, і, the final ъ); the ѣ→е button shows each word as Russian has been spelled since 1918.",
+ "wordClips": true,
+ "wordSay": {
+  "c": "ц",
+  "бодровымъ": "бодровым",
+  "быкъ": "бык",
+  "вонъ": "вон",
+  "вотъ": "вот",
+  "встрѣчу": "встречу",
+  "въ": "в",
+  "выбѣжала": "выбежала",
+  "выгналъ": "выгнал",
+  "выгонимъ": "выгоним",
+  "гналъ": "гнал",
+  "говоритъ": "говорит",
+  "говорятъ": "говорят",
+  "доро̀гой": "дорогой",
+  "ее": "её",
+  "зайчикомъ": "зайчиком",
+  "зайчикъ": "зайчик",
+  "зарубилъ": "зарубил",
+  "заулочкамъ": "заулочкам",
+  "заяцъ": "заяц",
+  "идетъ": "идёт",
+  "избёнкѣ": "избёнке",
+  "имъ": "им",
+  "какъ": "как",
+  "къ": "к",
+  "медвѣдь": "медведь",
+  "мнѣ": "мне",
+  "надѣваю": "надеваю",
+  "нѣтъ": "нет",
+  "одѣваюсь": "одеваюсь",
+  "онъ": "он",
+  "плачетъ": "плачет",
+  "погрѣться": "погреться",
+  "пойдемъ": "пойдём",
+  "пойдутъ": "пойдут",
+  "посѣчи": "посечи",
+  "пѣтухъ": "петух",
+  "разъ": "раз",
+  "сталъ": "стал",
+  "стоитъ": "стоит",
+  "съ": "с",
+  "тамже": "там-же",
+  "тебѣ": "тебе",
+  "третій": "третий",
+  "тяфъ": "тяф",
+  "ушелъ": "ушёл",
+  "чемъ": "чём"
+ },
+ "sayNames": [],
+ "glossaryFile": "afanasyev-glossary.json",
+ "trStyle": "line",
+ "sentences": [
+  {
+   "t": "c. Жили-были лиса да заяцъ.",
+   "p": true,
+   "l": "c. Lived-were a-fox and a-hare.",
+   "i": "c. Once there lived a fox and a hare.",
+   "n": "The letter c is Afanasyev’s: this is the third of his five fox tales under no. 1. «Жили-были» is the usual opening, two verbs run together, ‘lived and were’. Old letters to know: ѣ is read as е, і as и, and a final ъ is silent.",
+   "mt": [
+    "ц",
+    "Жили-были",
+    "лиса",
+    "да",
+    "заяц"
+   ],
+   "say": "ц. Жили-были лиса да заяц.",
+   "tr": "c. Žili-byli lisa da zajac."
+  },
+  {
+   "t": "У лисицы была избёнка ледяная, а у зайчика лубяная: пришла весна красна — у лисицы растаяла, а у зайчика стоитъ по старому.",
+   "l": "At the-fox was a-little-hut of-ice, and at the-little-hare of-bast: came spring fair — at the-fox [it] melted-away, but at the-little-hare [it] stands as of-old.",
+   "i": "The fox had a little house of ice, and the hare had one of bast. Fair spring came: the fox’s house melted away, but the hare’s still stands as it did before.",
+   "n": "«у» with the genitive is ‘to have’: ‘at the fox there was’. Bast (лубъ) is the inner bark of the lime tree, stiff enough for boxes, roofs and, in a tale, a house. In «весна красна» the adjective has its old sense, ‘beautiful’, not ‘red’. лиса and лисица are the same animal, always ‘she’.",
+   "mt": [
+    "У",
+    "лисицы",
+    "была",
+    "избёнка",
+    "ледяная",
+    "а",
+    "у",
+    "зайчика",
+    "лубяная",
+    "пришла",
+    "весна",
+    "красна",
+    "у",
+    "лисицы",
+    "растаяла",
+    "а",
+    "у",
+    "зайчика",
+    "стоит",
+    "по",
+    "старому"
+   ],
+   "say": "У лисицы была избёнка ледяная, а у зайчика лубяная: пришла весна красна — у лисицы растаяла, а у зайчика стоит по старому.",
+   "tr": "U lisicy byla izbënka ledjanaja, a u zajčika lubjanaja: prišla vesna krasna — u lisicy rastajala, a u zajčika stoit po staromu."
+  },
+  {
+   "t": "Лиса попросилась у зайчика погрѣться, да зайчика-то и выгнала.",
+   "l": "The-fox asked-to-be-let-in at the-little-hare’s to-warm-herself, and the-little-hare indeed even drove-out.",
+   "i": "The fox asked the hare to let her in to get warm, and then she drove the hare out.",
+   "n": "«-то и» points up the unexpected: it was the owner himself that she turned out. зайчикъ, ‘little hare’, is the fond form of заяцъ.",
+   "mt": [
+    "Лиса",
+    "попросилась",
+    "у",
+    "зайчика",
+    "погреться",
+    "да",
+    "зайчика-то",
+    "и",
+    "выгнала"
+   ],
+   "say": "Лиса попросилась у зайчика погреться, да зайчика-то и выгнала.",
+   "tr": "Lisa poprosilasʹ u zajčika pogretʹsja, da zajčika-to i vygnala."
+  },
+  {
+   "t": "Идетъ доро̀гой зайчикъ да плачетъ, а ему на встрѣчу собаки:",
+   "l": "Goes along-the-road the-little-hare and weeps, and to-him to meet [come] dogs:",
+   "i": "The hare goes along the road crying, and some dogs come to meet him.",
+   "n": "The grave in «доро̀гой» shows that this is доро́гой, ‘along the road’, not дорого́й, ‘dear’. «на встрѣчу», with no verb, is ‘here comes, to meet him’; it is now written навстречу.",
+   "mt": [
+    "Идёт",
+    "доро́гой",
+    "зайчик",
+    "да",
+    "плачет",
+    "а",
+    "ему",
+    "на",
+    "встречу",
+    "собаки"
+   ],
+   "say": "Идёт дорогой зайчик да плачет, а ему на встречу собаки:",
+   "tr": "Idët dorógoj zajčik da plačet, a emu na vstreču sobaki:"
+  },
+  {
+   "t": "тяфъ, тяфъ, тяфъ! про што, зайчикъ, плачешь?",
+   "l": "yap, yap, yap! about what, little-hare, are-you-weeping?",
+   "i": "“Yap, yap, yap! What are you crying about, little hare?”",
+   "n": "«што» is что written as it is said; the print sets its ш in italics to show the dialect letter. This question, like some others in the tale, has no quotation marks in the print.",
+   "mt": [
+    "тяф",
+    "тяф",
+    "тяф",
+    "про",
+    "што",
+    "зайчик",
+    "плачешь"
+   ],
+   "say": "тяф, тяф, тяф! про што, зайчик, плачешь?",
+   "tr": "tjaf, tjaf, tjaf! pro što, zajčik, plačešʹ?"
+  },
+  {
+   "t": "А зайчикъ говоритъ: «отстаньте, собаки!",
+   "l": "And the-little-hare says: “leave-off, dogs!",
+   "i": "And the hare says, “Let me be, dogs!",
+   "n": "отстать is ‘to fall behind’, and as a command ‘leave me alone’.",
+   "mt": [
+    "А",
+    "зайчик",
+    "говорит",
+    "отстаньте",
+    "собаки"
+   ],
+   "say": "А зайчик говорит: «отстаньте, собаки!",
+   "tr": "A zajčik govorit: «otstanʹte, sobaki!"
+  },
+  {
+   "t": "какъ мнѣ не плакать? была у меня избёнка лубяная, а у лисы ледяная; попросилась она ко мнѣ, да меня и выгнала.»",
+   "l": "how [am] I not to-weep? there-was at me a-little-hut of-bast, and at the-fox of-ice; asked-to-be-let-in she to me, and me even drove-out.”",
+   "i": "How can I help crying? I had a little house of bast, and the fox had one of ice. She asked to be let in to my place, and then she drove me out.”",
+   "n": "«какъ мнѣ не плакать?» is an infinitive with the dative: ‘how is it for me not to weep?’. These words come back unchanged at every meeting.",
+   "mt": [
+    "как",
+    "мне",
+    "не",
+    "плакать",
+    "была",
+    "у",
+    "меня",
+    "избёнка",
+    "лубяная",
+    "а",
+    "у",
+    "лисы",
+    "ледяная",
+    "попросилась",
+    "она",
+    "ко",
+    "мне",
+    "да",
+    "меня",
+    "и",
+    "выгнала"
+   ],
+   "say": "как мне не плакать? была у меня избёнка лубяная, а у лисы ледяная; попросилась она ко мне, да меня и выгнала.»",
+   "tr": "kak mne ne plakatʹ? byla u menja izbënka lubjanaja, a u lisy ledjanaja; poprosilasʹ ona ko mne, da menja i vygnala.»"
+  },
+  {
+   "t": "— Не плачь, зайчикъ! говорятъ собаки, мы ее выгонимъ.",
+   "l": "— Do-not weep, little-hare! say the-dogs, we her shall-drive-out.",
+   "i": "“Don’t cry, little hare!” say the dogs. “We’ll drive her out.”",
+   "n": "гнать is ‘to drive’, выгнать ‘to drive out’, with the act completed; the whole tale plays on the pair.",
+   "mt": [
+    "Не",
+    "плачь",
+    "зайчик",
+    "говорят",
+    "собаки",
+    "мы",
+    "её",
+    "выгоним"
+   ],
+   "say": "— Не плачь, зайчик! говорят собаки, мы её выгоним.",
+   "tr": "— Ne plačʹ, zajčik! govorjat sobaki, my eë vygonim."
+  },
+  {
+   "t": "«Нѣтъ, не выгоните!»",
+   "l": "“No, you-will-not drive-[her]-out!”",
+   "i": "“No, you won’t drive her out!”",
+   "mt": [
+    "Нет",
+    "не",
+    "выгоните"
+   ],
+   "say": "«Нет, не выгоните!»",
+   "tr": "«Net, ne vygonite!»"
+  },
+  {
+   "t": "— Нѣтъ, выгонимъ!",
+   "l": "— No, we-shall-drive-[her]-out!",
+   "i": "“Yes, we will!”",
+   "n": "The Russian answers a denial with «Нѣтъ», ‘no (you are wrong)’, where English says ‘yes’.",
+   "mt": [
+    "Нет",
+    "выгоним"
+   ],
+   "say": "— Нет, выгоним!",
+   "tr": "— Net, vygonim!"
+  },
+  {
+   "t": "Подошли къ избёнкѣ: «тяфъ, тяфъ, тяфъ! поди, лиса, вонъ!»",
+   "l": "They-came-up to the-little-hut: “yap, yap, yap! go, fox, away!”",
+   "i": "They came up to the little house. “Yap, yap, yap! Get out, fox!”",
+   "mt": [
+    "Подошли",
+    "к",
+    "избёнке",
+    "тяф",
+    "тяф",
+    "тяф",
+    "поди",
+    "лиса",
+    "вон"
+   ],
+   "say": "Подошли к избёнке: «тяф, тяф, тяф! поди, лиса, вон!»",
+   "tr": "Podošli k izbënke: «tjaf, tjaf, tjaf! podi, lisa, von!»"
+  },
+  {
+   "t": "А она имъ съ печи: «какъ выскочу, какъ выпрыгну, пойдутъ клочки по заулочкамъ!»",
+   "l": "And she to-them from the-stove: “when I-leap-out, when I-jump-out, there-will-go shreds along the-back-lanes!”",
+   "i": "And she calls to them from the stove, “When I leap out, when I spring out, there’ll be shreds flying down the back lanes!”",
+   "n": "A Russian stove is a big brick oven with a warm flat top, where people lie and sleep. The two «какъ» are ‘as soon as’; the prefixes in «выскочу», «выпрыгну» say ‘out’. The shreds, one supposes, would be of the dogs. заулочекъ is a small back lane.",
+   "mt": [
+    "А",
+    "она",
+    "им",
+    "с",
+    "печи",
+    "как",
+    "выскочу",
+    "как",
+    "выпрыгну",
+    "пойдут",
+    "клочки",
+    "по",
+    "заулочкам"
+   ],
+   "say": "А она им с печи: «как выскочу, как выпрыгну, пойдут клочки по заулочкам!»",
+   "tr": "A ona im s peči: «kak vyskoču, kak vyprygnu, pojdut kločki po zauločkam!»"
+  },
+  {
+   "t": "Собаки испугались и ушли.",
+   "l": "The-dogs took-fright and went-away.",
+   "i": "The dogs took fright and went away.",
+   "say": "Собаки испугались и ушли.",
+   "tr": "Sobaki ispugalisʹ i ušli."
+  },
+  {
+   "t": "Зайчикъ опять идетъ да плачетъ.",
+   "p": true,
+   "l": "The-little-hare again goes and weeps.",
+   "i": "The hare goes on again, crying.",
+   "mt": [
+    "Зайчик",
+    "опять",
+    "идёт",
+    "да",
+    "плачет"
+   ],
+   "say": "Зайчик опять идёт да плачет.",
+   "tr": "Zajčik opjatʹ idët da plačet."
+  },
+  {
+   "t": "Ему на встрѣчу медвѣдь: о чемъ, зайчикъ, плачешь?",
+   "l": "To-him to meet [comes] a-bear: about what, little-hare, are-you-weeping?",
+   "i": "A bear comes to meet him. “What are you crying about, little hare?”",
+   "mt": [
+    "Ему",
+    "на",
+    "встречу",
+    "медведь",
+    "о",
+    "чём",
+    "зайчик",
+    "плачешь"
+   ],
+   "say": "Ему на встречу медведь: о чём, зайчик, плачешь?",
+   "tr": "Emu na vstreču medvedʹ: o čëm, zajčik, plačešʹ?"
+  },
+  {
+   "t": "А зайчикъ говоритъ: «отстань, медвѣдь!",
+   "l": "And the-little-hare says: “leave-off, bear!",
+   "i": "And the hare says, “Let me be, bear!",
+   "n": "«отстань» to one, «отстаньте» to several.",
+   "mt": [
+    "А",
+    "зайчик",
+    "говорит",
+    "отстань",
+    "медведь"
+   ],
+   "say": "А зайчик говорит: «отстань, медведь!",
+   "tr": "A zajčik govorit: «otstanʹ, medvedʹ!"
+  },
+  {
+   "t": "какъ мнѣ не плакать? была у меня избёнка лубяная, а у лисы ледяная; попросилась она ко мнѣ, да меня и выгнала.»",
+   "l": "how [am] I not to-weep? there-was at me a-little-hut of-bast, and at the-fox of-ice; asked-to-be-let-in she to me, and me even drove-out.”",
+   "i": "How can I help crying? I had a little house of bast, and the fox had one of ice. She asked to be let in to my place, and then she drove me out.”",
+   "mt": [
+    "как",
+    "мне",
+    "не",
+    "плакать",
+    "была",
+    "у",
+    "меня",
+    "избёнка",
+    "лубяная",
+    "а",
+    "у",
+    "лисы",
+    "ледяная",
+    "попросилась",
+    "она",
+    "ко",
+    "мне",
+    "да",
+    "меня",
+    "и",
+    "выгнала"
+   ],
+   "say": "как мне не плакать? была у меня избёнка лубяная, а у лисы ледяная; попросилась она ко мне, да меня и выгнала.»",
+   "tr": "kak mne ne plakatʹ? byla u menja izbënka lubjanaja, a u lisy ledjanaja; poprosilasʹ ona ko mne, da menja i vygnala.»"
+  },
+  {
+   "t": "— Не плачь, зайчикъ! говоритъ медвѣдь, я выгоню ее.",
+   "l": "— Do-not weep, little-hare! says the-bear, I shall-drive-out her.",
+   "i": "“Don’t cry, little hare!” says the bear. “I’ll drive her out.”",
+   "mt": [
+    "Не",
+    "плачь",
+    "зайчик",
+    "говорит",
+    "медведь",
+    "я",
+    "выгоню",
+    "её"
+   ],
+   "say": "— Не плачь, зайчик! говорит медведь, я выгоню её.",
+   "tr": "— Ne plačʹ, zajčik! govorit medvedʹ, ja vygonju eë."
+  },
+  {
+   "t": "«Нѣтъ, не выгонишь! собаки гнали — не выгнали, и ты не выгонишь.»",
+   "l": "“No, you-will-not drive-[her]-out! the-dogs drove — did-not drive-out, and you will-not drive-out.”",
+   "i": "“No, you won’t drive her out! The dogs tried to drive her out, and they didn’t; and you won’t either.”",
+   "n": "«гнали — не выгнали»: the imperfective is the attempt, the perfective the result that never came. The list of those who have failed will grow by one each time.",
+   "mt": [
+    "Нет",
+    "не",
+    "выгонишь",
+    "собаки",
+    "гнали",
+    "не",
+    "выгнали",
+    "и",
+    "ты",
+    "не",
+    "выгонишь"
+   ],
+   "say": "«Нет, не выгонишь! собаки гнали — не выгнали, и ты не выгонишь.»",
+   "tr": "«Net, ne vygonišʹ! sobaki gnali — ne vygnali, i ty ne vygonišʹ.»"
+  },
+  {
+   "t": "— Нѣтъ, выгоню!",
+   "l": "— No, I-shall-drive-[her]-out!",
+   "i": "“Yes, I will!”",
+   "mt": [
+    "Нет",
+    "выгоню"
+   ],
+   "say": "— Нет, выгоню!",
+   "tr": "— Net, vygonju!"
+  },
+  {
+   "t": "Пошли гнать: «поди, лиса, вонъ!»",
+   "l": "They-went to-drive: “go, fox, away!”",
+   "i": "They went to drive her out. “Get out, fox!”",
+   "mt": [
+    "Пошли",
+    "гнать",
+    "поди",
+    "лиса",
+    "вон"
+   ],
+   "say": "Пошли гнать: «поди, лиса, вон!»",
+   "tr": "Pošli gnatʹ: «podi, lisa, von!»"
+  },
+  {
+   "t": "А она съ печи: «какъ выскочу, какъ выпрыгну, пойдутъ клочки по заулочкамъ!»",
+   "l": "And she from the-stove: “when I-leap-out, when I-jump-out, there-will-go shreds along the-back-lanes!”",
+   "i": "And she calls from the stove, “When I leap out, when I spring out, there’ll be shreds flying down the back lanes!”",
+   "mt": [
+    "А",
+    "она",
+    "с",
+    "печи",
+    "как",
+    "выскочу",
+    "как",
+    "выпрыгну",
+    "пойдут",
+    "клочки",
+    "по",
+    "заулочкам"
+   ],
+   "say": "А она с печи: «как выскочу, как выпрыгну, пойдут клочки по заулочкам!»",
+   "tr": "A ona s peči: «kak vyskoču, kak vyprygnu, pojdut kločki po zauločkam!»"
+  },
+  {
+   "t": "Медвѣдь испугался и ушелъ.",
+   "l": "The-bear took-fright and went-away.",
+   "i": "The bear took fright and went away.",
+   "mt": [
+    "Медведь",
+    "испугался",
+    "и",
+    "ушёл"
+   ],
+   "say": "Медведь испугался и ушёл.",
+   "tr": "Medvedʹ ispugalsja i ušël."
+  },
+  {
+   "t": "Идетъ опять зайчикъ да плачетъ, а ему на встрѣчу быкъ: про што, зайчикъ, плачешь?",
+   "p": true,
+   "l": "Goes again the-little-hare and weeps, and to-him to meet [comes] a-bull: about what, little-hare, are-you-weeping?",
+   "i": "Again the hare goes along crying, and a bull comes to meet him. “What are you crying about, little hare?”",
+   "mt": [
+    "Идёт",
+    "опять",
+    "зайчик",
+    "да",
+    "плачет",
+    "а",
+    "ему",
+    "на",
+    "встречу",
+    "бык",
+    "про",
+    "што",
+    "зайчик",
+    "плачешь"
+   ],
+   "say": "Идёт опять зайчик да плачет, а ему на встречу бык: про што, зайчик, плачешь?",
+   "tr": "Idët opjatʹ zajčik da plačet, a emu na vstreču byk: pro što, zajčik, plačešʹ?"
+  },
+  {
+   "t": "«Отстань, быкъ!",
+   "l": "“Leave-off, bull!",
+   "i": "“Let me be, bull!",
+   "mt": [
+    "Отстань",
+    "бык"
+   ],
+   "say": "«Отстань, бык!",
+   "tr": "«Otstanʹ, byk!"
+  },
+  {
+   "t": "какъ мнѣ не плакать? была у меня избёнка лубяная, а у лисы ледяная; попросилась она ко мнѣ, да меня и выгнала.»",
+   "l": "how [am] I not to-weep? there-was at me a-little-hut of-bast, and at the-fox of-ice; asked-to-be-let-in she to me, and me even drove-out.”",
+   "i": "How can I help crying? I had a little house of bast, and the fox had one of ice. She asked to be let in to my place, and then she drove me out.”",
+   "mt": [
+    "как",
+    "мне",
+    "не",
+    "плакать",
+    "была",
+    "у",
+    "меня",
+    "избёнка",
+    "лубяная",
+    "а",
+    "у",
+    "лисы",
+    "ледяная",
+    "попросилась",
+    "она",
+    "ко",
+    "мне",
+    "да",
+    "меня",
+    "и",
+    "выгнала"
+   ],
+   "say": "как мне не плакать? была у меня избёнка лубяная, а у лисы ледяная; попросилась она ко мне, да меня и выгнала.»",
+   "tr": "kak mne ne plakatʹ? byla u menja izbënka lubjanaja, a u lisy ledjanaja; poprosilasʹ ona ko mne, da menja i vygnala.»"
+  },
+  {
+   "t": "— Пойдемъ, я ее выгоню.",
+   "l": "— Let-us-go, I her shall-drive-out.",
+   "i": "“Come along, I’ll drive her out.”",
+   "n": "«Пойдемъ» (said пойдём), a future in form, is ‘let’s go’.",
+   "mt": [
+    "Пойдём",
+    "я",
+    "её",
+    "выгоню"
+   ],
+   "say": "— Пойдём, я её выгоню.",
+   "tr": "— Pojdëm, ja eë vygonju."
+  },
+  {
+   "t": "«Нѣтъ, быкъ, не выгонишь! собаки гнали — не выгнали, медвѣдь гналъ — не выгналъ, и ты не выгонишь.»",
+   "l": "“No, bull, you-will-not drive-[her]-out! the-dogs drove — did-not drive-out, the-bear drove — did-not drive-out, and you will-not drive-out.”",
+   "i": "“No, bull, you won’t drive her out! The dogs tried to drive her out, and they didn’t; the bear tried to drive her out, and he didn’t; and you won’t either.”",
+   "mt": [
+    "Нет",
+    "бык",
+    "не",
+    "выгонишь",
+    "собаки",
+    "гнали",
+    "не",
+    "выгнали",
+    "медведь",
+    "гнал",
+    "не",
+    "выгнал",
+    "и",
+    "ты",
+    "не",
+    "выгонишь"
+   ],
+   "say": "«Нет, бык, не выгонишь! собаки гнали — не выгнали, медведь гнал — не выгнал, и ты не выгонишь.»",
+   "tr": "«Net, byk, ne vygonišʹ! sobaki gnali — ne vygnali, medvedʹ gnal — ne vygnal, i ty ne vygonišʹ.»"
+  },
+  {
+   "t": "— Нѣтъ, выгоню!",
+   "l": "— No, I-shall-drive-[her]-out!",
+   "i": "“Yes, I will!”",
+   "mt": [
+    "Нет",
+    "выгоню"
+   ],
+   "say": "— Нет, выгоню!",
+   "tr": "— Net, vygonju!"
+  },
+  {
+   "t": "Подошли къ избёнкѣ: «поди, лиса, вонъ!»",
+   "l": "They-came-up to the-little-hut: “go, fox, away!”",
+   "i": "They came up to the little house. “Get out, fox!”",
+   "mt": [
+    "Подошли",
+    "к",
+    "избёнке",
+    "поди",
+    "лиса",
+    "вон"
+   ],
+   "say": "Подошли к избёнке: «поди, лиса, вон!»",
+   "tr": "Podošli k izbënke: «podi, lisa, von!»"
+  },
+  {
+   "t": "А она съ печи: «какъ выскочу, какъ выпрыгну, пойдутъ клочки по заулочкамъ!»",
+   "l": "And she from the-stove: “when I-leap-out, when I-jump-out, there-will-go shreds along the-back-lanes!”",
+   "i": "And she calls from the stove, “When I leap out, when I spring out, there’ll be shreds flying down the back lanes!”",
+   "mt": [
+    "А",
+    "она",
+    "с",
+    "печи",
+    "как",
+    "выскочу",
+    "как",
+    "выпрыгну",
+    "пойдут",
+    "клочки",
+    "по",
+    "заулочкам"
+   ],
+   "say": "А она с печи: «как выскочу, как выпрыгну, пойдут клочки по заулочкам!»",
+   "tr": "A ona s peči: «kak vyskoču, kak vyprygnu, pojdut kločki po zauločkam!»"
+  },
+  {
+   "t": "Быкъ испугался и ушелъ.",
+   "l": "The-bull took-fright and went-away.",
+   "i": "The bull took fright and went away.",
+   "mt": [
+    "Бык",
+    "испугался",
+    "и",
+    "ушёл"
+   ],
+   "say": "Бык испугался и ушёл.",
+   "tr": "Byk ispugalsja i ušël."
+  },
+  {
+   "t": "Идетъ опять зайчикъ да плачетъ, а ему на встрѣчу пѣтухъ съ косой: ку(а)ку(а)реку! о чемъ, зайчикъ, плачешь?",
+   "p": true,
+   "l": "Goes again the-little-hare and weeps, and to-him to meet [comes] a-cock with a-scythe: cock-a-doodle-doo! about what, little-hare, are-you-weeping?",
+   "i": "Again the hare goes along crying, and a cock with a scythe comes to meet him. “Cock-a-doodle-doo! What are you crying about, little hare?”",
+   "n": "коса is a scythe, and also a plait of hair; here it is the scythe. «ку(а)ку(а)реку» is the crow as the print has it, with a second spelling in brackets, а for у; further on it is plain «кукуреку», and the usual word is кукареку.",
+   "mt": [
+    "Идёт",
+    "опять",
+    "зайчик",
+    "да",
+    "плачет",
+    "а",
+    "ему",
+    "на",
+    "встречу",
+    "петух",
+    "с",
+    "косой",
+    "кукуреку",
+    "о",
+    "чём",
+    "зайчик",
+    "плачешь"
+   ],
+   "say": "Идёт опять зайчик да плачет, а ему на встречу петух с косой: кукуреку! о чём, зайчик, плачешь?",
+   "tr": "Idët opjatʹ zajčik da plačet, a emu na vstreču petux s kosoj: kukureku! o čëm, zajčik, plačešʹ?"
+  },
+  {
+   "t": "«Отстань, пѣтухъ!",
+   "l": "“Leave-off, cock!",
+   "i": "“Let me be, cock!",
+   "mt": [
+    "Отстань",
+    "петух"
+   ],
+   "say": "«Отстань, петух!",
+   "tr": "«Otstanʹ, petux!"
+  },
+  {
+   "t": "какъ мнѣ не плакать? была у меня избёнка лубяная, а у лисы ледяная; попросилась она ко мнѣ, да меня и выгнала.»",
+   "l": "how [am] I not to-weep? there-was at me a-little-hut of-bast, and at the-fox of-ice; asked-to-be-let-in she to me, and me even drove-out.”",
+   "i": "How can I help crying? I had a little house of bast, and the fox had one of ice. She asked to be let in to my place, and then she drove me out.”",
+   "mt": [
+    "как",
+    "мне",
+    "не",
+    "плакать",
+    "была",
+    "у",
+    "меня",
+    "избёнка",
+    "лубяная",
+    "а",
+    "у",
+    "лисы",
+    "ледяная",
+    "попросилась",
+    "она",
+    "ко",
+    "мне",
+    "да",
+    "меня",
+    "и",
+    "выгнала"
+   ],
+   "say": "как мне не плакать? была у меня избёнка лубяная, а у лисы ледяная; попросилась она ко мне, да меня и выгнала.»",
+   "tr": "kak mne ne plakatʹ? byla u menja izbënka lubjanaja, a u lisy ledjanaja; poprosilasʹ ona ko mne, da menja i vygnala.»"
+  },
+  {
+   "t": "— Пойдемъ, я выгоню.",
+   "l": "— Let-us-go, I shall-drive-[her]-out.",
+   "i": "“Come along, I’ll drive her out.”",
+   "mt": [
+    "Пойдём",
+    "я",
+    "выгоню"
+   ],
+   "say": "— Пойдём, я выгоню.",
+   "tr": "— Pojdëm, ja vygonju."
+  },
+  {
+   "t": "«Нѣтъ, не выгонишь! собаки гнали — не выгнали, медвѣдь гналъ — не выгналъ, быкъ гналъ — не выгналъ, и ты не выгонишь.»",
+   "l": "“No, you-will-not drive-[her]-out! the-dogs drove — did-not drive-out, the-bear drove — did-not drive-out, the-bull drove — did-not drive-out, and you will-not drive-out.”",
+   "i": "“No, you won’t drive her out! The dogs tried to drive her out, and they didn’t; the bear tried to drive her out, and he didn’t; the bull tried to drive her out, and he didn’t; and you won’t either.”",
+   "mt": [
+    "Нет",
+    "не",
+    "выгонишь",
+    "собаки",
+    "гнали",
+    "не",
+    "выгнали",
+    "медведь",
+    "гнал",
+    "не",
+    "выгнал",
+    "бык",
+    "гнал",
+    "не",
+    "выгнал",
+    "и",
+    "ты",
+    "не",
+    "выгонишь"
+   ],
+   "say": "«Нет, не выгонишь! собаки гнали — не выгнали, медведь гнал — не выгнал, бык гнал — не выгнал, и ты не выгонишь.»",
+   "tr": "«Net, ne vygonišʹ! sobaki gnali — ne vygnali, medvedʹ gnal — ne vygnal, byk gnal — ne vygnal, i ty ne vygonišʹ.»"
+  },
+  {
+   "t": "— Нѣтъ, выгоню!",
+   "l": "— No, I-shall-drive-[her]-out!",
+   "i": "“Yes, I will!”",
+   "mt": [
+    "Нет",
+    "выгоню"
+   ],
+   "say": "— Нет, выгоню!",
+   "tr": "— Net, vygonju!"
+  },
+  {
+   "t": "Подошли къ избёнкѣ: «кукуреку! несу косу на плечи, хочу лису посѣчи! поди, лиса, вонъ!»",
+   "l": "They-came-up to the-little-hut: “cock-a-doodle-doo! I-carry a-scythe onto the-shoulders, I-want the-fox to-slash! go, fox, away!”",
+   "i": "They came up to the little house. “Cock-a-doodle-doo! I’ve a scythe on my shoulders, I’ve a fox to cut down! Get out, fox!”",
+   "n": "The cock’s words rhyme: «на плечи … посѣчи». «посѣчи» is the folk form of the infinitive посѣчь, ‘to slash, to cut down’; where the two rhyming words had their stress is not marked.",
+   "mt": [
+    "Подошли",
+    "к",
+    "избёнке",
+    "кукуреку",
+    "несу",
+    "косу",
+    "на",
+    "плечи",
+    "хочу",
+    "лису",
+    "посечи",
+    "поди",
+    "лиса",
+    "вон"
+   ],
+   "say": "Подошли к избёнке: «кукуреку! несу косу на плечи, хочу лису посечи! поди, лиса, вон!»",
+   "tr": "Podošli k izbënke: «kukureku! nesu kosu na pleči, xoču lisu poseči! podi, lisa, von!»"
+  },
+  {
+   "t": "А она услыхала, испугалась, говоритъ: одѣваюсь...",
+   "l": "And she heard, took-fright, says: I-am-dressing-myself...",
+   "i": "And she heard him and took fright, and says, “I’m getting dressed...”",
+   "mt": [
+    "А",
+    "она",
+    "услыхала",
+    "испугалась",
+    "говорит",
+    "одеваюсь"
+   ],
+   "say": "А она услыхала, испугалась, говорит: одеваюсь...",
+   "tr": "A ona uslyxala, ispugalasʹ, govorit: odevajusʹ..."
+  },
+  {
+   "t": "Пѣтухъ опять: «кукуреку! несу косу на плечи, хочу лису посѣчи! поди, лиса, вонъ!»",
+   "l": "The-cock again: “cock-a-doodle-doo! I-carry a-scythe onto the-shoulders, I-want the-fox to-slash! go, fox, away!”",
+   "i": "The cock again: “Cock-a-doodle-doo! I’ve a scythe on my shoulders, I’ve a fox to cut down! Get out, fox!”",
+   "mt": [
+    "Петух",
+    "опять",
+    "кукуреку",
+    "несу",
+    "косу",
+    "на",
+    "плечи",
+    "хочу",
+    "лису",
+    "посечи",
+    "поди",
+    "лиса",
+    "вон"
+   ],
+   "say": "Петух опять: «кукуреку! несу косу на плечи, хочу лису посечи! поди, лиса, вон!»",
+   "tr": "Petux opjatʹ: «kukureku! nesu kosu na pleči, xoču lisu poseči! podi, lisa, von!»"
+  },
+  {
+   "t": "А она говоритъ: шубу надѣваю.",
+   "l": "And she says: a-fur-coat I-am-putting-on.",
+   "i": "And she says, “I’m putting on my fur coat.”",
+   "n": "одѣваться is ‘to dress oneself’, надѣвать ‘to put on’ some garment. A шуба is a fur coat; peasants wore theirs with the fur on the inside.",
+   "mt": [
+    "А",
+    "она",
+    "говорит",
+    "шубу",
+    "надеваю"
+   ],
+   "say": "А она говорит: шубу надеваю.",
+   "tr": "A ona govorit: šubu nadevaju."
+  },
+  {
+   "t": "Пѣтухъ въ третій разъ: «кукуреку! несу косу на плечи, хочу лису посѣчи! поди, лиса, вонъ!»",
+   "l": "The-cock for-the third time: “cock-a-doodle-doo! I-carry a-scythe onto the-shoulders, I-want the-fox to-slash! go, fox, away!”",
+   "i": "The cock a third time: “Cock-a-doodle-doo! I’ve a scythe on my shoulders, I’ve a fox to cut down! Get out, fox!”",
+   "mt": [
+    "Петух",
+    "в",
+    "третий",
+    "раз",
+    "кукуреку",
+    "несу",
+    "косу",
+    "на",
+    "плечи",
+    "хочу",
+    "лису",
+    "посечи",
+    "поди",
+    "лиса",
+    "вон"
+   ],
+   "say": "Петух в третий раз: «кукуреку! несу косу на плечи, хочу лису посечи! поди, лиса, вон!»",
+   "tr": "Petux v tretij raz: «kukureku! nesu kosu na pleči, xoču lisu poseči! podi, lisa, von!»"
+  },
+  {
+   "t": "Лисица выбѣжала; онъ ее и зарубилъ косой-то, и сталъ съ зайчикомъ жить да поживать, да добра наживать.",
+   "l": "The-fox ran-out; he her indeed cut-down with-the-scythe, and began with the-little-hare to-live and to-get-along, and goods to-gain.",
+   "i": "The fox ran out, and he cut her down with his scythe; and he settled down with the hare, and they lived and prospered.",
+   "n": "«жить да поживать, да добра наживать» is the usual happy ending. Afanasyev’s own footnote gives a jingle on the same theme: “In Arkhangelsk province there is a little fable: The cock comes walking on his heels, / he carries a sabre on his shoulders, / he wants to slash the fox / to the very shoulders. / Out, fox! out, kinswoman! / — I’ll give it to you, you great cock, / across the knees with a log!”",
+   "mt": [
+    "Лисица",
+    "выбежала",
+    "он",
+    "её",
+    "и",
+    "зарубил",
+    "косой-то",
+    "и",
+    "стал",
+    "с",
+    "зайчиком",
+    "жить",
+    "да",
+    "поживать",
+    "да",
+    "добра",
+    "наживать"
+   ],
+   "say": "Лисица выбежала; он её и зарубил косой-то, и стал с зайчиком жить да поживать, да добра наживать.",
+   "tr": "Lisica vybežala; on eë i zarubil kosoj-to, i stal s zajčikom žitʹ da poživatʹ, da dobra naživatʹ."
+  },
+  {
+   "t": "Вотъ тебѣ сказка, а мнѣ кринка масла.",
+   "l": "Here to-you [is] a-tale, and to-me a-crock of-butter.",
+   "i": "There’s a tale for you, and a crock of butter for me.",
+   "n": "The teller asks for his pay, or pretends to. A кринка is a tall narrow earthenware jar for milk. Afanasyev’s own footnote: “Compare part II, no. 32” (the tale of the flayed goat).",
+   "mt": [
+    "Вот",
+    "тебе",
+    "сказка",
+    "а",
+    "мне",
+    "кринка",
+    "масла"
+   ],
+   "say": "Вот тебе сказка, а мне кринка масла.",
+   "tr": "Vot tebe skazka, a mne krinka masla."
+  },
+  {
+   "t": "(Записана тамже г. Бодровымъ.)",
+   "p": true,
+   "l": "(Written-down in-the-same-place by-Mr. Bodrov.)",
+   "i": "(Written down in the same place by Mr. Bodrov.)",
+   "n": "«тамже», now two words, there: the place is named after the tale before this one, the district of Pereyaslavl-Zalessky, north-east of Moscow, and the collector there is N. Bodrov. «г.» is short for господинъ, ‘Mr.’.",
+   "mt": [
+    "Записана",
+    "там же",
+    "г",
+    "Бодровым"
+   ],
+   "say": "(Записана там-же г. Бодровым.)",
+   "tr": "(Zapisana tam že g. Bodrovym.)"
+  }
+ ]
+}

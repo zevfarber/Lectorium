@@ -6113,3 +6113,13 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - P1805L10 رؤف is pointed as the short form raʾuf; raʾūf written with one wāw is possible (noted).
 - No dictionary was opened: the notes on ʿaysh, on baḥr for the Nile, on hataka and on awḥasha rest on general knowledge. The part label is ours. No advisory: nothing is skipped.
 - Nothing waits on the owner.
+
+## Night 608 (P1806L01–P1808L13, prepared 2026-12-26, unattended)
+- Drafted by the publisher; reviewed once by an independent helper: 17 points, 16 applied. The other concerned a word that is not in this night.
+- Misprints corrected (emend.json, 3): P1806L09 ايبيعه (يبيعه), P1806L20 خد (خذ), P1807L06 يعتدزله (يعتذرله). All were seen in our scan.
+- Kept as printed: P1807L11 الحاله and P1806L06 الشبكه, without the dots, as the edition's ه for ة; P1807L22 واجذ بنى for واجذبني, split in the print (noted).
+- Not certain, kept as printed and noted: P1806L10 يبرجسان, read 'amuse themselves', perhaps from birjās; P1806L20 أٰخر, read ākhar after a plural, as the mark over the alif shows; P1806L04 الاكثر, 'the more', taken as 'more generous'; P1807L22 اُبان, a passive, as the printed ḍamma requires.
+- The name شميعة is pointed شُمَيْعَة, Shumayʿa; the print gives no vowels. Later nights should keep the same form.
+- P1807L12 بركة قارون is taken as the pool in old Cairo, not the lake of the Fayyūm (noted).
+- No dictionary was opened: the notes on niṣf, ṣīra, ṭābūna, the Fātiḥa as a seal of agreement and the Pool of Qārūn rest on general knowledge. The part label is ours. No advisory: nothing is skipped.
+- Nothing waits on the owner.

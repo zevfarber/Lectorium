@@ -7417,3 +7417,15 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - P2005L04 الغيرة: taken as anger for the honour of a kinsman, noted.
 - The Qurʾān references (8:42, 8:44, 12:80, 4:97, 39:10) and the notes on the Banū ʿUdhra and the three days of hospitality are from memory, the publisher's and the reviewer's.
 - Nothing waits on the owner.
+
+## Night 691 (P2005L14–P2008L02, prepared 2026-12-26, unattended, extra run)
+- Drafted by one helper; reviewed once by a second, who translated the Arabic before reading the draft's English. Published by a third on 2026-12-26, who ran the checks and read the finished English once, without the page images.
+- Two tales: Jamīl's ends at P2007L10; under the heading وحكي ايضا (P2007L11) the Bedouin before Muʿāwiya begins. Title kept from Nights 689 and 690, matched at publishing; the page heading of p. 397 reads, in English, Jamīl before Hārūn al-Rashīd, on a youth of the Banū ʿUdhra.
+- Misprint corrected (emend.json, 1), seen in both copies: P2007L06 قاضجعته (فاضجعته).
+- Verse as printed: P2005L22 رِيْحَ and اَلِيَّ, P2006L17 معاذا اليها (noted); P2006L01 اَفَتعْلَمِيْنَ and P2006L17 لِدَهْر (glossary only).
+- Guesses, marked in the notes: P2006L15 المغر بنفسه as 'putting himself in danger' (the dictionaries give this for gharrara bi-nafsihi; not found for the form printed); P2006L16 رهنا; P2006L17, where maʿādha ilāhī may be meant.
+- P2006L10: a bow is thrown down that was not named before; noted.
+- P2007L01–L02 stand also in Night 384, the first line a little different.
+- Looked at by the reviewer: all the pages, half a page at a time; the seven verse lines and P2005L18, P2005L19, P2007L06 beside the Toronto copy.
+- From memory only: Muʿāwiya's dates.
+- Nothing waits on the owner.

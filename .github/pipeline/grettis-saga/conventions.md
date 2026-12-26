@@ -430,6 +430,11 @@ Place names stand in the Norse nominative in `l` and `i` (Upplǫnd, Rogaland, H�
 | stafkarl | beggar | beggar |
 | veisa, fen, díki (one place) | swamp-pool, mire, ditch | muddy pool, mire, pool |
 | eiðstafr | oath-wording | wording of an oath |
+| Magnús enn góði | Magnús the good | Magnús the Good |
+| Víkin (in Norway) | left (note: the country round the Oslo fjord) |
+| páfagarðr | the-pope's-court | the pope's court |
+| steinn (a building) | stone | stone cell |
+| Sturla lǫgmaðr | Sturla the-law-man | Sturla the lawspeaker |
 | Gǫnguskarðsóss, Hæringshlaup | left, in the nominative (the note explains) |
 | Steinn mjǫksiglandi | Steinn Much-Sailing |
 | Þórir haustmyrkr | Þórir Autumn-Dark |

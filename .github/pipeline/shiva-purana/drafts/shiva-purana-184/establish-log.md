@@ -21,3 +21,9 @@ Two independent readings of the whole chapter on the strongest model, 2026-12-26
 ## Printed as it stands
 - v. 8 प्राजलयः (for प्रांजलयः); v. 22 दैत्येस्; v. 25 तत्सर्वेस्व°; v. 27 दलितम्; v. 28 खगैवृकैर् (no r-hook); v. 29 कदनदवरो (one द too many); v. 36 सृक्कर्दमम्; v. 41 विसृज्यैकानंशान्.
 - Gaps: v. 7 नाना विध°, v. 14 प्रमुदित मना, v. 33 त्रिशूले नोद्भिन्नस्, v. 39 दैत्य वृषभः, v. 40 °सार्थ रमणैस्, v. 41 गिरिवर सुतां. Close: v. 10 त्रिदशास्तुसंख्ये, v. 13 निगीर्णंते, v. 15 तदपिभग°, v. 17 °स्तेप्रणय°, v. 21 °ख्यंदिनकर°, v. 22 भुक्त्वाप्रवर°, v. 23 विद्यानांशमदम°, v. 24 निरीक्ष्यैवंपश्चाद्, °रुह्यभगवान्, सज्जंकृत्वा, °नपिशरान्.
+
+## Looked at once more by the drafter (26 Dec 2026)
+- The leaves were read against this text once more on enlarged strips (r1/strips130.py), at reading speed and not letter by letter: no difference. The lines at the fold (foot of n0603 and n0605, head of n0604 and n0606) are pressed flat and were read with the help of the sense.
+- Zoomed: v. 22 शिलाचूर्णं: the mark over चू floats clearly higher than the dot of र्णं and stands apart from the letter; a fleck, as settled, still not certain. भुक्त्वा: the ring is there. v. 41 विसृज्यैकानंशान्: as settled.
+- v. 29 कदनदवरो is NOT one द too many, as said above: the line has its full seventeen syllables with it and sixteen without it. कदनद + वर, 'best giver of slaughter'.
+- Footnote to v. 10: the first word may be ह्रस्व ("ह्रस्व आर्षः", the short vowel is a licence of the sages); a guess from the shape and from the word it stands on (मर्य्यादहीनं for मर्यादाहीनं).

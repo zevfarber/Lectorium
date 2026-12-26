@@ -363,3 +363,5 @@ House renderings added 2026-12-26 (no. 5 of Part VIII, first part): Булатъ
 House renderings added 2026-12-26 (no. 5 of Part VIII, second part): голикъ "besom"; дура-баба, баба-дура "silly woman"; волосъ дологъ, да умъ коротокъ "your hair is long, but your wit is short"; я тебѣ пригожусь "I’ll be of use to you"; козёлъ "billy goat"; нониче "now" or "today"; озорничать стали "you’re getting above yourselves".
 
 House renderings added 2026-12-26 (no. 5 of Part VIII, third part): въ глухую полночь "at dead of night"; голубица "dove"; невѣстушка "dear sister-in-law"; псарь, конюхъ, скотникъ "kennelman", "groom", "cowman"; съизмала "since he was small"; окаменѣть "turn to stone"; на душѣ пьяно и сытно стало "my heart was drunk and full".
+
+House renderings added 2026-12-26 (no. 19 of Part VI): гуси-лебеди "the swan-geese"; молочная рѣчка, кисельные берега "a river of milk with banks of oat jelly"; лѣсное яблочко "wild apple"; у моего батюшки ... не ѣдятся "at my father’s house ... go uneaten"; рѣчка-матушка "River, mother dear"; сударыня-печка "Madam stove"; the stove, the tree, the river and the hedgehog are "it".

@@ -343,6 +343,9 @@ Place names stand in the Norse nominative in `l` and `i` (Upplǫnd, Rogaland, H�
 | réttir | the-round-up | the round-up |
 | klæðsekkr | clothes-bag | clothes-bag |
 | heljarmaðr | man-of-Hel | man from Hel |
+| Kaldárdalr, Áslaugarhlíð, Kolbeinsstaðir, Borgarhraun, Haffjarðará, Hrossholt | left, in the nominative (the note explains) |
+| limi, hrísla | the-switch, bush | switch, bush |
+| fjándinn | the-fiend | the Fiend |
 | Vestfirðir (narrower sense) | left, in the nominative (the note says which) |
 | Áss (in Vatnsdalr) | left, in the nominative (the note explains) |
 | krókaspjót | hooked-spear | hooked spear |

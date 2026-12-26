@@ -57,3 +57,4 @@
 - 2026-12-26 · grettis-saga-045 · published · 40 units; drafted by one helper, reviewed by another in two passes against pp. 204–207 after an own translation of the whole part; LEXICON: mannaferðum, vígfúss
 - 2026-12-26 · grettis-saga-046 · published · 25 units; drafted by one helper, reviewed by another in two passes against pp. 208–210 after an own translation of the whole part; LEXICON: harðfengr
 - 2026-12-26 · grettis-saga-047 · published · 68 units; drafted by one helper, reviewed by another in two passes against pp. 210–215 after an own translation of the whole part; LEXICON: ráðfátt
+- 2026-12-26 · grettis-saga-048 · published · 30 units; drafted by one helper, reviewed by another in two passes against pp. 215–217 after an own translation of the whole part; no LEXICON entry

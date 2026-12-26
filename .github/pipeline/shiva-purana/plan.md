@@ -203,8 +203,8 @@
 | shiva-purana-197 |  |  | established |
 | shiva-purana-198 |  |  | todo |
 | shiva-purana-199 |  |  | established |
-| shiva-purana-200 |  |  | todo |
-| shiva-purana-201 |  |  | todo |
+| shiva-purana-200 |  |  | established |
+| shiva-purana-201 |  |  | established |
 | shiva-purana-202 |  |  | todo |
 | shiva-purana-203 |  |  | todo |
 | shiva-purana-204 |  |  | todo |

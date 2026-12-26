@@ -700,6 +700,24 @@ Record: `../text-sources.json`.
 | at síðasta kosti | at the last choice (`l`); as a last resort (`i`) |
 | mikill rómr | a great voice (`l`); loud approval (`i`) |
 | mann sekjan, skógarmann / sekjan skógarmann | a man guilty, a forest-man / a guilty forest-man (`l`); a guilty man, a full outlaw / a full outlaw (`i`) |
+| lǫgboð (bjóða lǫgboði) | lawful-bidding (`l`); call on in lawful form (`i`) |
+| framsaga / segja fram sǫk | forth-saying / say forth a charge (`l`); statement (of the charge) / state a charge (`i`) |
+| eiðspjall | oath-speaking (`l`); oath (`i`) |
+| miskviðr | misspeaking (`l`); slip of speech (`i`) |
+| lǫgvǫrn | lawful-defence (`l`); lawful defence (`i`) |
+| herkuml | war-marks (`l`); war-badges (`i`) |
+| yfir hǫfði Jóni | over the-head to-Jón (`l`); over the head of Jón (`i`); a stand-in name, explained in the note |
+| svá skapaða … sem ek kvað at | so shaped … as I spoke at (it) (`l`); in the same form in which I spoke it (`i`) |
+| lýsingarváttar / lýsingarvætti | declaration-witnesses / declaration-witness (`l`); witnesses to the notice / testimony of the notice (`i`) |
+| sakartǫkuváttar / sakartǫkuvætti | charge-taking-witnesses / charge-taking-witness (`l`); witnesses to / testimony of the taking over of the suit (`i`) |
+| gjalda samkvæði | yield assent (`l`); give one's assent (`i`) |
+| telja vætti fram | tell the-witness forth (`l`); recite the testimony (`i`) |
+| kveða svá at orði | say so in words (`l`); say these words (`i`) |
+| frumgǫgn | first-means (`l`); first means of proof (`i`) |
+| (bjóða) í setu / til setu | into the-seat / to sitting (`l`); (call on) to take their seats (`i`) |
+| bjóða til ruðningar um kvið | bid to clearing about the-verdict (`l`); invite challenges to the jury (`i`) |
+| vera sǫk horfinn | be by-the-charge forsaken (`l`); lose the suit (`i`) |
+| vestr á árbakka | west on the-river-bank (`l`); west on the river bank (`i`) |
 
 Place names stand in the Norse nominative in `l` and `i` (Vǫllr, Rangárvellir, Laxárdalr, Hvítá, Vík).
 

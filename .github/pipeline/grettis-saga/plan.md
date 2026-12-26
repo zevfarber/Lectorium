@@ -62,12 +62,12 @@
 | grettis-saga-056 | The men who owned Drangey | chapters 70–71, pp. 250–253 | established |
 | grettis-saga-057 | A stranger at the Hegranessþing | chapter 72 (part 1 of 2), pp. 253–258 | established |
 | grettis-saga-058 | The wrestling at the Hegranessþing | chapter 72 (part 2 of 2), pp. 258–261 | established |
-| grettis-saga-059 |  | chapters 73–75, pp. 261–266 | todo |
-| grettis-saga-060 |  | chapters 76–77, pp. 266–270 | todo |
-| grettis-saga-061 |  | chapter 78, pp. 270–274 | todo |
-| grettis-saga-062 |  | chapters 79–80, pp. 274–278 | todo |
-| grettis-saga-063 |  | chapter 81, pp. 278–281 | todo |
-| grettis-saga-064 |  | chapter 82, pp. 281–287 | todo |
+| grettis-saga-059 | The swim to Reykjanes | chapters 73–75, pp. 261–266 | established |
+| grettis-saga-060 | Hæringr climbs the cliff | chapters 76–77, pp. 266–270 | established |
+| grettis-saga-061 | The old woman in the boat | chapter 78, pp. 270–274 | established |
+| grettis-saga-062 | The root from the sea | chapters 79–80, pp. 274–278 | established |
+| grettis-saga-063 | A ship from Haganes | chapter 81, pp. 278–281 | established |
+| grettis-saga-064 | The last fight on Drangey | chapter 82, pp. 281–287 | established |
 | grettis-saga-065 |  | chapters 83–84, pp. 287–293 | todo |
 | grettis-saga-066 |  | chapters 85–86, pp. 293–297 | todo |
 | grettis-saga-067 |  | chapter 87, pp. 297–300 | todo |

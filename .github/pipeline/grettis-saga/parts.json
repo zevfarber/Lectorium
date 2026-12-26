@@ -1130,8 +1130,11 @@
    ],
    "file": "grettis-saga-059.json",
    "establish": true,
-   "status": "todo",
-   "after": "koma Gretti á brottu."
+   "status": "established",
+   "after": "koma Gretti á brottu.",
+   "name": "The swim to Reykjanes",
+   "closing": "góða í biðum.",
+   "sha256": "f038e77a107296cf8796756e2c1982c420e7338bcab6dd2f3c15d45b5f1424c9"
   },
   {
    "id": "grettis-saga-060",
@@ -1147,7 +1150,11 @@
    ],
    "file": "grettis-saga-060.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "name": "Hæringr climbs the cliff",
+   "closing": "gæti þat gǫrt.",
+   "after": "góða í biðum.",
+   "sha256": "0a0e47666734628e1c9bdf61a688ed5fc010740acd8c7f6c96b45ab2491d6305"
   },
   {
    "id": "grettis-saga-061",
@@ -1162,7 +1169,11 @@
    ],
    "file": "grettis-saga-061.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "name": "The old woman in the boat",
+   "closing": "af þessum orðum.",
+   "after": "gæti þat gǫrt.",
+   "sha256": "da63b38d2cbedfb7a61d161b9d23a0bd50eea4d6504643426b25f1bd7640723a"
   },
   {
    "id": "grettis-saga-062",
@@ -1178,7 +1189,11 @@
    ],
    "file": "grettis-saga-062.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "name": "The root from the sea",
+   "closing": "síðan Grettir skeindi sik.",
+   "after": "af þessum orðum.",
+   "sha256": "72d70ceea6a1cc297279275de250f4c755cec01a1bcfa0b8d73a6bf821aaefe3"
   },
   {
    "id": "grettis-saga-063",
@@ -1193,7 +1208,11 @@
    ],
    "file": "grettis-saga-063.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "name": "A ship from Haganes",
+   "closing": "inn til Drangeyjar.",
+   "after": "síðan Grettir skeindi sik.",
+   "sha256": "8b340c6312eaf58b0edf4d21e99b9de6f6eb905c9b3a3b0a2dc3d9e6374b1ea0"
   },
   {
    "id": "grettis-saga-064",
@@ -1208,7 +1227,11 @@
    ],
    "file": "grettis-saga-064.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "name": "The last fight on Drangey",
+   "closing": "Þorbirni ǫngli.",
+   "after": "inn til Drangeyjar.",
+   "sha256": "1620ff46e07f8a390d299c81e720e3e13d513dc31df021df92b2209382f3bb37"
   },
   {
    "id": "grettis-saga-065",
@@ -1224,7 +1247,8 @@
    ],
    "file": "grettis-saga-065.json",
    "establish": true,
-   "status": "todo"
+   "status": "todo",
+   "after": "Þorbirni ǫngli."
   },
   {
    "id": "grettis-saga-066",

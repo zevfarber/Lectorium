@@ -191,6 +191,8 @@ Record: `../text-sources.json`.
 | Ljáeyrr, Steingrímsfjǫrðr | left; the note explains |
 | Bjarnarey, Stafey, Skǫfnungsey | left; the note explains |
 | Bolli enn prúði | Bolli the Splendid |
+| Hegranes, Hella, Háls, Heljardalsheiðr | left; the note explains |
+| Hellu-Narfi | Hellu-Narfi (left; the note explains) |
 | Magnús enn góði | Magnús the Good |
 | Arnórr jarlaskáld | Arnórr jarls'-poet (`l`); Arnórr Jarls'-Poet (`i`) |
 | Ari enn sterki | Ari the Strong |
@@ -525,6 +527,11 @@ Place names stand in the Norse nominative in `l` and `i` (Raumsdalr, Sunnmœrr, 
 | vǫluleiði | sibyl’s-grave | sibyl’s grave |
 | pellsklæði | costly-stuff-clothes | clothes of costly silk (note: probably) |
 | glaðel | lance | lance |
+| búa til vígsmál | prepare a killing-case | prepare the case for a killing |
+| hafa fram sakir | have forward charges | bring charges |
+| sekja | outlaw | have (someone) outlawed |
+| vinganar mál | friendship's speeches | friendly words |
+| járna | shoe | shoe (a horse) |
 | nauðleytamenn | kinsfolk-men | those closely bound (to him) |
 | staðr (of a church) | church-place | church estate |
 | einsetukona | hermitess | anchoress |

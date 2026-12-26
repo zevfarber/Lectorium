@@ -467,6 +467,10 @@ Place names stand in the Norse nominative in `l` and `i` (Raumsdalr, Sunnmœrr, 
 | skolli | the fox | the fox |
 | atgeirr | atgeirr | atgeirr (note; as in Njáls saga) |
 | klækisverk | coward's-deed | shameful deed |
+| íslǫg | ice-sheets | ice |
+| spásaga | prophecy | prophecy |
+| kǫld ráð | cold counsels | cold counsels (note: hostile) |
+| sitja upp til stafa | sit up to the-posts | sit leaning against the posts |
 | koma fyrir (of a man) | come for | pay for (note: be killed in return) |
 
 The famous exchange near the end (Guðrún and her son Bolli) is known in English almost word for word: build it from the grammar alone.

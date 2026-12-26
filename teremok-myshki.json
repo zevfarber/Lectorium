@@ -1,0 +1,445 @@
+{
+ "id": "teremok-myshki",
+ "title": "Теремокъ мышки",
+ "titleEn": "The Mouse’s Little Tower",
+ "language": "Russian",
+ "langCode": "ru-RU",
+ "work": "Народныя русскія сказки",
+ "workEn": "Afanasyev’s Russian Fairy Tales",
+ "workGloss": "Russian Folk Tales",
+ "part": "The Mouse’s Little Tower",
+ "vyp": "III",
+ "no": 16,
+ "source": "Народныя русскія сказки, ed. A. N. Afanasyev, first edition (8 parts, Moscow 1855–63). This tale: Выпускъ III, 2nd printing (изданіе 2-е К. Солдатенкова и Н. Щепкина), Moscow, Gracheva i Komp., 1860, no. 16, pp. 66–67 (Oxford copy, digitized by Google; Internet Archive narodnyiarusski01afangoog). Transcribed from the page images; the 1860 spelling (ѣ, і, final ъ) and the printer’s stress marks are kept exactly. Read aloud in standard modern Russian (Moscow norm) from the modern spelling. Fresh translation made directly from the Russian.",
+ "about": "A horse’s head lies in a field, and a mouse takes it for her tower. A frog, a hare, a fox and a wolf move in after her, each with a nickname, and then the bear comes to call. A short chain tale from the Moscow district, a sister to The Fly’s Tower in Part IV. The 1860 spelling is kept exactly (ѣ, і, the final ъ); the ѣ→е button shows each word as Russian has been spelled since 1918.",
+ "wordClips": true,
+ "wordSay": {
+  "вдвоёмъ": "вдвоём",
+  "вездѣ-поскокишъ": "везде-поскокиш",
+  "волкъ": "волк",
+  "вотъ": "вот",
+  "всѣхъ": "всех",
+  "всѣхъ-васъ-давишъ": "всех-вас-давиш",
+  "втроёмъ": "втроём",
+  "въ": "в",
+  "головѣ": "голове",
+  "живетъ": "живёт",
+  "заяцъ": "заяц",
+  "изъ-за": "из-за",
+  "изъ-за-кустовъ-хватышъ": "из-за-кустов-хватыш",
+  "кустовъ-хватышъ": "кустов-хватыш",
+  "къ": "к",
+  "лежитъ": "лежит",
+  "медвѣдь": "медведь",
+  "мнѣ": "мне",
+  "московскомъ": "московском",
+  "на-горѣ-увертышъ": "на-горе-увертыш",
+  "намъ": "нам",
+  "нимъ": "ним",
+  "полѣ": "поле",
+  "прибѣжала": "прибежала",
+  "прибѣжалъ": "прибежал",
+  "приходитъ": "приходит",
+  "пришелъ": "пришёл",
+  "раздавилъ": "раздавил",
+  "себѣ": "себе",
+  "спрашиваетъ": "спрашивает",
+  "сѣлъ": "сел",
+  "теремъ-теремокъ": "терем-теремок",
+  "теремѣ": "тереме",
+  "уѣздѣ": "уезде"
+ },
+ "sayNames": [],
+ "glossaryFile": "afanasyev-glossary.json",
+ "trStyle": "line",
+ "sentences": [
+  {
+   "t": "Лежитъ въ полѣ лошадиная голова.",
+   "p": true,
+   "l": "Lies in the-field a-horse’s head.",
+   "i": "In a field lies a horse’s head.",
+   "n": "Afanasyev’s own footnote to the title: “See Part IV, no. 31”, that is The Fly’s Tower, two more tellings of the tale. A теремъ is the tall wooden tower-house of old Russia, in tales any grand dwelling; теремокъ is its diminutive. The tale says only «голова», ‘head’; one imagines an old skull, bare and hollow. Old letters to know: ѣ is read as е, and a final ъ is silent.",
+   "mt": [
+    "Лежит",
+    "в",
+    "поле",
+    "лошадиная",
+    "голова"
+   ],
+   "say": "Лежит в поле лошадиная голова.",
+   "tr": "Ležit v pole lošadinaja golova."
+  },
+  {
+   "t": "Прибѣжала мышка-норышка и спрашиваетъ: «теремъ-теремокъ! кто въ теремѣ живетъ?»",
+   "l": "Came-running the-little-mouse-of-the-burrow and asks: “tower, little-tower! who in the-tower lives?”",
+   "i": "Up ran Mousie Burrow-Housie and asks, “Tower, little tower! Who lives in the tower?”",
+   "n": "Afanasyev’s own footnote on норышка: “From the word «нора»”, ‘burrow’. мышка-норышка is a rhyming nickname, ‘mousie-burrower’, and every lodger will have one. The tale slips from the past (прибѣжала) into a lively present (спрашиваетъ), as Russian tales constantly do.",
+   "mt": [
+    "Прибежала",
+    "мышка-норышка",
+    "и",
+    "спрашивает",
+    "терем-теремок",
+    "кто",
+    "в",
+    "тереме",
+    "живёт"
+   ],
+   "say": "Прибежала мышка-норышка и спрашивает: «терем-теремок! кто в тереме живёт?»",
+   "tr": "Pribežala myška-noryška i sprašivaet: «terem-teremok! kto v tereme živët?»"
+  },
+  {
+   "t": "Никто не отзывается.",
+   "l": "No-one not answers.",
+   "i": "Nobody answers.",
+   "n": "никто takes a second negative, не, before the verb: Russian piles its negatives up.",
+   "say": "Никто не отзывается.",
+   "tr": "Nikto ne otzyvaetsja."
+  },
+  {
+   "t": "Вотъ она вошла и стала жить въ лошадиной головѣ.",
+   "l": "So she went-in and began to-live in the-horse’s head.",
+   "i": "So in she went, and began to live in the horse’s head.",
+   "n": "стала жить, ‘became to live’: стать with an infinitive is ‘begin’. You will meet it in every round.",
+   "mt": [
+    "Вот",
+    "она",
+    "вошла",
+    "и",
+    "стала",
+    "жить",
+    "в",
+    "лошадиной",
+    "голове"
+   ],
+   "say": "Вот она вошла и стала жить в лошадиной голове.",
+   "tr": "Vot ona vošla i stala žitʹ v lošadinoj golove."
+  },
+  {
+   "t": "Пришла лягушка-квакушка: «теремъ-теремокъ! кто въ теремѣ живетъ?»",
+   "l": "Came the-frog-croaker: “tower, little-tower! who in the-tower lives?”",
+   "i": "Along came Frog Croak-in-the-Bog: “Tower, little tower! Who lives in the tower?”",
+   "n": "квакушка is from квакать, ‘to croak’ (ква-ква is what a Russian frog says). лягушка-квакушка is the frog’s usual nickname in tales.",
+   "mt": [
+    "Пришла",
+    "лягушка-квакушка",
+    "терем-теремок",
+    "кто",
+    "в",
+    "тереме",
+    "живёт"
+   ],
+   "say": "Пришла лягушка-квакушка: «терем-теремок! кто в тереме живёт?»",
+   "tr": "Prišla ljaguška-kvakuška: «terem-teremok! kto v tereme živët?»"
+  },
+  {
+   "t": "— Я мышка-норышка; а ты кто?",
+   "l": "— I [am] the-little-mouse-of-the-burrow; and you [are] who?",
+   "i": "“I’m Mousie Burrow-Housie. And who are you?”",
+   "n": "The dash marks the voice from inside, the guillemets «» the visitor’s, as is usual in this book. Russian needs no ‘am’ or ‘are’ here.",
+   "say": "— Я мышка-норышка; а ты кто?",
+   "tr": "— Ja myška-noryška; a ty kto?"
+  },
+  {
+   "t": "«А я лягушка-квакушка.»",
+   "l": "“And I [am] the-frog-croaker.”",
+   "i": "“And I’m Frog Croak-in-the-Bog.”",
+   "n": "а sets one speaker against the other: ‘and I, for my part’.",
+   "say": "«А я лягушка-квакушка.»",
+   "tr": "«A ja ljaguška-kvakuška.»"
+  },
+  {
+   "t": "— Ступай ко мнѣ жить.",
+   "l": "— Step to me to-live.",
+   "i": "“Come and live with me.”",
+   "n": "ступай, ‘step along’, is an everyday ‘go’ or ‘come’.",
+   "mt": [
+    "Ступай",
+    "ко",
+    "мне",
+    "жить"
+   ],
+   "say": "— Ступай ко мне жить.",
+   "tr": "— Stupaj ko mne žitʹ."
+  },
+  {
+   "t": "Вошла лягушка и стали себѣ вдвоёмъ жить.",
+   "l": "Went-in the-frog, and they-began for-themselves two-together to-live.",
+   "i": "In went the frog, and the two of them began to live there at their ease.",
+   "n": "себѣ, ‘for themselves’, adds only a shade: ‘comfortably, minding their own affairs’. вдвоёмъ, ‘as a pair’; next comes втроёмъ, ‘as three’.",
+   "mt": [
+    "Вошла",
+    "лягушка",
+    "и",
+    "стали",
+    "себе",
+    "вдвоём",
+    "жить"
+   ],
+   "say": "Вошла лягушка и стали себе вдвоём жить.",
+   "tr": "Vošla ljaguška i stali sebe vdvoëm žitʹ."
+  },
+  {
+   "t": "Прибѣжалъ заяцъ: «теремъ-теремокъ! кто въ теремѣ живетъ?»",
+   "l": "Came-running a-hare: “tower, little-tower! who in the-tower lives?”",
+   "i": "Up ran a hare: “Tower, little tower! Who lives in the tower?”",
+   "mt": [
+    "Прибежал",
+    "заяц",
+    "терем-теремок",
+    "кто",
+    "в",
+    "тереме",
+    "живёт"
+   ],
+   "say": "Прибежал заяц: «терем-теремок! кто в тереме живёт?»",
+   "tr": "Pribežal zajac: «terem-teremok! kto v tereme živët?»"
+  },
+  {
+   "t": "— Я мышка-норышка да лягушка-квакушка; а ты кто?",
+   "l": "— I [am] the-little-mouse-of-the-burrow and the-frog-croaker; and you [are] who?",
+   "i": "“I’m Mousie Burrow-Housie, and Frog Croak-in-the-Bog. And who are you?”",
+   "n": "Two answer with one «я», ‘I’: the mouse speaks for the house. да here is ‘and’.",
+   "say": "— Я мышка-норышка да лягушка-квакушка; а ты кто?",
+   "tr": "— Ja myška-noryška da ljaguška-kvakuška; a ty kto?"
+  },
+  {
+   "t": "«А я на-горѣ-увертышъ.»",
+   "l": "“And I [am] on-the-hill-dodger.”",
+   "i": "“And I’m Dodge-on-the-Hill.”",
+   "n": "увертышъ goes with увернуться, ‘to twist aside, to dodge’: one thinks of a hare doubling on its tracks. In a footnote to The Fly’s Tower Afanasyev quotes this very name and explains it as “evasive, nimble”.",
+   "mt": [
+    "А",
+    "я",
+    "на-горе-увертыш"
+   ],
+   "say": "«А я на-горе-увертыш.»",
+   "tr": "«A ja na-gore-uvertyš.»"
+  },
+  {
+   "t": "— Ступай къ намъ.",
+   "l": "— Step to us.",
+   "i": "“Come in with us.”",
+   "mt": [
+    "Ступай",
+    "к",
+    "нам"
+   ],
+   "say": "— Ступай к нам.",
+   "tr": "— Stupaj k nam."
+  },
+  {
+   "t": "Стали они втроёмъ жить.",
+   "l": "Began they three-together to-live.",
+   "i": "And the three of them began to live together.",
+   "mt": [
+    "Стали",
+    "они",
+    "втроём",
+    "жить"
+   ],
+   "say": "Стали они втроём жить.",
+   "tr": "Stali oni vtroëm žitʹ."
+  },
+  {
+   "t": "Прибѣжала лисица: «теремъ-теремокъ! кто въ теремѣ живетъ?»",
+   "l": "Came-running a-fox: “tower, little-tower! who in the-tower lives?”",
+   "i": "Up ran a fox: “Tower, little tower! Who lives in the tower?”",
+   "mt": [
+    "Прибежала",
+    "лисица",
+    "терем-теремок",
+    "кто",
+    "в",
+    "тереме",
+    "живёт"
+   ],
+   "say": "Прибежала лисица: «терем-теремок! кто в тереме живёт?»",
+   "tr": "Pribežala lisica: «terem-teremok! kto v tereme živët?»"
+  },
+  {
+   "t": "— Мышка-норышка, лягушка-квакушка, на-горѣ-увертышъ; а ты кто?",
+   "l": "— The-little-mouse-of-the-burrow, the-frog-croaker, on-the-hill-dodger; and you [are] who?",
+   "i": "“Mousie Burrow-Housie, Frog Croak-in-the-Bog, Dodge-on-the-Hill. And who are you?”",
+   "mt": [
+    "Мышка-норышка",
+    "лягушка-квакушка",
+    "на-горе-увертыш",
+    "а",
+    "ты",
+    "кто"
+   ],
+   "say": "— Мышка-норышка, лягушка-квакушка, на-горе-увертыш; а ты кто?",
+   "tr": "— Myška-noryška, ljaguška-kvakuška, na-gore-uvertyš; a ty kto?"
+  },
+  {
+   "t": "«А я вездѣ-поскокишъ.»",
+   "l": "“And I [am] everywhere-hopper.”",
+   "i": "“And I’m Skip-Everywhere.”",
+   "n": "поскокишъ seems to be made up from поскокъ, ‘a hop, a gallop’, or скокъ, ‘a leap’, with the same rough ending as увертышъ. It fits a hare better than a fox, but the teller gives it to her.",
+   "mt": [
+    "А",
+    "я",
+    "везде-поскокиш"
+   ],
+   "say": "«А я везде-поскокиш.»",
+   "tr": "«A ja vezde-poskokiš.»"
+  },
+  {
+   "t": "— Иди къ намъ.",
+   "l": "— Come to us.",
+   "i": "“Come and join us.”",
+   "mt": [
+    "Иди",
+    "к",
+    "нам"
+   ],
+   "say": "— Иди к нам.",
+   "tr": "— Idi k nam."
+  },
+  {
+   "t": "Стали четверо жить.",
+   "l": "Began four to-live.",
+   "i": "Now there were four living there.",
+   "n": "четверо, ‘a foursome’, and пятеро, ‘a fivesome’, are collective numerals.",
+   "say": "Стали четверо жить.",
+   "tr": "Stali četvero žitʹ."
+  },
+  {
+   "t": "Пришелъ волкъ: «теремъ-теремокъ! кто въ теремѣ живетъ?»",
+   "l": "Came a-wolf: “tower, little-tower! who in the-tower lives?”",
+   "i": "Along came a wolf: “Tower, little tower! Who lives in the tower?”",
+   "mt": [
+    "Пришёл",
+    "волк",
+    "терем-теремок",
+    "кто",
+    "в",
+    "тереме",
+    "живёт"
+   ],
+   "say": "Пришёл волк: «терем-теремок! кто в тереме живёт?»",
+   "tr": "Prišël volk: «terem-teremok! kto v tereme živët?»"
+  },
+  {
+   "t": "— Мышка норышка, лягушка квакушка, на-горѣ-увертышъ, вездѣ-поскокишъ; а ты кто?",
+   "l": "— Little-mouse burrower, frog croaker, on-the-hill-dodger, everywhere-hopper; and you [are] who?",
+   "i": "“Mousie Burrow-Housie, Frog Croak-in-the-Bog, Dodge-on-the-Hill, Skip-Everywhere. And who are you?”",
+   "n": "The print leaves out the hyphens of the first two names here; kept as printed. норышка by itself shows its root: “From the word «нора»”, says Afanasyev’s own footnote, ‘burrow’.",
+   "mt": [
+    "Мышка",
+    "норышка",
+    "лягушка",
+    "квакушка",
+    "на-горе-увертыш",
+    "везде-поскокиш",
+    "а",
+    "ты",
+    "кто"
+   ],
+   "say": "— Мышка норышка, лягушка квакушка, на-горе-увертыш, везде-поскокиш; а ты кто?",
+   "tr": "— Myška noryška, ljaguška kvakuška, na-gore-uvertyš, vezde-poskokiš; a ty kto?"
+  },
+  {
+   "t": "«А я изъ-за кустовъ-хватышъ.»",
+   "l": "“And I [am] from-behind the-bushes-snatcher.”",
+   "i": "“And I’m Snatch-from-behind-the-Bushes.”",
+   "n": "хватышъ is from хватать, ‘to snatch’: what leaps out at you from behind the bushes. In The Fly’s Tower the wolf is «изъ-за кустовъ хапъ», ‘from behind the bushes, snap!’",
+   "mt": [
+    "А",
+    "я",
+    "из-за",
+    "кустов-хватыш"
+   ],
+   "say": "«А я из-за кустов-хватыш.»",
+   "tr": "«A ja iz-za kustov-xvatyš.»"
+  },
+  {
+   "t": "— Иди къ намъ.",
+   "l": "— Come to us.",
+   "i": "“Come and join us.”",
+   "mt": [
+    "Иди",
+    "к",
+    "нам"
+   ],
+   "say": "— Иди к нам.",
+   "tr": "— Idi k nam."
+  },
+  {
+   "t": "Стали пятеро жить.",
+   "l": "Began five to-live.",
+   "i": "Now there were five living there.",
+   "say": "Стали пятеро жить.",
+   "tr": "Stali pjatero žitʹ."
+  },
+  {
+   "t": "Вотъ приходитъ къ нимъ медвѣдь: «теремъ-теремокъ! кто въ теремѣ живетъ?»",
+   "l": "So comes to them a-bear: “tower, little-tower! who in the-tower lives?”",
+   "i": "And then there comes to them a bear: “Tower, little tower! Who lives in the tower?”",
+   "mt": [
+    "Вот",
+    "приходит",
+    "к",
+    "ним",
+    "медведь",
+    "терем-теремок",
+    "кто",
+    "в",
+    "тереме",
+    "живёт"
+   ],
+   "say": "Вот приходит к ним медведь: «терем-теремок! кто в тереме живёт?»",
+   "tr": "Vot prixodit k nim medvedʹ: «terem-teremok! kto v tereme živët?»"
+  },
+  {
+   "t": "— Мышка-норышка, лягушка-квакушка, на-горѣ-увертышъ, вездѣ-поскокишъ, изъ-за-кустовъ-хватышъ.",
+   "l": "— The-little-mouse-of-the-burrow, the-frog-croaker, on-the-hill-dodger, everywhere-hopper, from-behind-the-bushes-snatcher.",
+   "i": "“Mousie Burrow-Housie, Frog Croak-in-the-Bog, Dodge-on-the-Hill, Skip-Everywhere, Snatch-from-behind-the-Bushes.”",
+   "n": "This time nobody asks «а ты кто?», ‘and who are you?’; the bear tells them all the same.",
+   "mt": [
+    "Мышка-норышка",
+    "лягушка-квакушка",
+    "на-горе-увертыш",
+    "везде-поскокиш",
+    "из-за-кустов-хватыш"
+   ],
+   "say": "— Мышка-норышка, лягушка-квакушка, на-горе-увертыш, везде-поскокиш, из-за-кустов-хватыш.",
+   "tr": "— Myška-noryška, ljaguška-kvakuška, na-gore-uvertyš, vezde-poskokiš, iz-za-kustov-xvatyš."
+  },
+  {
+   "t": "«А я всѣхъ-васъ-давишъ!» — сѣлъ на голову и раздавилъ всѣхъ.",
+   "l": "“And I [am] all-of-you-crusher!” — sat-down on the-head and crushed all.",
+   "i": "“And I’m Squash-the-Lot-of-You!” And he sat down on the head and squashed them all.",
+   "n": "всѣхъ-васъ-давишъ is a whole sentence worn as a name: давишь is ‘you crush’, but the ъ gives it the ending of the other nicknames. Then the name comes true: раздавилъ, perfective, ‘crushed flat’.",
+   "mt": [
+    "А",
+    "я",
+    "всех-вас-давиш",
+    "сел",
+    "на",
+    "голову",
+    "и",
+    "раздавил",
+    "всех"
+   ],
+   "say": "«А я всех-вас-давиш!» — сел на голову и раздавил всех.",
+   "tr": "«A ja vsex-vas-daviš!» — sel na golovu i razdavil vsex."
+  },
+  {
+   "t": "(Записана въ московскомъ уѣздѣ.)",
+   "p": true,
+   "l": "(Recorded in the-Moscow district.)",
+   "i": "(Recorded in the Moscow district.)",
+   "n": "The collector’s line. записана, ‘written down’, agrees with сказка, ‘tale’, understood. An уѣздъ was a district, a division of a province; no collector is named.",
+   "mt": [
+    "Записана",
+    "в",
+    "московском",
+    "уезде"
+   ],
+   "say": "(Записана в московском уезде.)",
+   "tr": "(Zapisana v moskovskom uezde.)"
+  }
+ ]
+}

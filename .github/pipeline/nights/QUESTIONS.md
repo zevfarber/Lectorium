@@ -6686,3 +6686,17 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Qurʾān 71:26 (dayyār) was compared with the text of the verse. The notes on the Julandā family and on jawānmard rest on general knowledge; no source was opened.
 - Advisory weighed: none. Ten thousand captives are killed in half a line; Gharīb and Mahdiyya sleep 'without zinā', noted plainly. Nothing is skipped.
 - Nothing waits on the owner.
+
+## Night 644 (P1898L13–P1900L18, prepared 2026-12-26, unattended, extra run)
+- Drafted by one helper; reviewed once by a second, who translated the Arabic before reading the draft's English. A third helper published it: read the finished English once and ran the checks, but did not compare it with the pages or the Arabic again.
+- Two misprints corrected: P1899L21 تفرفوا > تفرقوا; P1900L15 المسلون > المسلمون.
+- P1899L05, L07 شلح العرب: shilḥ, 'robber', from shalaḥa, 'to strip off'; vowels and sense a guess (noted). The word stands nowhere else in the archive so far.
+- Verse, print kept and noted: fursāna (twice) for fursānu, albisu for albasu, لْفَارِسُ without its alif. P1899L13 al-jamaʿāni: the extra vowel is needed by the metre (ṭawīl), so it is now kept in the transliteration too. P1899L14: the second half is a syllable short (noted).
+- P1899L12 الجمرقان: the stroke under the ر is the tail of the letter, broken in both copies, not a kasra.
+- P1899L21–P1900L01 'and I and the men of the Banū ʿĀmir' has no verb; 'stay' supplied (noted).
+- P1900L11 'the faces did not appear': by the time it was light; by sense (noted).
+- Changed in review: the notes on al-jamaʿāni, on the short half-line and on the unnamed horseman; 'for it was he' taken out of the English (not in the Arabic); three new glossary entries reworded, four older ones extended.
+- Looked at by the reviewer: all the pages, half a page at a time; enlarged in both copies P1898L19, P1899L01–L02, L11–L13, L18–L21, P1900L14–L15.
+- Qurʾān references compared with the text of the verses: 3:155, 3:166, 8:41, 39:23, 15:87, 34:10, 14:29. The notes on the high nose and the liver rest on general knowledge.
+- Advisory weighed: none; an ordinary battle. Nothing is skipped.
+- Nothing waits on the owner.

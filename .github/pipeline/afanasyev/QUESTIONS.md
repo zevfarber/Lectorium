@@ -849,3 +849,9 @@
 - Decided meanwhile, from knowledge, no dictionary opened: «пихтель» is a pestle (the note says "seems"; its stress is not certain); «крылушка» may be singular or plural.
 - Afanasyev’s footnote 9 (the crayfish brings back the egg) is translated in full in the note of the unit where the egg is taken out of the duck; the note at the first «яичко» points to it.
 - For the voice, when audio is resumed: «известь» is the verb извести́, not и́звесть; the stress of «спаги» (спаги́) and of «за маре» (за́ маре) may be misplaced.
+
+## 2026-12-26 · marya-morevna (Part VIII no. 8), split in two; part 1 published
+- The print has no break in the tale; it is split where Koshchei throws the barrel into the sea. Four compounds stand without their usual hyphen («Ольга царевна!», «житье бытье», «Марьей Моревною», «Иванъ царевичъ», pp. 102–103); kept as printed.
+- Decided meanwhile, from knowledge, no dictionary opened: «хоботъ» of a serpent (footnote, p. 101) is its tail; «догонь» is stressed дого́нь, after вдого́нку; the stress of «мучуюсь» is left open.
+- Three glossary entries, «на», «то» and «что̀», are too long to broaden for the uses here («покидаетъ на Ивана-царевича», «и то поспѣемъ», «за твою доброту, что̀ водой меня напоилъ»).
+- For the voice, when audio is resumed: «милуетъ» in unit 43 is ми́лует, not милу́ет; про́шел (unit 17) and до́пьяну (unit 78) have a folk stress that `say` does not show.

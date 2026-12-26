@@ -6779,3 +6779,17 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Not checked in a source by the reviewer: kundur as the antidote to banj; ṣādara in the sense 'confront'.
 - Advisory weighed: none; ordinary battle. Nothing is skipped.
 - Nothing waits on the owner.
+
+## Night 650 (P1915L13–P1917L23, prepared 2026-12-26, unattended, extra run)
+- Drafted by one helper; reviewed once by a second, who translated the Arabic before reading the draft's English. A third helper published it: read the finished English once and ran the checks, but did not compare it with the pages or the Arabic again.
+- Two misprints corrected: P1915L19 يذي > يدي; P1917L08 ضاعق > صاعق.
+- P1917L04 رأٰس: both copies have a small alif over the word, which does not belong there; left out of our text (noted).
+- P1917L07: the names Marʿash, Ṣāʿiq and Najma have no vowels in the print; ours (noted). Marʿash is declined in full, because later pages print مرعشا.
+- P1917L17, the first حتى: under the last letter there is one blot in both copies, not two clear dots; the archive is left as it is.
+- P1916L22 نائمين after هما: the spoken form, kept (noted). P1916L20 وفاكهه with plain ه: kept (noted).
+- P1917L11 وخطفته, P1917L20 فخطفاهما: pointed khaṭafa, not khaṭifa as the reviewed draft had it: changed at publishing in text, romanization and glossary, to agree with the form nearly all the published nights have (642, 646 and 647 among them). Both are Arabic.
+- Changed in review: nothing in the text; one older glossary entry extended, one extension dropped.
+- Looked at by the reviewer: all the pages, half a page at a time; enlarged in both copies P1915L17–L19, P1917L05, L08, L17.
+- Qurʾān 55:52 and 2:255 were compared with the text of the verses.
+- Advisory weighed: none; al-Juland is crucified and shot with arrows, in one line. Nothing is skipped.
+- Nothing waits on the owner.

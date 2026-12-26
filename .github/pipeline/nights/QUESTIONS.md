@@ -7176,3 +7176,14 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Looked at by the reviewer: all the pages, half a page at a time; nine lines beside the Toronto copy.
 - From memory only: Qurʾān 20:88 (the calf); ṣabaʾa as the word used of the first Muslims; the owl as the bird of ruins.
 - Nothing waits on the owner.
+
+## Night 675 (P1966L05–P1967L21, prepared 2026-12-26, unattended, extra run)
+- Drafted by one helper; reviewed once by a second, who translated the Arabic before reading the draft's English. A third helper published it: read the finished English once and ran the checks, but did not compare it with the pages or the Arabic again.
+- **Weighed under §0a and kept: P1967L12–L13** (the queen Jānshāh lies with every man who enters her city, then kills him). She is five hundred years old, no children are spoken of, no act is described, and Gharīb is by now over twenty (about fifteen in Night 625, then seven years on the island). Nothing is skipped; no advisory.
+- Misprint corrected (emend.json, 1), seen in both copies: P1967L07 شامح (شامخ).
+- P1966L17 ونوديك: printed without the hamza that نؤدي has in L16; read nuwaddiyaka, the everyday form (noted). Read as still depending on ḥattā; 'and we shall take you' is as good.
+- P1967L01 فاصاب: 'struck at', since the arrow reaches the marid only in L03 (noted).
+- P1966L21 الاعلي, حتي: two dots in both copies, kept (noted). Kept joined: بماجرى, فقالاله, واتوابه, تبّالك.
+- Looked at by the reviewer: all the pages, half a page at a time; ten lines beside the Toronto copy.
+- From memory only: Qurʾān 5:120, 37:6–10, 72:8–9; qāma as a man's height; waddā as the everyday form; Jānshāh as a Persian name.
+- Nothing waits on the owner.

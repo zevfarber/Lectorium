@@ -6524,3 +6524,16 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Looked at by the reviewer: all the pages, half a page at a time; no line enlarged by the reviewer. The drafter enlarged three lines in both copies.
 - Advisory weighed: none. Nothing is skipped.
 - Nothing waits on the owner.
+
+## Night 634 (P1873L05–P1876L07, prepared 2026-12-26, unattended, extra run)
+- **Skipped under §0a (owner's ruling 2026-10-16), following the Night 432 precedent:** P1874L16–P1874L17, two lines. They tell of the wedding night of Gharīb, whom Night 625 puts at about fifteen; no long time is told of since, and P1874L21 calls him young in years. In omit.json and gaps.json; advisory: "This night contains a passage, skipped for now, in which the tale tells of the wedding night of a youth of about fifteen." Whole lines are left out, so the end of the princess's welcome (the first half of P1874L16) goes too.
+- The boundary is a judgment, and reversible. Kept: he strays into her palace, she sends her women away and kisses his hand (P1874L12–L15), and the king supposes he has gone (P1874L18). They describe no act. Later nights may refer back to the passage; each is to be weighed.
+- Drafted by one helper; reviewed once by a second, who translated the Arabic before reading the draft's English. A third helper published it: read the finished English once and ran the checks, but did not compare it with the pages or the Arabic again.
+- One misprint corrected: P1874L18 الصباخ > الصباح, seen in both copies. (P1874L16 واعتنقتة is a misprint too, but lies in the skipped lines.)
+- P1875L16 سٰهيم: a small upright over the first letter in both copies, taken as a worn u-vowel; the name is vowelled as elsewhere and the note says so.
+- P1875L11 وهو طالب ان يعطيه: Mirdās means to give his daughter; that ʿAjīb is asking for her is possible (noted).
+- P1873L11 ومدينة الاهواز: read as the second part of al-Jamraqān's title, 'king of al-Dasht and of the city of al-Ahwāz'. P1876L02 ما كان امر: no من in the print, kept and noted. al-Jamraqān: the vowels are a guess (noted); those of al-Dasht and al-Rustāq are ours.
+- Changed in review: the note on why the king speaks Persian now says 'it seems'; one new glossary entry reworded.
+- Looked at by the reviewer: all the pages, half a page at a time; enlarged in both copies P1873L14, P1874L18, P1875L16, P1876L01, L02.
+- Qurʾān 6:103 and the notes on the clasp of hands, dasht and rustāq rest on general knowledge; no source was opened.
+- Nothing waits on the owner.

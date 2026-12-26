@@ -350,6 +350,11 @@ Place names stand in the Norse nominative in `l` and `i` (Upplǫnd, Rogaland, H�
 | Arnórr jarlaskáld | Arnórr Jarls'-Poet | Arnórr the Jarls' Poet |
 | Mýramenn | the-Mýrar-men | the men of Mýrar |
 | manntak | manliness | mettle |
+| Kambsnes, Hraundalr, Geitland, Geitlandsjǫkull, Þórisdalr, Skjaldbreiðr | left, in the nominative (the note explains) |
+| Austfirðir | the-East-Fjords | the East Fjords |
+| Hraundœlir | the-Hraundalr-people | the Hraundalr people |
+| blendingr | half-breed | half-troll |
+| þurs | giant | giant |
 | Vestfirðir (narrower sense) | left, in the nominative (the note says which) |
 | Áss (in Vatnsdalr) | left, in the nominative (the note explains) |
 | krókaspjót | hooked-spear | hooked spear |

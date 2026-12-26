@@ -6962,3 +6962,10 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Printed closed up and left so: P1964L12 ماجرى, P1964L18 ماجرى, P1965L03 بماجرى, P1966L15 بماجرى, P1965L12 ياويلك, P1965L15 ياقطاعة, P1967L17 تبّالك, P1968L02 السعيدانهم, P1968L07 يارجال, P1968L12 ماالخبر, P1968L13 مابقي, P1968L17 ومامرادي, P1969L21 السعيدان, P1970L05 لايشغله, P1971L05 ماالخبر, P1971L06 لاولكن.
 - The running heads (two lines on pp. 1966, 1967 and 1970), the short rule at the foot of p. 1967 and the signature at the foot of p. 1970 are not transcribed.
 - Nothing waits on the owner.
+
+## Night 661 (P1939L17–P1941L16, published 2026-12-26, unattended)
+- Corrected as misprints (emend.json): P1940L04 ضاحبنا → صاحبنا; P1940L12 ومنيدكم → وسيدكم (letter shape, not only a dot; Night 653 has the same title for him); P1940L15 مذينة → مدينة.
+- P1940L11 البرقع الزرد: two nouns side by side, kept and noted. P1941L11 the horseman who frees the captains is not named here (noted).
+- Drafted in one slice instead of four or five: the night is only 45 lines.
+- `git pull` in a fresh, shallow checkout began to fetch the whole history (over 1.9 GB) and was stopped; `git fetch --depth=50 origin main` took one second.
+- Nothing waits on the owner.

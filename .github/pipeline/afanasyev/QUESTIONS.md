@@ -860,3 +860,7 @@
 - Decided meanwhile, from knowledge, no dictionary opened: «чубурахъ» is stressed чубура́х, after чебура́хнуть; «чудной конь» is чу́дный ‘wondrous’, not чудно́й ‘odd’; «поршивой» is given as паршивой in the modern line (a spelling only); «разсыптесь» stays рассыптесь there, the note giving the standard рассы́пьтесь.
 - The glossary entry «на» is too long to broaden for the uses of time here («на закатѣ», «на утро»).
 - For the voice, when audio is resumed: «чудной» in unit 61 is чу́дной, not чудно́й.
+
+## 2026-12-26 · baba-yaga-v1-a, -b (Part I no. 3)
+- «нрипасти» (p. 31), «нерейдетъ» and the second «нлемянушка» (p. 33) show a clear н and are corrected as misprints. In «по усамъ» (p. 34) the first letter is filled with ink: decided meanwhile, read as п, no correction.
+- The letters in italics («топерь», «пришодчи», «убѣжи», «разстрѣлилъ») mark dialect forms, as elsewhere in the print; they are kept and are not misprints.

@@ -7468,3 +7468,15 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - P2014L20 جارية سيران, ثمنها عليه من عمان: Sīrān taken as her owner, Oman as the place she was bought; both guesses, noted.
 - Verse as printed: P2014L07 نَشُمُّ, عِيْشَةٍ (glossary).
 - Nothing waits on the owner.
+
+## Night 695 (P2015L08–P2018L09, prepared 2026-12-26, unattended, extra run)
+- Drafted by one helper; reviewed once by a second, who translated the Arabic before reading the draft's English. Published by a third on 2026-12-26, who ran the checks and read the finished English once, without the page images.
+- The tale of Ḥusayn al-Khalīʿ ends (P2017L11); a new tale begins under the heading P2017L12. Title from the tale the night opens with, as in Night 694; the new tale is named from the page heading of pp. 408–409, and Night 696 takes its title.
+- Misprints corrected (emend.json, 6), seen in both copies: P2015L12 ينطر (ينظر), P2016L17 غلى (على), P2016L22 قلث (قلت), P2016L23 بخسمائة (بخمسمائة), P2017L14 عنزلي (منزلي), P2018L05 عجبب (عجيب).
+- P2016L01–L03: the sentence is obscure as it stands; our reading is marked as ours in the note.
+- P2016L20 استغفر الله: read as an order; 'I ask God's forgiveness' is possible, noted.
+- P2017L19 فتنغصته: with an object, which the dictionaries looked at do not give, noted.
+- P2017L22 لتّم: the shadda stands over the t, la-tamma is meant; kept, noted.
+- P2018L05 في قالب عجيب: 'a strange sight'; it may be praise.
+- From general knowledge only: the dates of Isḥāq al-Mawṣilī and al-Mahdī; the Mirbad.
+- Nothing left out, no advisory. Nothing waits on the owner.

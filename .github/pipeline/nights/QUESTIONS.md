@@ -6354,3 +6354,16 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Printed closed up and left so: P1895L22 السعيدان (السعيد ان is meant); P1896L10 ماجرى and P1898L03 ماجرى. Printed with the space in the wrong place and written by the word: P1893L12 واد ذي, P1898L11 واد ذي, P1898L15 واد ذي; P1892L21 خبرا ولا; P1894L10 عملاقا; P1898L04 وينهاهم; P1899L18 قدامهم. The lone و at the end of P1898L17 belongs to the first word of L18.
 - The running heads and the signature at the foot of p. 1898 are not transcribed.
 - Nothing waits on the owner.
+
+## Night 625 (P1848L10–P1851L05, prepared 2026-12-26, unattended, extra run)
+- Drafted by one helper; reviewed once by the publisher, who translated the Arabic before reading the draft's English. No second reviewer.
+- Title from this night: حكاية الملك كندمر وولده عجيب, 'The Tale of King Kundamir and His Son ʿAjīb', the first page heading of the new tale (p. 236, read on the page). Each later page has a heading of its own. Part label, ours: 'ʿAjīb and Gharīb, continued'.
+- Six misprints corrected: P1848L12 والفوأد > والفؤاد; P1849L17, P1851L01 مرادس > مرداس; P1850L06 مردلس > مرداس and غربب > غريب; P1850L20 وضل > وصل (the first and the last seen on the half-page images only, the others enlarged in both copies).
+- P1849L04 حملت على الدم: 'she conceived at once' is a guess; the note says so.
+- P1849L01–L02: the words about hunting repeat P1848L21; kept, noted as a possible slip.
+- سهيم: read as Suhaym, the diminutive of sahm, 'arrow'. The draft derived it from a root meaning 'black', which belongs to another name (سحيم, with ح); corrected in the note and in three glossary entries.
+- Changed in review: that note; the notes on 'upon the blood' and on the order of words at P1850L12; three more older glossary entries extended.
+- Looked at by the reviewer: all the pages, half a page at a time; enlarged in both copies P1848L15, P1849L04, L17, P1850L06, L11, L12, L19, P1851L01, L02.
+- The notes on Qaḥṭān, Nabhān, Ḥassān ibn Thābit, the saying about the fire, tufah and ʿazama rest on general knowledge; no source was opened.
+- Advisory weighed: none. Nothing is skipped.
+- Nothing waits on the owner.

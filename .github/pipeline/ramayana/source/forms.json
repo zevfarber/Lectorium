@@ -1611,7 +1611,7 @@
   "morph": [
    {
     "lemma": "tad",
-    "gloss": "of him, his (gen. sg.) · also 'of it' (gen. sg. m./n., of a thing) · also for a dative, 'to him', with 'give' · also with a first-person pronoun, 'of me, such as I am' (tasya me) · also 'him', the genitive of the one struck, with pra-hṛ · also with me, 'of me, being such' · also 'from him', the genitive with muc in the passive sense, 'to be freed'"
+    "gloss": "of him, his (gen. sg.) · also 'of it' (gen. sg. m./n., of a thing) · also for a dative, 'to him', with 'give' · also with a first-person pronoun, 'of me, such as I am' (tasya me) · also 'him', the genitive of the one struck, with pra-hṛ · also with me, 'of me, being such' · also 'from him', the genitive with muc in the passive sense, 'to be freed' · also 'him', the genitive of the one feared (with bhetavyam)"
    }
   ]
  },
@@ -2732,7 +2732,7 @@
   "morph": [
    {
     "lemma": "Rāma",
-    "gloss": "Rāma, prince of Ayodhyā, hero of the poem (gen. sg.) · also genitive for the dative, 'to Rāma'"
+    "gloss": "Rāma, prince of Ayodhyā, hero of the poem (gen. sg.) · also genitive for the dative, 'to Rāma' · also 'Rāma', the genitive of the one feared (with bhetavyam)"
    }
   ]
  },
@@ -572745,6 +572745,952 @@
    {
     "lemma": "aṣṭacatvāriṃśa",
     "gloss": "forty-eighth (nom. sg. m.)"
+   }
+  ]
+ },
+ "अथाङ्गदस्तदा": {
+  "reading": "atha aṅgadaḥ tadā",
+  "morph": [
+   {
+    "lemma": "atha",
+    "gloss": "then, now (-a + a- → -ā-)"
+   },
+   {
+    "lemma": "Aṅgada",
+    "gloss": "Aṅgada, son of Vālin (nom. sg. m.; visarga + t- → -s t-)"
+   },
+   {
+    "lemma": "tadā",
+    "gloss": "then"
+   }
+  ]
+ },
+ "सर्वान्वानरानिदमब्रवीत्": {
+  "reading": "sarvān vānarān idam abravīt",
+  "morph": [
+   {
+    "lemma": "sarva",
+    "gloss": "all (acc. pl. m.)"
+   },
+   {
+    "lemma": "vānara",
+    "gloss": "monkey (acc. pl. m.)"
+   },
+   {
+    "lemma": "idam",
+    "gloss": "this (acc. sg. n.)"
+   },
+   {
+    "lemma": "brū",
+    "gloss": "said (imperfect, 3 sg.)"
+   }
+  ]
+ },
+ "परिश्रान्तो": {
+  "reading": "pariśrāntaḥ",
+  "morph": [
+   {
+    "lemma": "pari-śram",
+    "gloss": "wearied, tired out (past participle pariśrānta, nom. sg. m.; -aḥ → -o before a voiced consonant)"
+   }
+  ]
+ },
+ "शनैर्वचः": {
+  "reading": "śanaiḥ vacaḥ",
+  "morph": [
+   {
+    "lemma": "śanais",
+    "gloss": "gently, slowly (adverb; -aiḥ → -air before a voiced sound)"
+   },
+   {
+    "lemma": "vacas",
+    "gloss": "speech, words (acc. sg. n.)"
+   }
+  ]
+ },
+ "गिरयो": {
+  "reading": "girayaḥ",
+  "morph": [
+   {
+    "lemma": "giri",
+    "gloss": "mountain (nom. pl. m.; -aḥ → -o before a voiced consonant)"
+   }
+  ]
+ },
+ "दर्यो": {
+  "reading": "daryaḥ",
+  "morph": [
+   {
+    "lemma": "darī",
+    "gloss": "ravine, cleft, cave (nom. pl. f.; -aḥ → -o before a voiced consonant)"
+   }
+  ]
+ },
+ "गिरिगुहाश्चैव": {
+  "reading": "giri-guhāḥ ca eva",
+  "morph": [
+   {
+    "lemma": "giri",
+    "gloss": "mountain (first member)"
+   },
+   {
+    "lemma": "guhā",
+    "gloss": "cave (nom. pl. f.; visarga + c- → -ś c-)"
+   },
+   {
+    "lemma": "ca",
+    "gloss": "and (-a + e- → -ai-)"
+   },
+   {
+    "lemma": "eva",
+    "gloss": "indeed"
+   }
+  ]
+ },
+ "सहास्माभिर्जानकी": {
+  "reading": "saha asmābhiḥ jānakī",
+  "morph": [
+   {
+    "lemma": "saha",
+    "gloss": "together, with (-a + a- → -ā-)"
+   },
+   {
+    "lemma": "asmad",
+    "gloss": "by us, with us (instr. pl.; -iḥ → -ir before a voiced sound)"
+   },
+   {
+    "lemma": "Jānakī",
+    "gloss": "Sītā, 'Janaka's daughter' (nom. sg. f.)"
+   }
+  ]
+ },
+ "तद्वा": {
+  "reading": "tat vā",
+  "morph": [
+   {
+    "lemma": "tad",
+    "gloss": "that (nom. sg. n., also acc.; -t → -d before a voiced sound)"
+   },
+   {
+    "lemma": "vā",
+    "gloss": "or"
+   }
+  ]
+ },
+ "कालश्च": {
+  "reading": "kālaḥ ca",
+  "morph": [
+   {
+    "lemma": "kāla",
+    "gloss": "time (nom. sg. m.; visarga + c- → -ś c-)"
+   },
+   {
+    "lemma": "ca",
+    "gloss": "and"
+   }
+  ]
+ },
+ "महान्यातः": {
+  "reading": "mahān yātaḥ",
+  "morph": [
+   {
+    "lemma": "mahat",
+    "gloss": "great, much (nom. sg. m.)"
+   },
+   {
+    "lemma": "yā",
+    "gloss": "gone, gone by (past participle yāta, nom. sg. m.)"
+   }
+  ]
+ },
+ "सुग्रीवश्चोग्रशासनः": {
+  "reading": "sugrīvaḥ ca ugra-śāsanaḥ",
+  "morph": [
+   {
+    "lemma": "Sugrīva",
+    "gloss": "Sugrīva, the monkey king (nom. sg. m.; visarga + c- → -ś c-)"
+   },
+   {
+    "lemma": "ca",
+    "gloss": "and (-a + u- → -o-)"
+   },
+   {
+    "lemma": "ugra",
+    "gloss": "fierce, stern (first member)"
+   },
+   {
+    "lemma": "śāsana",
+    "gloss": "command (nom. sg. m. at the end of a bahuvrīhi: 'of stern commands')"
+   }
+  ]
+ },
+ "तस्माद्भवन्तः": {
+  "reading": "tasmāt bhavantaḥ",
+  "morph": [
+   {
+    "lemma": "tasmāt",
+    "gloss": "therefore (-t → -d before a voiced sound)"
+   },
+   {
+    "lemma": "bhavat",
+    "gloss": "you, courteous (nom. pl. m., with a verb in the third person)"
+   }
+  ]
+ },
+ "अनिर्वेदं": {
+  "reading": "anirvedam",
+  "morph": [
+   {
+    "lemma": "anirveda",
+    "gloss": "freedom from despair, not losing heart (acc. sg. m.; here it stands beside nominatives)"
+   }
+  ]
+ },
+ "मनसश्चापराजयः": {
+  "reading": "manasaḥ ca aparājayaḥ",
+  "morph": [
+   {
+    "lemma": "manas",
+    "gloss": "mind (gen. sg. n.; visarga + c- → -ś c-)"
+   },
+   {
+    "lemma": "ca",
+    "gloss": "and (-a + a- → -ā-)"
+   },
+   {
+    "lemma": "aparājaya",
+    "gloss": "being undefeated (nom. sg. m.)"
+   }
+  ]
+ },
+ "कार्यसिद्धिकराण्याहुस्तस्मादेतद्ब्रवीम्यहम्": {
+  "reading": "kārya-siddhi-karāṇi āhuḥ tasmāt etat bravīmi aham",
+  "morph": [
+   {
+    "lemma": "kārya",
+    "gloss": "task, what is to be done (first member)"
+   },
+   {
+    "lemma": "siddhi",
+    "gloss": "success (middle member)"
+   },
+   {
+    "lemma": "kara",
+    "gloss": "making, bringing about (acc. pl. n., also nom.; -i → -y before a vowel)"
+   },
+   {
+    "lemma": "ah",
+    "gloss": "they say, they call (perfect in a present sense, 3 pl.; visarga + t- → -s t-)"
+   },
+   {
+    "lemma": "tasmāt",
+    "gloss": "therefore (-t → -d before a vowel)"
+   },
+   {
+    "lemma": "etad",
+    "gloss": "this (acc. sg. n.; -t → -d before a voiced sound)"
+   },
+   {
+    "lemma": "brū",
+    "gloss": "I say (present, 1 sg.; -i → -y before a vowel)"
+   },
+   {
+    "lemma": "mad",
+    "gloss": "I (nom. sg.)"
+   }
+  ]
+ },
+ "वनौकसः": {
+  "reading": "vanaukasaḥ",
+  "morph": [
+   {
+    "lemma": "vanaukas",
+    "gloss": "forest-dweller, a monkey, 'whose home is the forest' (nom. pl. m.)"
+   }
+  ]
+ },
+ "खेदं": {
+  "reading": "khedam",
+  "morph": [
+   {
+    "lemma": "kheda",
+    "gloss": "weariness, dejection (acc. sg. m.)"
+   }
+  ]
+ },
+ "सर्वैर्वनमेतद्विचीयताम्": {
+  "reading": "sarvaiḥ vanam etat vicīyatām",
+  "morph": [
+   {
+    "lemma": "sarva",
+    "gloss": "all (instr. pl. m.; -aiḥ → -air before a voiced sound)"
+   },
+   {
+    "lemma": "vana",
+    "gloss": "forest (nom. sg. n.)"
+   },
+   {
+    "lemma": "etad",
+    "gloss": "this (nom. sg. n.; -t → -d before a voiced sound)"
+   },
+   {
+    "lemma": "vi-ci",
+    "gloss": "let it be searched (passive imperative, 3 sg.)"
+   }
+  ]
+ },
+ "क्रियमाणस्य": {
+  "reading": "kriyamāṇasya",
+  "morph": [
+   {
+    "lemma": "kṛ",
+    "gloss": "being done (present passive participle kriyamāṇa, gen. sg. n., also m.)"
+   }
+  ]
+ },
+ "निर्वेदमागम्य": {
+  "reading": "nirvedam āgamya",
+  "morph": [
+   {
+    "lemma": "nirveda",
+    "gloss": "despair, disgust (acc. sg. m.)"
+   },
+   {
+    "lemma": "ā-gam",
+    "gloss": "having come to, fallen into (absolutive)"
+   }
+  ]
+ },
+ "मीलनं": {
+  "reading": "mīlanam",
+  "morph": [
+   {
+    "lemma": "mīlana",
+    "gloss": "closing of the eyes (nom. sg. n.)"
+   }
+  ]
+ },
+ "कोपनो": {
+  "reading": "kopanaḥ",
+  "morph": [
+   {
+    "lemma": "kopana",
+    "gloss": "wrathful, given to anger (nom. sg. m.; -aḥ → -o before a voiced consonant)"
+   }
+  ]
+ },
+ "तीक्ष्णदण्डश्च": {
+  "reading": "tīkṣṇa-daṇḍaḥ ca",
+  "morph": [
+   {
+    "lemma": "tīkṣṇa",
+    "gloss": "sharp (first member)"
+   },
+   {
+    "lemma": "daṇḍa",
+    "gloss": "punishment, 'staff' (nom. sg. m. at the end of a bahuvrīhi: 'whose punishment is sharp'; visarga + c- → -ś c-)"
+   },
+   {
+    "lemma": "ca",
+    "gloss": "and"
+   }
+  ]
+ },
+ "हितार्थमेतदुक्तं": {
+  "reading": "hita-artham etat uktam",
+  "morph": [
+   {
+    "lemma": "hita",
+    "gloss": "good, benefit (first member; -a + a- → -ā-)"
+   },
+   {
+    "lemma": "artha",
+    "gloss": "purpose (acc. sg. m. as adverb: 'for the good of')"
+   },
+   {
+    "lemma": "etad",
+    "gloss": "this (nom. sg. n.; -t → -d before a vowel)"
+   },
+   {
+    "lemma": "vac",
+    "gloss": "said (past participle ukta, nom. sg. n.)"
+   }
+  ]
+ },
+ "यन्नः": {
+  "reading": "yat naḥ",
+  "morph": [
+   {
+    "lemma": "yad",
+    "gloss": "what, which (nom. sg. n., also acc.; -t + n- → -n n-)"
+   },
+   {
+    "lemma": "asmad",
+    "gloss": "of us, for us (enclitic, gen./dat. pl.)"
+   }
+  ]
+ },
+ "सर्वेषामेव": {
+  "reading": "sarveṣām eva",
+  "morph": [
+   {
+    "lemma": "sarva",
+    "gloss": "all (gen. pl. m.)"
+   },
+   {
+    "lemma": "eva",
+    "gloss": "indeed"
+   }
+  ]
+ },
+ "उवाचाव्यक्तया": {
+  "reading": "uvāca avyaktayā",
+  "morph": [
+   {
+    "lemma": "vac",
+    "gloss": "spoke, said (perfect, 3 sg.; -a + a- → -ā-)"
+   },
+   {
+    "lemma": "avyakta",
+    "gloss": "indistinct, not clear (instr. sg. f.)"
+   }
+  ]
+ },
+ "पिपासाश्रमखिन्नया": {
+  "reading": "pipāsā-śrama-khinnayā",
+  "morph": [
+   {
+    "lemma": "pipāsā",
+    "gloss": "thirst (first member)"
+   },
+   {
+    "lemma": "śrama",
+    "gloss": "weariness, toil (middle member)"
+   },
+   {
+    "lemma": "khinna",
+    "gloss": "worn, wearied (past participle of khid; instr. sg. f.)"
+   }
+  ]
+ },
+ "वाक्यमङ्गदो": {
+  "reading": "vākyam aṅgadaḥ",
+  "morph": [
+   {
+    "lemma": "vākya",
+    "gloss": "speech, words (nom. sg. n., also acc.)"
+   },
+   {
+    "lemma": "Aṅgada",
+    "gloss": "Aṅgada, son of Vālin (nom. sg. m.; -aḥ → -o before a voiced consonant)"
+   }
+  ]
+ },
+ "यदुवाच": {
+  "reading": "yat uvāca",
+  "morph": [
+   {
+    "lemma": "yad",
+    "gloss": "which (acc. sg. n.; -t → -d before a vowel)"
+   },
+   {
+    "lemma": "vac",
+    "gloss": "spoke, said (perfect, 3 sg.)"
+   }
+  ]
+ },
+ "चैवानुकूलं": {
+  "reading": "ca eva anukūlam",
+  "morph": [
+   {
+    "lemma": "ca",
+    "gloss": "and (-a + e- → -ai-)"
+   },
+   {
+    "lemma": "eva",
+    "gloss": "indeed (-a + a- → -ā-)"
+   },
+   {
+    "lemma": "anukūla",
+    "gloss": "agreeable, favourable, 'following the bank' (nom. sg. n., also acc.)"
+   }
+  ]
+ },
+ "क्रियतामस्य": {
+  "reading": "kriyatām asya",
+  "morph": [
+   {
+    "lemma": "kṛ",
+    "gloss": "let it be done (passive imperative, 3 sg.)"
+   },
+   {
+    "lemma": "idam",
+    "gloss": "of him, his (gen. sg. m., also n.)"
+   }
+  ]
+ },
+ "पुनर्मार्गामहे": {
+  "reading": "punar mārgāmahe",
+  "morph": [
+   {
+    "lemma": "punar",
+    "gloss": "again"
+   },
+   {
+    "lemma": "mārg",
+    "gloss": "we search, seek (present middle, 1 pl.; here 'let us search')"
+   }
+  ]
+ },
+ "शैलान्कन्दरांश्च": {
+  "reading": "śailān kandarān ca",
+  "morph": [
+   {
+    "lemma": "śaila",
+    "gloss": "rock, mountain (acc. pl. m.)"
+   },
+   {
+    "lemma": "kandara",
+    "gloss": "cave, ravine (acc. pl. m.; -n + c- → -ṃś c-)"
+   },
+   {
+    "lemma": "ca",
+    "gloss": "and"
+   }
+  ]
+ },
+ "दरीस्तथा": {
+  "reading": "darīḥ tathā",
+  "morph": [
+   {
+    "lemma": "darī",
+    "gloss": "ravine, cleft, cave (acc. pl. f.; -īḥ + t- → -īs t-)"
+   },
+   {
+    "lemma": "tathā",
+    "gloss": "likewise, and"
+   }
+  ]
+ },
+ "यथोद्दिष्टानि": {
+  "reading": "yathā uddiṣṭāni",
+  "morph": [
+   {
+    "lemma": "yathā",
+    "gloss": "as, according as (-ā + u- → -o-)"
+   },
+   {
+    "lemma": "ud-diś",
+    "gloss": "pointed out, directed (past participle uddiṣṭa, acc. pl. n., also nom.: 'as pointed out')"
+   }
+  ]
+ },
+ "पुनर्वानरास्ते": {
+  "reading": "punar vānarāḥ te",
+  "morph": [
+   {
+    "lemma": "punar",
+    "gloss": "again"
+   },
+   {
+    "lemma": "vānara",
+    "gloss": "monkey (nom. pl. m.; visarga + t- → -s t-)"
+   },
+   {
+    "lemma": "tad",
+    "gloss": "those (nom. pl. m.)"
+   }
+  ]
+ },
+ "विन्ध्यकाननसंकीर्णां": {
+  "reading": "vindhya-kānana-saṃkīrṇām",
+  "morph": [
+   {
+    "lemma": "Vindhya",
+    "gloss": "the Vindhya, a mountain range (first member)"
+   },
+   {
+    "lemma": "kānana",
+    "gloss": "forest (middle member)"
+   },
+   {
+    "lemma": "saṃkīrṇa",
+    "gloss": "crowded, filled (past participle of sam-kṝ; acc. sg. f.)"
+   }
+  ]
+ },
+ "विचेरुर्दक्षिणां": {
+  "reading": "viceruḥ dakṣiṇām",
+  "morph": [
+   {
+    "lemma": "vi-car",
+    "gloss": "they ranged through, roamed (perfect, 3 pl.; -uḥ → -ur before a voiced sound)"
+   },
+   {
+    "lemma": "dakṣiṇa",
+    "gloss": "southern (acc. sg. f.)"
+   }
+  ]
+ },
+ "शारदाभ्रप्रतिमं": {
+  "reading": "śārada-abhra-pratimam",
+  "morph": [
+   {
+    "lemma": "śārada",
+    "gloss": "of autumn (first member; -a + a- → -ā-)"
+   },
+   {
+    "lemma": "abhra",
+    "gloss": "cloud (middle member)"
+   },
+   {
+    "lemma": "pratima",
+    "gloss": "like, resembling (acc. sg. m.: 'like an autumn cloud')"
+   }
+  ]
+ },
+ "श्रीमद्रजतपर्वतम्": {
+  "reading": "śrīmat-rajata-parvatam",
+  "morph": [
+   {
+    "lemma": "śrīmat",
+    "gloss": "glorious, splendid (first member; -t → -d before a voiced sound)"
+   },
+   {
+    "lemma": "rajata",
+    "gloss": "silver (middle member)"
+   },
+   {
+    "lemma": "parvata",
+    "gloss": "mountain (acc. sg. m.: 'the glorious Silver Mountain')"
+   }
+  ]
+ },
+ "शृङ्गवन्तं": {
+  "reading": "śṛṅgavantam",
+  "morph": [
+   {
+    "lemma": "śṛṅgavat",
+    "gloss": "having peaks (acc. sg. m.)"
+   }
+  ]
+ },
+ "दरीमन्तमधिरुह्य": {
+  "reading": "darīmantam adhiruhya",
+  "morph": [
+   {
+    "lemma": "darīmat",
+    "gloss": "having ravines (acc. sg. m.)"
+   },
+   {
+    "lemma": "adhi-ruh",
+    "gloss": "having climbed (absolutive)"
+   }
+  ]
+ },
+ "कोद्रवनं": {
+  "reading": "kodra-vanam",
+  "morph": [
+   {
+    "lemma": "kodra",
+    "gloss": "an unknown word, perhaps a misprint for lodhra, a tree, or for kodrava, a grain (first member)"
+   },
+   {
+    "lemma": "vana",
+    "gloss": "forest, wood (acc. sg. n.)"
+   }
+  ]
+ },
+ "सप्तपर्णवनानि": {
+  "reading": "saptaparṇa-vanāni",
+  "morph": [
+   {
+    "lemma": "saptaparṇa",
+    "gloss": "seven-leaf tree, 'seven-leaved' (first member)"
+   },
+   {
+    "lemma": "vana",
+    "gloss": "forest, wood (acc. pl. n., also nom.)"
+   }
+  ]
+ },
+ "व्यचिन्वंस्ते": {
+  "reading": "vyacinvan te",
+  "morph": [
+   {
+    "lemma": "vi-ci",
+    "gloss": "they searched (imperfect, 3 pl.; -n + t- → -ṃs t-)"
+   },
+   {
+    "lemma": "tad",
+    "gloss": "they, those (nom. pl. m.)"
+   }
+  ]
+ },
+ "सीतादर्शनकाङ्क्षिणः": {
+  "reading": "sītā-darśana-kāṅkṣiṇaḥ",
+  "morph": [
+   {
+    "lemma": "Sītā",
+    "gloss": "Sītā (first member)"
+   },
+   {
+    "lemma": "darśana",
+    "gloss": "seeing, sight (middle member)"
+   },
+   {
+    "lemma": "kāṅkṣin",
+    "gloss": "longing for (nom. pl. m.)"
+   }
+  ]
+ },
+ "तस्याग्रमधिरूढास्ते": {
+  "reading": "tasya agram adhirūḍhāḥ te",
+  "morph": [
+   {
+    "lemma": "tad",
+    "gloss": "of it, its (gen. sg. m., also n.; -a + a- → -ā-)"
+   },
+   {
+    "lemma": "agra",
+    "gloss": "top, peak (acc. sg. n.)"
+   },
+   {
+    "lemma": "adhi-ruh",
+    "gloss": "having climbed (past participle adhirūḍha in an active sense, nom. pl. m.; visarga + t- → -s t-)"
+   },
+   {
+    "lemma": "tad",
+    "gloss": "they (nom. pl. m.)"
+   }
+  ]
+ },
+ "श्रान्ता": {
+  "reading": "śrāntāḥ",
+  "morph": [
+   {
+    "lemma": "śram",
+    "gloss": "wearied, tired (past participle śrānta, nom. pl. m.; -āḥ → -ā before a voiced sound)"
+   }
+  ]
+ },
+ "विपुलविक्रमाः": {
+  "reading": "vipula-vikramāḥ",
+  "morph": [
+   {
+    "lemma": "vipula",
+    "gloss": "ample, great (first member)"
+   },
+   {
+    "lemma": "vikrama",
+    "gloss": "prowess, valour (nom. pl. m. at the end of a bahuvrīhi: 'of great prowess')"
+   }
+  ]
+ },
+ "दृष्टिगतं": {
+  "reading": "dṛṣṭi-gatam",
+  "morph": [
+   {
+    "lemma": "dṛṣṭi",
+    "gloss": "sight, look (first member)"
+   },
+   {
+    "lemma": "gata",
+    "gloss": "gone to, come into (past participle of gam; acc. sg. m.: 'come within sight')"
+   }
+  ]
+ },
+ "बहुकन्दरम्": {
+  "reading": "bahu-kandaram",
+  "morph": [
+   {
+    "lemma": "bahu",
+    "gloss": "many (first member)"
+   },
+   {
+    "lemma": "kandara",
+    "gloss": "cave, ravine (acc. sg. m. at the end of a bahuvrīhi: 'with many caves')"
+   }
+  ]
+ },
+ "अवारोहन्त": {
+  "reading": "avārohanta",
+  "morph": [
+   {
+    "lemma": "ava-ruh",
+    "gloss": "they came down (imperfect middle, 3 pl.)"
+   }
+  ]
+ },
+ "वीक्षमाणाः": {
+  "reading": "vīkṣamāṇāḥ",
+  "morph": [
+   {
+    "lemma": "vi-īkṣ",
+    "gloss": "looking about, gazing (present middle participle vīkṣamāṇa, nom. pl. m.)"
+   }
+  ]
+ },
+ "विगतचेतसः": {
+  "reading": "vigata-cetasaḥ",
+  "morph": [
+   {
+    "lemma": "vigata",
+    "gloss": "gone, departed (past participle of vi-gam; first member)"
+   },
+   {
+    "lemma": "cetas",
+    "gloss": "consciousness, mind (nom. pl. m. at the end of a bahuvrīhi: 'with senses gone, dazed')"
+   }
+  ]
+ },
+ "तत्राथ": {
+  "reading": "tatra atha",
+  "morph": [
+   {
+    "lemma": "tatra",
+    "gloss": "there (-a + a- → -ā-)"
+   },
+   {
+    "lemma": "atha",
+    "gloss": "then"
+   }
+  ]
+ },
+ "वृक्षमूलमुपाश्रिताः": {
+  "reading": "vṛkṣa-mūlam upāśritāḥ",
+  "morph": [
+   {
+    "lemma": "vṛkṣa",
+    "gloss": "tree (first member)"
+   },
+   {
+    "lemma": "mūla",
+    "gloss": "root, foot (acc. sg. n.)"
+   },
+   {
+    "lemma": "upa-ā-śri",
+    "gloss": "having resorted to, taken shelter at (past participle upāśrita in an active sense, nom. pl. m.)"
+   }
+  ]
+ },
+ "समाश्वस्ताः": {
+  "reading": "samāśvastāḥ",
+  "morph": [
+   {
+    "lemma": "sam-ā-śvas",
+    "gloss": "having recovered breath, rested (past participle samāśvasta, nom. pl. m.)"
+   }
+  ]
+ },
+ "किंचिद्भग्नपरिश्रमाः": {
+  "reading": "kiṃcit-bhagna-pariśramāḥ",
+  "morph": [
+   {
+    "lemma": "kiṃcit",
+    "gloss": "somewhat, a little (first member; -t → -d before a voiced sound)"
+   },
+   {
+    "lemma": "bhagna",
+    "gloss": "broken (past participle of bhañj; middle member)"
+   },
+   {
+    "lemma": "pariśrama",
+    "gloss": "weariness (nom. pl. m. at the end of a bahuvrīhi: 'whose weariness was somewhat broken')"
+   }
+  ]
+ },
+ "पुनरेवोद्यताः": {
+  "reading": "punar eva udyatāḥ",
+  "morph": [
+   {
+    "lemma": "punar",
+    "gloss": "again"
+   },
+   {
+    "lemma": "eva",
+    "gloss": "indeed (-a + u- → -o-)"
+   },
+   {
+    "lemma": "ud-yam",
+    "gloss": "ready, risen to a task (past participle udyata, nom. pl. m., with an infinitive)"
+   }
+  ]
+ },
+ "मार्गितुं": {
+  "reading": "mārgitum",
+  "morph": [
+   {
+    "lemma": "mārg",
+    "gloss": "to search, to seek (infinitive)"
+   }
+  ]
+ },
+ "हनुमत्प्रमुखास्ते": {
+  "reading": "hanumat-pramukhāḥ te",
+  "morph": [
+   {
+    "lemma": "Hanumat",
+    "gloss": "Hanumān, son of the Wind (first member)"
+   },
+   {
+    "lemma": "pramukha",
+    "gloss": "chief, foremost (nom. pl. m. at the end of a bahuvrīhi: 'headed by Hanumān'; visarga + t- → -s t-)"
+   },
+   {
+    "lemma": "tad",
+    "gloss": "they, those (nom. pl. m.)"
+   }
+  ]
+ },
+ "प्रस्थिताः": {
+  "reading": "prasthitāḥ",
+  "morph": [
+   {
+    "lemma": "pra-sthā",
+    "gloss": "set out (past participle prasthita in an active sense, nom. pl. m.)"
+   }
+  ]
+ },
+ "प्लवगर्षभाः": {
+  "reading": "plavaga-ṛṣabhāḥ",
+  "morph": [
+   {
+    "lemma": "plavaga",
+    "gloss": "monkey, 'going by leaps' (first member; -a + ṛ- → -ar-)"
+   },
+   {
+    "lemma": "ṛṣabha",
+    "gloss": "bull, the best of (nom. pl. m.)"
+   }
+  ]
+ },
+ "विन्ध्यमेवादितस्तावद्विचेरुस्ते": {
+  "reading": "vindhyam eva āditaḥ tāvat viceruḥ te",
+  "morph": [
+   {
+    "lemma": "Vindhya",
+    "gloss": "the Vindhya, a mountain range (acc. sg. m.)"
+   },
+   {
+    "lemma": "eva",
+    "gloss": "indeed, itself (-a + ā- → -ā-)"
+   },
+   {
+    "lemma": "āditas",
+    "gloss": "from the beginning, first (adverb; visarga + t- → -s t-)"
+   },
+   {
+    "lemma": "tāvat",
+    "gloss": "first, to begin with (-t → -d before a voiced sound)"
+   },
+   {
+    "lemma": "vi-car",
+    "gloss": "they ranged through, roamed (perfect, 3 pl.; visarga + t- → -s t-)"
+   },
+   {
+    "lemma": "tad",
+    "gloss": "they (nom. pl. m.)"
    }
   ]
  }

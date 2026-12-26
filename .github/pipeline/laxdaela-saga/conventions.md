@@ -189,6 +189,8 @@ Record: `../text-sources.json`.
 | Drangar (on Skógarstrǫnd) | left; the note explains |
 | Steinþórr Þorláksson | Steinþórr Þorlákr's-son (`l`); Steinþórr Þorláksson (`i`); not Steinþórr Óláfsson |
 | Ljáeyrr, Steingrímsfjǫrðr | left; the note explains |
+| Bjarnarey, Stafey, Skǫfnungsey | left; the note explains |
+| Bolli enn prúði | Bolli the Splendid |
 | Sarpsborg | left; the note explains |
 | Mikligarðr | Mikligarðr (left; note: Constantinople) |
 | Væringjar | the Varangians (note) |
@@ -501,6 +503,15 @@ Place names stand in the Norse nominative in `l` and `i` (Raumsdalr, Sunnmœrr, 
 | boløx | pole-axe | wood-axe (note) |
 | spenna um þǫngulshǫfuð | clasp about tangle-head | clasp a head of seaweed (note: drown) |
 | efsta vika | the last week | the last week of Lent (note) |
+| skírdagr | Maundy-Thursday | Maundy Thursday |
+| fǫstudagr enn langi | Friday the long | Good Friday |
+| draugr | ghost | ghost (note: a dead man who walks) |
+| trúkona | faith-woman | devout woman |
+| kinga | breast-ornament | brooch (note) |
+| seiðstafr | seiðr-staff | sorcerer’s staff (note) |
+| vǫluleiði | sibyl’s-grave | sibyl’s grave |
+| pellsklæði | costly-stuff-clothes | clothes of costly silk (note: probably) |
+| glaðel | lance | lance |
 | ganga á mála | go on contract | enter (someone’s) pay |
 | bindaz e-m á hendr | bind oneself on (someone’s) hands | bind oneself to (someone’s) service |
 | nafnbót | title | title |

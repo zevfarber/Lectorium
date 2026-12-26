@@ -180,6 +180,9 @@ Record: `../text-sources.json`.
 | Haukadalsá, Hǫfði (crag), Lœkjarskógr, Skógarstrǫnd | left; the note explains |
 | Skorradalr | left; the note explains |
 | Vatnshorn, Sarpr | left; the note explains |
+| Húnbogi enn sterki | Húnbogi the Strong |
+| Þorbjarnarson | Þorbjǫrn's-son (`l`); Þorbjarnarson (`i`) |
+| Vestfirðingar | Westfirthers (`l`); the men of the West Quarter (`i`) |
 | Sópandaskarð, Langavatnsdalr, Eyjarvað, Bakkavað, Norðrá, Bœr, Reykjardalr | left; the note explains |
 | Gizorr hvíti | Gizorr the White |
 | Síðu-Hallr | Síðu-Hallr (`l`); Hallr of Síða (`i`) |
@@ -453,6 +456,12 @@ Place names stand in the Norse nominative in `l` and `i` (Raumsdalr, Sunnmœrr, 
 | leið (assembly) | the leið | (district) assembly (note) |
 | flokkstjóri | band-leader | leader |
 | váskufl | foul-weather-cowl | rain-cloak (note) |
+| skolbrúnn | swarthy | swarthy (note; sense uncertain) |
+| fellikápa | felli-cloak | cape (note) |
+| standsǫðull | stand-saddle | standing-saddle (note) |
+| hekla | hekla | short cloak (note) |
+| spangabrynja | plate-coat | coat of plates |
+| víkingligsti | the most-viking-like | every bit a viking |
 | koma fyrir (of a man) | come for | pay for (note: be killed in return) |
 
 The famous exchange near the end (Guðrún and her son Bolli) is known in English almost word for word: build it from the grammar alone.

@@ -913,3 +913,10 @@
 - baba-yaga-v2-a: «считатъ; «это» (p. 290) has a damaged semicolon where the other countings have a colon; kept.
 - tri-tsarstva-v1: the stroke at «русскую» (p. 46) stands between у and с, clear above both, thin and even; the acutes of this Part (p. 51 «гаво́ря», «прихо́дя») are short wedges that sit on their vowel. Taken for a speck, as before.
 - ilya-muromets-i-solovey-razboynik-a (2026-12-26, published): «басурманскія» stands three times, once as a genitive singular (unit 20) and twice as a plural (16, 44). A tale can have only one modern form of a word, so the modern line has басурманския in all three; the note on unit 16 names the ordinary plural, басурманские.
+
+## 2026-12-26 · tsar-devitsa-v8, koza-luplenaya, bayka-o-shchuke-zubastoy established
+- tsar-devitsa-v8-1: «за̀снетъ» (p. 149): a clear grave, but standing over the left edge of the с; read as the accent of the а, not wholly certain (the usual stress is заснётъ).
+- tsar-devitsa-v8-2: «серочинская шапка» (p. 152, first time) beside «сорочинская» lower on the page: clear е and clear о. Perhaps a misprint, but kept as printed, for a note.
+- tsar-devitsa-v8-2: «по вѣкъ» (p. 152) has a blot between the words which could cover a hyphen; given without one.
+- tsar-devitsa-v8-2: «какъ ударялись» (p. 154) is read with я, against «ударились» higher on the page; kept, no misprint.
+- bayka-o-shchuke-zubastoy: the mark on «стало» (p. 30) is taken for a speck, not an accent.

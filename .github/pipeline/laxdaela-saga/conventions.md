@@ -196,6 +196,8 @@ Record: `../text-sources.json`.
 | Hellu-Narfason | Hellu-Narfi's-son (`l`); the son of Hellu-Narfi (`i`) |
 | Svarfaðardalr, Skeið | left; the note explains |
 | Mǫðruvellir, Galmarstrǫnd, Krossar | left; the note explains |
+| Vellir, Svarfaðardalsá, Hestanes | left; the note explains |
+| Svarfdœlir | Svarfdœlir (`l`); the men of Svarfaðardalr (`i`) |
 | Þorsteinn Narfason | Þorsteinn Narfi's-son (`l`); Þorsteinn Narfason (`i`); of Háls |
 | Magnús enn góði | Magnús the Good |
 | Arnórr jarlaskáld | Arnórr jarls'-poet (`l`); Arnórr Jarls'-Poet (`i`) |
@@ -549,6 +551,11 @@ Place names stand in the Norse nominative in `l` and `i` (Raumsdalr, Sunnmœrr, 
 | láta sér fátt um finnaz | let to-oneself few about be-found | take little notice, show little pleasure |
 | gullhringr | gold-ring | gold ring (note: for the arm; fingrgull is for the finger) |
 | leysa í brott með gjǫfum | release in away with gifts | send on (his) way with gifts |
+| refði | staff-axe | staff-axe (note: sense uncertain) |
+| snaghyrnd øx | axe with-pointed-horns | axe with sharp horns (note) |
+| óheilagr | unhallowed | for whom nothing is to be paid (note) |
+| uppsǫgn | announcing | announcement (of an award) |
+| þriggja alna aurar | three ells' ounces | ounces at three ells of cloth (note) |
 | nauðleytamenn | kinsfolk-men | those closely bound (to him) |
 | staðr (of a church) | church-place | church estate |
 | einsetukona | hermitess | anchoress |

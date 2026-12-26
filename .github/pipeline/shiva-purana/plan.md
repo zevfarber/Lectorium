@@ -190,7 +190,7 @@
 | shiva-purana-184 |  |  | published |
 | shiva-purana-185 |  |  | published |
 | shiva-purana-186 |  |  | published |
-| shiva-purana-187 |  |  | todo |
+| shiva-purana-187 |  |  | blocked |
 | shiva-purana-188 |  |  | published |
 | shiva-purana-189 |  |  | published |
 | shiva-purana-190 |  |  | published |
@@ -201,7 +201,7 @@
 | shiva-purana-195 |  |  | published |
 | shiva-purana-196 |  |  | published |
 | shiva-purana-197 |  |  | published |
-| shiva-purana-198 |  |  | todo |
+| shiva-purana-198 |  |  | blocked |
 | shiva-purana-199 |  |  | published |
 | shiva-purana-200 |  |  | published |
 | shiva-purana-201 |  |  | published |

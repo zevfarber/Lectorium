@@ -63,3 +63,4 @@
 - 2026-12-26 · grettis-saga-050 · published · 42 units; drafted by one helper, reviewed by another in two passes against pp. 220–224 after an own translation of the whole part; no LEXICON entry
 - 2026-12-26 · grettis-saga-051 · published · 55 units; drafted by one helper, reviewed by another in two passes against pp. 224–229 after an own translation of the whole part; LEXICON: árferð, sleppifengr
 - 2026-12-26 · grettis-saga-052 · published · 84 units; drafted by one helper, reviewed by another in two passes against pp. 229–235 after an own translation of the whole part; LEXICON: jakafǫr, heimafólk
+- 2026-12-26 · grettis-saga-053 · published · 46 units; drafted by one helper, reviewed by another in two passes against pp. 235–238 after an own translation of the whole part; LEXICON: ófagnað

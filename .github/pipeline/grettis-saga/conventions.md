@@ -363,6 +363,9 @@ Place names stand in the Norse nominative in `l` and `i` (Upplǫnd, Rogaland, H�
 | Gestr (Grettir's name at Sandhaugar) | left (note: ‘Guest’) |
 | trǫllagangr | trolls'-walking | trolls walking |
 | bálkr (in a room) | partition | barrier |
+| trǫllkona, flagðkona | troll-woman, ogress | troll-woman, ogress |
+| Bárðardalsmenn | the-Bárðardalr-men | the men of Bárðardalr |
+| gljúfr (pl.) | gorge | gorge |
 | Vestfirðir (narrower sense) | left, in the nominative (the note says which) |
 | Áss (in Vatnsdalr) | left, in the nominative (the note explains) |
 | krókaspjót | hooked-spear | hooked spear |

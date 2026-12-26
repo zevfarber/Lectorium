@@ -158,11 +158,11 @@
 | shiva-purana-152 |  |  | established |
 | shiva-purana-153 |  |  | established |
 | shiva-purana-154 |  |  | established |
-| shiva-purana-155 |  |  | todo |
-| shiva-purana-156 |  |  | todo |
-| shiva-purana-157 |  |  | todo |
-| shiva-purana-158 |  |  | todo |
-| shiva-purana-159 |  |  | todo |
+| shiva-purana-155 |  |  | established |
+| shiva-purana-156 |  |  | established |
+| shiva-purana-157 |  |  | established |
+| shiva-purana-158 |  |  | established |
+| shiva-purana-159 |  |  | established |
 | shiva-purana-160 |  |  | todo |
 | shiva-purana-161 |  |  | todo |
 | shiva-purana-162 |  |  | todo |

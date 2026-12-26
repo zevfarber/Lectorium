@@ -376,6 +376,14 @@ Place names stand in the Norse nominative in `l` and `i` (Upplǫnd, Rogaland, H�
 | Glaumr (Þorbjǫrn) | Glaumr | Glaumr (note: ‘noise’) |
 | Skagfirðingar | the-Skagafjǫrðr-people | the people of Skagafjǫrðr |
 | gerningar, forneskja | sorceries, the-old-lore | sorcery, the old craft |
+| Hof (three farms), Hjaltadalr, Viðvík, Hǫfðastrǫnd, Haganes, Fljót, Steinsstaðir, Guðdalir, Tunga (in Skagafjǫrðr), Skálamýrr, Breiðá, Sléttahlíð | left, in the nominative (the note explains) |
+| Þórðr skálpr | Þórðr Skálpr (left; perhaps ‘sheath’) |
+| Ófeigr þunnskeggr | Ófeigr Thin-Beard |
+| Geirmundr ǫrðigskeggi | Geirmundr Bristle-Beard |
+| Tungu-Steinn, Kráku-Hreiðarr, Hólmgǫngu-Starri | left (the note explains) |
+| Þórðarsynir | the-sons-of-Þórðr | the sons of Þórðr (Hjalti and Þorbjǫrn Hook) |
+| hnettafl, halatafl | hnettafl, tail-game | hnettafl, set with pegs to the pieces |
+| vargr (an outlaw) | wolf | wolf |
 | Vestfirðir (narrower sense) | left, in the nominative (the note says which) |
 | Áss (in Vatnsdalr) | left, in the nominative (the note explains) |
 | krókaspjót | hooked-spear | hooked spear |

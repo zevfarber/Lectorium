@@ -6727,6 +6727,21 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Looked at by the reviewer: all the pages, half a page at a time; enlarged in both copies P1903L15-L16, P1904L10, L17–L18, L22–L23, P1905L13, L15, P1907L02, L09, L11, L15, P1908L07.
 - Not checked in a source by the reviewer: the Qurʾān echoes (48:26, 79:32), from memory only; the notes on Rudayna, al-Sharā, Yaʿrub, the white hair on the black bull and murrān.
 - Advisory weighed: none; Saʿdān has a slain man roasted and eats him, in one sentence, as in Nights 636 and 639. Nothing is skipped.
+
+## PDF 1970–1977 (pp. 1948–1955, vol. 3 pp. 339–346, archived 2026-12-26, unattended)
+- **Two readings by two helpers, each blind to the other.** A program compared them: 11 lines differed, 6 of them only in spacing. A third helper settled them on enlarged crops of our scan beside the Toronto copy, looked in the same way at about thirty other places, eight words also on the untreated scan, and then read the whole once more against half-page images of our scan. The other final ى/ي and the separate final ه/ة were enlarged by the two readers, not again by the third.
+- Settled for the first reader (3 lines): P1951L09 قاتوا (two dots on the first letter, close together, in all three; فاتوا is meant); P1951L18 فهّم (the shadda stands over the ه in all three; فهمّ is meant); P1954L08 ورد شاه, set apart in both copies (P1954L09 وردشاه is closed up).
+- Settled for the second reader, letters (3 lines): P1948L04 بروحه (the ح is worn to a small open stroke and looks like د, but the ه after it is the joined form, which does not follow a د); P1950L21 ومثسيا (the three dots stand on a tooth of their own before the س in both copies; ومشيا is meant); P1952L21 جيجون (a dot under the second ج in both copies; جيحون is meant).
+- Settled for the second reader, spacing (5 lines), printed closed up in both copies: P1952L10 لماسرت; P1952L20 ابعدابها; P1953L02 لماسأل; P1953L18 فمافرغ; P1954L15 قداتى.
+- Looked at and kept as printed: P1955L07 ححجاح (no dot under the first or the second letter in any of the three; جحجاح is meant); P1949L22 هنينه (two dots, no hamza); P1952L19 فتبقَ (a fatha over the ق, no ى); P1955L13 راسه without hamza; P1948L13 فهم.
+- Looked at and kept, still open: P1949L14, first على (one small tick under the bowl in our scan and on the untreated scan, none in the Toronto copy); P1952L16 على (the bowl is thick in all three; there may be a dot run into it); P1954L19 علي, P1955L14 علي and P1955L16 علي (one blob or run-together dots under the bowl; ي written); P1954L14 ساعٍ (a thick double stroke under the ا in both copies, read as the tanwin).
+- Worn or clogged in both copies, written by the word: P1950L01 الصبح (the tail of the ح is broken off); P1953L08 ومر (the م is a blot and looks like ه); P1955L20 راسه (the س is a blot); P1954L23 على (the head of the ع is closed); P1955L22 حتى.
+- Specks in our scan only, not taken as dots: P1951L02 وصبرا; P1955L09 وصاح; P1955L11 ووقع; P1955L12 غريمه.
+- Marks that belong to no letter and are not written: P1954L13, a short upright stroke after ولده in both copies; P1951L20, a black dot over the star.
+- Marks printed on prose words and kept: the shadda of P1951L11 ونبّهوه, P1951L18 تغوّط, P1953L06 ميّا, P1954L04 بشرّه, P1955L19 مكرّا, P1955L21 ولوّا, and of الّا throughout; the small alif of P1948L15 ثلٰثمائة, P1950L01 صلٰوة, P1950L02 ثلٰثة أٰلاف, P1950L04 أٰلاف, P1952L01 السمٰوات, P1952L03 الٰه, P1953L08 أٰلاف, P1953L09 أٰلاف, P1954L09 وحيٰوتك. The third helper enlarged only part of these.
+- Printed with the space in the wrong place and written by the word: P1948L13 وحار ولحقه; P1948L21 تسلموا ولا; P1949L07 وجمعوا رجالهم; P1949L13 كثيرا لا; P1951L12 بذباب; P1951L18 انيابهما; P1955L14 سابور فامر.
+- Printed closed up and left so: P1950L08 مافيها, P1950L13 السعيدان, P1953L02 السعيدان, P1955L04 السعيدان, P1950L18 بماجرى, P1954L04 ماجرى, P1954L09 لابد, P1955L10 يبرزلي, and رعدشاه throughout. P1954L19 ends with a lone و; its word goes on in P1954L20 انسجم.
+- The running heads (two lines on p. 1948) and the signature at the foot of p. 1954 are not transcribed.
 - Nothing waits on the owner.
 
 ## Night 647 (P1908L09–P1910L19, prepared 2026-12-26, unattended, extra run)

@@ -7164,3 +7164,15 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Looked at by the reviewer: all the pages, half a page at a time; six lines beside the Toronto copy.
 - From memory only: naḥr as the cut at the base of the throat; qubba as a small domed building.
 - Nothing waits on the owner.
+
+## Night 674 (P1964L08–P1966L04, prepared 2026-12-26, unattended, extra run)
+- Drafted by one helper; reviewed once by a second, who translated the Arabic before reading the draft's English. A third helper published it: read the finished English once and ran the checks, but did not compare it with the pages or the Arabic again. Nothing is skipped; no advisory.
+- Misprints corrected (emend.json, 3), seen in both copies: P1964L13 الصفم (الصنم) and غلى (على), P1964L22 واتخذة (واتخذه).
+- P1965L02 صبا الى دين الخليل: ṣabā, 'has gone over to'; it may stand for ṣabaʾa, 'to change one's religion' (noted). No hamza in either copy.
+- P1965L21 الربع الخراب: 'the waste quarter of the world'. Nowhere else in the archive so far; the link with the old geographers' one inhabited quarter is our explanation, from memory (noted with 'seems').
+- P1965L15 ياقطاعة: quṭāʿa, 'scum', as in Nights 628 and 631 (qaṭṭāʿa, 'robbers', is possible, noted). A small tick after the alif stands in both copies; not written, following the archive.
+- P1964L15 and P1965L02 علي with dots: read ʿalā. P1964L22 آلها and P1965L01 آلهي have a madda: read ilāhan, ilāhī.
+- P1964L19: the sentence 'when Zilzāl carried him' is never finished in the Arabic (noted).
+- Looked at by the reviewer: all the pages, half a page at a time; nine lines beside the Toronto copy.
+- From memory only: Qurʾān 20:88 (the calf); ṣabaʾa as the word used of the first Muslims; the owl as the bird of ruins.
+- Nothing waits on the owner.

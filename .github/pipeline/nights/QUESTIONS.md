@@ -6342,3 +6342,15 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - The notes on the ʿidda, on marriage contracts and on the two Qurʾān phrases rest on general knowledge; the verses were not looked up.
 - Advisory weighed: none. Two slaves mean to force a woman and are killed; nothing is described and nothing is skipped.
 - Nothing waits on the owner.
+
+## PDF 1914–1921 (pp. 1892–1899, vol. 3 pp. 283–290, archived 2026-12-26, unattended)
+- **Two readings by two helpers, each blind to the other.** A program compared them: 6 lines differed, 3 of them only in spacing, 3 in one vowel mark of the verse. A third helper settled them on enlarged crops of our scan beside the Toronto copy, looked in the same way at all nine verse lines and about fifteen other places, and then read the whole once more against half-page images of our scan. The final ى/ي and the separate final ه/ة were enlarged by the two readers, not again by the third.
+- Settled for the second reader (3 lines): P1894L07 يبرزلي and P1899L21 بماجرى (closed up in both copies); P1898L19 عُجَاجَةٍ (the mark is twice as thick as the other kasras in both copies: two strokes run together; still open).
+- Settled for the first reader (3 lines): P1898L20 عَشيْرَتِيْ (no kasra under the ش in either copy); P1899L02 وِجْهَةِ (one slender stroke in the Toronto copy; a little thicker in ours; still open); P1899L08 لاجيء (a gap after the لا in both copies, but one word by sense: "to bring").
+- Looked at and kept, still open: P1898L08 الى (a dark lump joined to the bowl in both copies, no separate dots); P1896L22 على (a blob under the bowl, but the small alif stands inside it, as only in a final ى); P1899L12 الْجَمْرقَانُ (the thin stroke under the ر is taken as its broken tail, not a kasra); P1893L07 السنية (a short thick stroke over the س in both copies, not written); P1899L14 دِيْنٌ (the last mark has an odd square shape in both, read as dammatan).
+- Looked at and kept, clear in both copies, probably misprints: P1893L20 قحان (قحطان); P1894L11 ولاقاة (ولاقاه); P1899L21 تفرفوا (تفرقوا); P1899L11 اَنَا لْفَارِسُ (the alif of the article is missing); P1899L13 الْجَمَعَانِ (الْجَمْعَانِ); P1893L13 للظبى without dots under the last letter. Kept by both readers and not looked at beside the Toronto copy again: P1893L13 وتنعس (perhaps وتنعش); P1894L16 بحر سرجه (perhaps نحر); P1896L03 بنى.
+- Damaged in our copy: P1896L10 لهم (strokes under the م, absent in the Toronto copy); P1899L13 اَمِيْرِيْ (its ر and kasra are gone in ours); P1899L15 وَيَدْعُو (sukun faint in ours).
+- P1899L14 الْمَيْدَان has no final kasra in either copy. The small alif over a final ى is not written, as before.
+- Printed closed up and left so: P1895L22 السعيدان (السعيد ان is meant); P1896L10 ماجرى and P1898L03 ماجرى. Printed with the space in the wrong place and written by the word: P1893L12 واد ذي, P1898L11 واد ذي, P1898L15 واد ذي; P1892L21 خبرا ولا; P1894L10 عملاقا; P1898L04 وينهاهم; P1899L18 قدامهم. The lone و at the end of P1898L17 belongs to the first word of L18.
+- The running heads and the signature at the foot of p. 1898 are not transcribed.
+- Nothing waits on the owner.

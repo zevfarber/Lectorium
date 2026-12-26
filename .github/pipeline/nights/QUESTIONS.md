@@ -6890,3 +6890,17 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Not checked in a source by the reviewer: the other places of 'the One, the All-conquering' in the Qurʾān, from memory.
 - Advisory weighed: none; an ordinary battle. Nothing is skipped.
 - Nothing waits on the owner.
+
+## Night 657 (P1930L16–P1932L16, prepared 2026-12-26, unattended, extra run)
+- Drafted by one helper; reviewed once by a second, who translated the Arabic before reading the draft's English. A third helper published it: read the finished English once and ran the checks, but did not compare it with the pages or the Arabic again.
+- No misprints corrected.
+- P1931L21 واجمع: read ajmaʿa, for the plain jamaʿa, ‘gathered’ (noted). Both copies show a small mark over the alif, perhaps a worn hamza; the archive has a bare alif.
+- P1932L04 بمسامير: both copies show a small stroke over the last letter, very likely a printed fatḥa. The archive does not have it; the pointing agrees with it.
+- P1932L12: both copies space it فنظر اشيأ; the archive's فنظرا شيأ is kept.
+- P1932L05 وتفرقوا: clear; that tafarrajū, ‘saw the sights’, was meant is a guess (noted).
+- P1930L19 قتل منهم: taken as the men of Marʿash (noted). P1931L19 دار الحرب: masculine verb (noted).
+- Changed in review: one note, two glossary extensions.
+- Looked at by the reviewer: all the pages, half a page at a time; enlarged in both copies P1931L21, P1932L04, L12.
+- From memory only: Qurʾān 21:15; Mount Qāf ringing the earth.
+- Advisory weighed: none; an ordinary battle. Nothing is skipped.
+- Nothing waits on the owner.

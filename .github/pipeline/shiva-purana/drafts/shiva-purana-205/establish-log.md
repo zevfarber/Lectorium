@@ -24,3 +24,7 @@ Two independent readings of the whole chapter on the strongest model, 2026-12-26
 ## Printed as it stands
 - v. 22 संस्मरतो; v. 30 यूयम्भाषन्ते and किंञ्जातं; v. 50 सर्व्वाभ्योऽहि; v. 51 पातकिनरास्; the colophon.
 - Close: v. 24 नौकिन्तत्त्वं; v. 31 शिवयाधूलि°; v. 33 °माकर्ण्यप्रणवः, अमूर्तोमूर्तिमान्; v. 42 माभैषीश्°. Gaps: v. 26 °दृक् छिवः; v. 54 अथ च्छिन्नं.
+
+## Pinned (2026-12-26, later the same day)
+- By the rule for rubrics between two chapters in conventions.md, one line is left out of the text: अथभैरवावतारमाह ॥ (n0662, set in one run, after the count that closes 204), the heading before the first speaker. It is to be quoted and translated in the note to v. 1 of this chapter. The count before it, इति त्रिचत्वारिंशोवतारः ॥४३॥, belongs to the note to the colophon of 204.
+- No check was changed. Every other letter is that of settled-unpinned.json. Only the places on the leaves where these lines stand were looked at again (n0662 enlarged, and the end of the chapter on n0665, where nothing stands between the colophon and the first speaker of 206); the chapter as a whole was not read again at this step.

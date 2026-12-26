@@ -23,3 +23,7 @@ Two independent readings of the whole chapter on the strongest model, 2026-12-26
 ## Printed as it stands
 - v. 42 चमारैश्; v. 44 शितो.
 - Close: v. 3 °मकार्षंवै, v. 4 महादेवःसोमः, v. 43 महालक्ष्म्यामुकुटा°, v. 47 तथाविधंत्रि°, v. 48 ददामिते, v. 51 त्वंतत्र, v. 54 ब्रूहीतिमाम्पुत्र.
+
+## Pinned (2026-12-26, later the same day)
+- By the rule for rubrics between two chapters in conventions.md, one line is left out of the text: इति त्रिचत्वारिंशोवतारः ॥४३॥ (n0662, after the colophon, on its last line), the count of the avatāras. It is to be quoted, with its number, and translated in the note to the colophon of this chapter. The heading after it, अथभैरवावतारमाह ॥, belongs to the note to v. 1 of 205.
+- No check was changed. Every other letter is that of settled-unpinned.json. Only the places on the leaves where these lines stand were looked at again (n0662 enlarged, and the beginning of the chapter on n0659, where no line stands before the first speaker); the chapter as a whole was not read again at this step.

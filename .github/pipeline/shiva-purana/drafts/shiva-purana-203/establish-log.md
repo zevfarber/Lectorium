@@ -24,3 +24,7 @@ Two independent readings of the whole chapter on the strongest model, 2026-12-26
 ## Printed as it stands
 - v. 10 पुत्रार्थिन्योनिजं; v. 25 उर्त्ससज; v. 36 स्वमाश्रयम्; v. 40 देवपल्यश्च; v. 44 प्रणम्यं; v. 53 नंदीस्, अपश्यं; v. 59 मा तुदः, जनकं.
 - Close: vv. 1, 9 मेप्रभो, v. 20 वल्मीकेनवृतांगश्च, v. 35 °न्तर्दधेहरः.
+
+## Pinned (2026-12-26, later the same day)
+- By the rule for rubrics between two chapters in conventions.md, one line is left out of the text: अथ नन्दीश्वरावतारमाह ॥ (n0656, at the end of the third full line, after the count that closes 202), the heading before the first speaker. It is to be quoted and translated in the note to v. 1 of this chapter. The count before it, इति द्विचत्वारिंशावताराः ॥ ४२ ॥, belongs to the note to the colophon of 202.
+- No check was changed. Every other letter is that of settled-unpinned.json. Only the places on the leaves where these lines stand were looked at again (n0656 enlarged, and the end of the chapter on n0659, where nothing stands between the colophon and the first speaker of 204); the chapter as a whole was not read again at this step.

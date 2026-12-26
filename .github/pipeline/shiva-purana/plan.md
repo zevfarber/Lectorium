@@ -193,11 +193,11 @@
 | shiva-purana-187 |  |  | todo |
 | shiva-purana-188 |  |  | established |
 | shiva-purana-189 |  |  | established |
-| shiva-purana-190 |  |  | todo |
-| shiva-purana-191 |  |  | todo |
-| shiva-purana-192 |  |  | todo |
-| shiva-purana-193 |  |  | todo |
-| shiva-purana-194 |  |  | todo |
+| shiva-purana-190 |  |  | established |
+| shiva-purana-191 |  |  | established |
+| shiva-purana-192 |  |  | established |
+| shiva-purana-193 |  |  | established |
+| shiva-purana-194 |  |  | established |
 | shiva-purana-195 |  |  | todo |
 | shiva-purana-196 |  |  | todo |
 | shiva-purana-197 |  |  | todo |

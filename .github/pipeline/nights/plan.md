@@ -914,6 +914,7 @@ repository is the state, never this table. Run it rather than trusting what is w
 | Night 681 | P1977L16–P1981L19 | published 2026-12-26 (unattended), 75 sense units (ten verse lines), drafted by one helper + 1 review by another helper; +199 glossary entries, 28 extended; seven misprints corrected; a new tale begins at P1981L01 (Hind bint al-Nuʿmān and al-Ḥajjāj). ʿAbd Allāh ibn Maʿmar and ʿUtba ends / Hind bint al-Nuʿmān and al-Ḥajjāj begins |
 | Night 682 | P1981L20–P1983L09 | published 2026-12-26 (unattended), 26 sense units (three verse lines), drafted by one helper + 1 review by another helper; +54 glossary entries, 14 extended; two misprints corrected. Hind bint al-Nuʿmān and al-Ḥajjāj ends |
 | Night 683 | P1983L10–P1985L22 | published 2026-12-26 (unattended), 47 sense units (no verse), drafted by one helper + 1 review by another helper; +77 glossary entries, 12 extended; no misprint. Khuzayma ibn Bishr and ʿIkrima al-Fayyāḍ begins |
+| Night 684 | P1986L01–P1990L09 | published 2026-12-26 (unattended), 68 sense units (two verse lines), drafted by one helper + 1 review by another helper; +131 glossary entries, 25 extended; three misprints corrected; a new tale begins at P1988L01 (Yūnus the Scribe). Khuzayma ibn Bishr and ʿIkrima al-Fayyāḍ ends / Yūnus the Scribe begins |
 
 A night runs 84–224 archived lines (about 5½ printed pages), so eight transcribed pages yield
 roughly one and a half nights. Eight units are waiting as of 2026-09-18, so the next several

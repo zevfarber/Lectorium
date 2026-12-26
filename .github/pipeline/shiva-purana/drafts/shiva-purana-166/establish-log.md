@@ -18,3 +18,7 @@ Two independent readings of the whole chapter on the strongest model, 2026-12-26
 - Gap: v. 27 °शुचि र्नित्यं. Close: v. 14 करोषिस्थितात्र; colophon पञ्चमेयुद्धखण्डे.
 
 No footnotes of the print were seen.
+
+## Looked at once more by the drafter (26 Dec 2026)
+- The leaves were read against this text once more on enlarged strips (r1/strips130.py), at reading speed: no difference.
+- V. 25 एवमुक्त्वा zoomed: the ring is there.

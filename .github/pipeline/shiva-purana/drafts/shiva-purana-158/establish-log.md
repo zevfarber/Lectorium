@@ -19,3 +19,6 @@ Two independent readings of the whole chapter on the strongest model, 2026-12-26
 ## Printed as it stands
 - v. 4 वर्वर° (twice, with व); v. 20 मया सह (the sense wants रमया); v. 28 नतकस्साञ्जलिर्; v. 41 महोतिः; v. 43 वल्गतो. सनत्कुमार उवाच stands again before v. 7 and v. 24, though that person is already speaking.
 - Gaps: v. 10 °कु लोत्पन्नाः, v. 12 वेगात्प्र स्खलित°, v. 14 तस्यो द्योगं, v. 62 नन्द्या दिलंबोदर°. Close: v. 38 °स्सार्द्धंशैल°.
+
+## Drafter's comparison (2026-12-26)
+The drafter compared the whole text once more with n0536 to n0539 on enlarged strips (r1/strips130.py), without closer crops: no difference. V. 57: the mark over °ज्य° is plainly visible on the strip; left as the settler decided. V. 20 मया and v. 41 महोतिः need be no misprints: mā is a name of Lakṣmī (instrumental mayā), and mahotiḥ is mahā + ūti. V. 28 नतकः can be nata + ka, 'head'.

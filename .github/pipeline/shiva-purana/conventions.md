@@ -47,6 +47,12 @@ parts, four times a day; `r3.py next` hands out a part only when all its leaves 
   colophon's own title word.
 - The end of a khaṇḍa (first met in part 024): the lines the print adds after the last chapter's colophon (श्रीः, समाप्तोयं …खण्डो …, the dedication) are not in the
   established text; the note to the colophon quotes and translates them.
+- Rubrics between two chapters (decided 2026-12-26 at part 202, open to Zev): a line the printer sets between one chapter's
+  colophon and the next chapter's first speaker or verse is not in the established text, like the openings of 052 and 064 and
+  the closing lines of a khaṇḍa. A count after the colophon (इति द्विचत्वारिंशावताराः ॥ ४२ ॥, 202; 204) is quoted and translated in the
+  note to that colophon; a heading before the first speaker (अथ नन्दीश्वरावतारमाह, 203; 205; 210) in the note to v. 1 of the chapter
+  it heads. This covers such rubrics only. Text of the chapter itself that has no form in the pin check (the prose mantra of
+  187, the opening verse of 198) is never left out this way: those parts are blocked until Zev decides.
 
 ## Draft
 - l / i / n as in every Lectorium text; speaker units get l only ("Nārada said."). The first chapter of each story

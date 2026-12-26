@@ -21,3 +21,7 @@ Two independent readings of the whole chapter on the strongest model, 2026-12-26
 ## Printed as it stands
 - v. 11 °दवशदश्; v. 22 स्यावास्यश्; v. 24 प्रधिमि°; v. 27 °बबरिर्; v. 50 ऊर्ध्द्व°; v. 53 प्रत्येकमव्यया (no visarga).
 - Close: v. 2 पुत्राश्चभृग्वाद्याः, v. 7 साध्यःशर्वःसुयोगिनः, v. 20 शिखण्डीनामतोहं, v. 29 पुत्राभविष्यन्ति, v. 55 °रतानित्यं. Gap: v. 25 व्यास गौतमः.
+
+## Pinned (2026-12-26, later firing)
+- By the new rule for rubrics between two chapters in conventions.md: इति द्विचत्वारिंशावताराः ॥ ४२ ॥ is left out of the text and is to be quoted and translated in the note to the colophon; अथ नन्दीश्वरावतारमाह belongs to the note to v. 1 of 203. No check was changed. Every letter else is that of settled-unpinned.json.
+- Looked through once more at reading speed on the enlarged leaves: no difference. v. 11 श्नविष्कटः enlarged again beside श्रवणो and °आश्रमे: the knob is there; still NOT CERTAIN.

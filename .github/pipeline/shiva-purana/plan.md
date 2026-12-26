@@ -205,7 +205,7 @@
 | shiva-purana-199 |  |  | published |
 | shiva-purana-200 |  |  | published |
 | shiva-purana-201 |  |  | published |
-| shiva-purana-202 |  |  | todo |
+| shiva-purana-202 |  |  | established |
 | shiva-purana-203 |  |  | todo |
 | shiva-purana-204 |  |  | todo |
 | shiva-purana-205 |  |  | todo |

@@ -7187,3 +7187,15 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Looked at by the reviewer: all the pages, half a page at a time; ten lines beside the Toronto copy.
 - From memory only: Qurʾān 5:120, 37:6–10, 72:8–9; qāma as a man's height; waddā as the everyday form; Jānshāh as a Persian name.
 - Nothing waits on the owner.
+
+## Night 676 (P1968L01–P1969L19, prepared 2026-12-26, unattended, extra run)
+- Drafted by one helper; reviewed once by a second, who translated the Arabic before reading the draft's English. A third helper published it: read the finished English once and ran the checks, but did not compare it with the pages or the Arabic again.
+- **Weighed under §0a and kept: P1969L01–L10** (the queen Jānshāh demands that Gharīb lie with her, turns him into an ape, and is killed by him in bed), and P1968L16–L17. Both are grown: she is five hundred years old, he is over twenty by the tale's own count (Nights 625, 675); and no act takes place. Nothing is skipped; no advisory.
+- Misprints corrected (emend.json, 4), seen in both copies: P1968L03 الصمن (الصنم), P1968L08 وحوههم (وجوههم), P1968L17 حاحة (حاجة), P1969L12 الصيغي (الصيني).
+- P1969L11 فوجد: the last letter seems dotted in both copies (فوجذ); the archive has فوجد, kept.
+- P1969L11 مجوهرا: 'of watered steel', as in Night 628; 'set with jewels' is possible (noted). P1969L16 محي: muḥyī, one yāʾ for two (noted).
+- P1969L04 عزمت: ʿazamat, 'recited spells'; ʿazzamat is possible. P1968L19 وقف ذراع: a masculine verb with dhirāʿ, kept.
+- Kept joined: السعيدانهم, يارجال, ماالخبر, مابقي, ومامرادي.
+- Looked at by the reviewer: all the pages, half a page at a time; about fifteen lines beside the Toronto copy.
+- From memory only: Qurʾān 21:58–67, 27:21, 36:78–79, 54:31; hashīm as dry stalks.
+- Nothing waits on the owner.

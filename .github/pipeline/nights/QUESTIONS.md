@@ -7210,3 +7210,15 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Looked at by the reviewer: all the pages, half a page at a time; two lines beside the Toronto copy.
 - The vowels of Murād Shāh are ours.
 - Nothing waits on the owner.
+
+## Night 678 (P1971L16–P1973L10, prepared 2026-12-26, unattended, extra run)
+- Drafted by one helper; reviewed once by a second, who translated the Arabic before reading the draft's English. A third helper published it: read the finished English once and ran the checks, but did not compare it with the pages or the Arabic again.
+- Misprints corrected (emend.json, 2), seen in both copies: P1972L17 ظوائف (طوائف), P1973L03 وضيد (وصيد).
+- P1971L22 تنظر: the eye is taken as the subject; 'you see' is possible.
+- P1973L04: Murād Shāh is fifteen; the tale's own count for Gharīb comes to less (noted).
+- P1973L09 واقدمها: feminine for the head, as in Night 667 (noted). P1972L19 فقالوا: masculine of the slave girls (noted).
+- P1973L05–L07: the first words are faint in our scan; read in the Toronto copy.
+- Kept joined: فخرتاج, مرادشاه, ماجرى, مالك.
+- Looked at by the reviewer: all the pages, half a page at a time; nine lines beside the Toronto copy.
+- From memory only: Qurʾān 19:26, 55:14; kohl for the newborn. The vowels of Ṣalṣāl and Dāl are ours.
+- Nothing waits on the owner.

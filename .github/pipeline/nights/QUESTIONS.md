@@ -6644,3 +6644,16 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - The notes on tahlīl and takbīr, the stirrup-runner and al-Jabbār rest on general knowledge; no source was opened.
 - Advisory weighed: none. A prisoner is whipped, told in one line. Nothing is skipped.
 - Nothing waits on the owner.
+
+## Night 641 (P1890L16–P1893L08, prepared 2026-12-26, unattended, extra run)
+- Drafted by one helper; reviewed once by a second, who translated the Arabic before reading the draft's English. A third helper published it: read the finished English once and ran the checks, but did not compare it with the pages or the Arabic again.
+- Two misprints corrected: P1891L13 الفريقن > الفريقين; P1891L18 والثالت > والثالث.
+- P1891L04 وصاروا قاصدين: kept, 'they became'; ساروا, 'they travelled', might be expected (noted).
+- P1891L08 توضاء: the hamza by itself after the alif is kept (noted). P1891L15 اخ الملك: the short form is kept (noted).
+- P1892L13 والطمان: read al-ṭamān; the vowels are ours (noted).
+- P1891L22 منهم: ʿAjīb says 'them' though one champion has been fighting; kept, not noted.
+- Changed in review: the case ending of ايادي; ten new glossary entries reworded, six older ones extended.
+- Looked at by the reviewer: all the pages, half a page at a time; enlarged in both copies P1891L13, L18.
+- The notes on rakʿa, the 'brown' lance and al-ṭamān and the reference to Qurʾān 14:29 rest on general knowledge; no source was opened.
+- Advisory weighed: none. Battle in stock phrases. Nothing is skipped.
+- Nothing waits on the owner.

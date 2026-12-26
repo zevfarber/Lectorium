@@ -17,3 +17,6 @@ Two independent readings of the whole chapter on the strongest model, 2026-12-26
 
 ## Footnote of the print (n0549; seen again at the top of the image n0550), not in the text
 - 1, to विष्णुना (v. 40): विनापि तद्योगं तृतीया वृद्धोयूनेत्यादिनिर्देशात्. The line lies in the fold and is squeezed; the middle (वृद्धोयूने°) is read partly by sense, as the opening words of a rule of Pāṇini (1.2.65; the number is from memory, not looked up).
+
+## Drafter's comparison (2026-12-26)
+The drafter compared the whole text once more with n0547 to n0550 on enlarged strips (r1/strips130.py), at reading speed, without closer crops: no difference. V. 46: the mark over ना is plainly visible on the strip and smaller than the dot over ख्यं; left as the settler decided. V. 36 कण्डा and v. 37 दिवौकसात् are clear in the print.

@@ -316,6 +316,11 @@ Place names stand in the Norse nominative in `l` and `i` (Upplǫnd, Rogaland, H�
 | lítilmenni | small-man | man of no account |
 | Hrefna | Hrefna (the note explains) |
 | óeirðarmaðr | unruly-man | unruly man |
+| Skarfsstaðir, Tunga (= Brœðratunga), Haukadalr (in the south), Kjǫlr, Dúfunesskeið, Balljǫkull, Fiskivǫtn, Arnarvatnsheiðr | left, in the nominative (the note explains) |
+| Grettir enn sterki | Grettir the strong (`l`), Grettir the Strong (`i`) |
+| plagg | gear | gear |
+| myrkfælni | dark-fear | fear of the dark |
+| útlegðarmaðr | outlawry-man | outlaw |
 | Vestfirðir (narrower sense) | left, in the nominative (the note says which) |
 | Áss (in Vatnsdalr) | left, in the nominative (the note explains) |
 | krókaspjót | hooked-spear | hooked spear |

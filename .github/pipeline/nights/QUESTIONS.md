@@ -6998,3 +6998,18 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Wrongly divided in print and written by the word: P1980L17 وواريناهما, P1982L06 احدىٰهن, P1982L10 لابسه, P1982L17 بلانتها, P1983L20 اذ ذكر, P1984L03 دابته, P1985L13 لكافأناه, P1986L16 والالم, P1987L19 دعا بقناة. Closed up and left so: P1980L03 ماضمنه, P1980L13 اَنَّهَابِكَ, P1984L18 اوسرية, P1987L01 ماتريد, P1987L16 ياعكرمة.
 - The running heads, the rule at the foot of p. 1985 and the signature at the foot of p. 1986 are not transcribed. P1981L01 وحكي ايضا is a heading: a new tale begins there, inside Night 681. Another begins at P1983L11 without a heading, with Night 683. Its story ends with P1987L23, but Night 684 is still open there.
 - Nothing waits on the owner.
+
+## Night 662 (P1941L17–P1943L13, prepared 2026-12-26, unattended, extra run)
+- Drafted by one helper; reviewed once by a second, who translated the Arabic before reading the draft's English. A third helper published it: read the finished English once and ran the checks, but did not compare it with the pages or the Arabic again.
+- One misprint corrected, plain in both copies: P1943L13 طول > طبول.
+- P1942L12 من دق طنب: read man daqqa ṭunub, 'whoever pegged down a tent-rope', without an ending for the sound with al-ʿarab; min daqqi ṭunubin, 'than the pegging-down of a tent-rope', is possible (both noted). That it mocks Gharīb as a man of the tents is a guess (noted).
+- P1942L06 وامثّل به: 'make an example of him', as in Night 660; 'mutilate' is possible (noted).
+- P1942L17 تخرج: read tukhrija, the blow driving out the ribs; takhruja aḍlāʿuhu is possible (not noted).
+- P1943L06 ملكي: read mulkī, 'my kingdom'; malikī, 'my king', is possible (noted).
+- P1943L10: the prisoners beheaded are taken as the champions of India of Night 661 (noted); ʿAjīb is still alive at P1946L12.
+- P1942L22 رَبّنَا: printed without its a-vowel; kept as printed (noted).
+- Changed in review: one line of the English, four notes, one gloss reworded and four extended; nothing in the Arabic text.
+- Looked at by the reviewer: all the pages, half a page at a time; beside the Toronto copy P1942L12, L20–L22, P1943L05, L13.
+- From memory only: Qurʾān 11:59 and 111:4; leading a man backwards on a beast as a public disgrace.
+- Advisory weighed: none; prisoners are beheaded in one plain clause. Nothing is skipped.
+- Nothing waits on the owner.

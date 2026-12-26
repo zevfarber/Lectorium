@@ -6713,3 +6713,18 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Qurʾān 26:54 (shirdhima) was compared with the text of the verse.
 - Advisory weighed: none; al-Juland has the men who fled killed and thrown to the dogs, in one line. Nothing is skipped.
 - Nothing waits on the owner.
+
+## Night 646 (P1903L09–P1908L08, prepared 2026-12-26, unattended, extra run)
+- Drafted by one helper; reviewed once by a second, who translated the Arabic before reading the draft's English. A third helper published it: read the finished English once and ran the checks, but did not compare it with the pages or the Arabic again.
+- Four misprints corrected: P1903L16, P1907L02, P1907L11 علي > على; P1905L15 وسحيوه > وسحبوه. All plain in both copies.
+- P1904L10 ابرزنا: read abruzu + anā with an alif lost, 'I will come out'; a guess (noted). Print kept.
+- P1904L18 جلباب ذراعه: 'the sleeve of his arm', a guess; perhaps درعه, 'his coat of mail'. The same words come again at P1939L10 (Night 660), which speaks against a slip. Print kept (noted).
+- P1904L23 وجدان: read wajdāna, 'impassioned', a guess (noted); found nowhere else in the archive.
+- P1907L15 القرفان: 'loathsome brute', a guess; perhaps القرنان, 'the cuckold', an insult used at P145L19 and P254L05. The ف is plain in both copies; print kept (noted).
+- P1908L07 الانبهار: 'loss of breath' (noted). P1907L06 has forty thousand horsemen where P1906L11 has seventy thousand (noted).
+- Verse, print kept and noted: tafazaʿu for tafzaʿu, al-Shirā for al-Sharā, tathiqu for tathiq.
+- Changed in review: the notes on جلباب ذراعه and القرفان; eight new glossary entries reworded, three more older ones extended.
+- Looked at by the reviewer: all the pages, half a page at a time; enlarged in both copies P1903L15-L16, P1904L10, L17–L18, L22–L23, P1905L13, L15, P1907L02, L09, L11, L15, P1908L07.
+- Not checked in a source by the reviewer: the Qurʾān echoes (48:26, 79:32), from memory only; the notes on Rudayna, al-Sharā, Yaʿrub, the white hair on the black bull and murrān.
+- Advisory weighed: none; Saʿdān has a slain man roasted and eats him, in one sentence, as in Nights 636 and 639. Nothing is skipped.
+- Nothing waits on the owner.

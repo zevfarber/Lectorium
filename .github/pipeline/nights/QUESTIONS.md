@@ -7503,3 +7503,13 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - **Weighed under §0a and kept: P2018L11–L21, P2020L02–L09.** Love-play between Isḥāq and the girl in one sentence, repeated in two verses; no intercourse is told. No age is given; she is a trained singer who comes alone, drinks wine and gives the orders, and nothing suggests a child. No advisory.
 - Doubtful, noted: P2018L18 بمسخنة; P2019L17 who speaks; P2020L10 وانهض (damaged in both copies; وامض possible); P2020L08 المكببا; P2020L13 انصرفت; P2020L18 whether Ibrāhīm al-Mawṣilī is meant.
 - Nothing left out. Nothing waits on the owner.
+
+## Night 697 (P2021L04–P2024L05, prepared 2026-12-26, unattended, extra run)
+- Drafted by one helper; reviewed once by a second, who translated the Arabic before reading the draft's English. Published by a third on 2026-12-26, who ran the checks and read the finished English once, without the page images.
+- **Skipped under §0a (owner's ruling 2026-10-16), following the precedents of Nights 420 and 421:** P2023L15–P2023L21, seven lines, prose and two verses, on the beauty of a slave (ghulām) as an object of desire between the vizier and the king, and on his being given away. In omit.json and gaps.json; advisory: "This night contains a passage, skipped for now, in which a young slave, whose age the tale does not give, is praised as an object of desire and given by one man to another."
+- Why: no sexual act is told and no age is given, so this is a judgment, decided meanwhile. Ghulām may mean a boy, the text does not settle it, and in doubt the stricter reading was taken, in Night 698 alike. The drafter had kept the passage. The owner may rule otherwise.
+- Kept: the mention of 'the story of the page' (P2024L03); the girl of Medina, of whom no act is told and who is married at the end.
+- The tale of the youth ends (P2023L12); a new tale begins under the heading P2023L13, named from the page heading.
+- Misprints corrected (emend.json, 6 entries), seen in both copies: P2022L03 اجدا حدا (اجد احدا), P2022L08 فقلث (فقلت), P2022L11 اَفْصَدَ (اَقْصَدَ), P2023L14 قدا هدي (قد اهدي).
+- Doubtful, noted: P2022L01 ملاحظتهما and فاظللن; P2022L15 وامسكت; P2024L02 اجلاء; which al-Nāṣir is meant.
+- Nothing waits on the owner.

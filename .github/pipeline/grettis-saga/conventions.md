@@ -314,6 +314,9 @@ Place names stand in the Norse nominative in `l` and `i` (Upplǫnd, Rogaland, H�
 | Grettisfœrsla | left (note: ‘the moving of Grettir’) |
 | þingmenn | assembly-men | assembly-men (note: a chieftain's followers) |
 | lítilmenni | small-man | man of no account |
+| Hrefna | Hrefna (the note explains) |
+| óeirðarmaðr | unruly-man | unruly man |
+| Vestfirðir (narrower sense) | left, in the nominative (the note says which) |
 | Áss (in Vatnsdalr) | left, in the nominative (the note explains) |
 | krókaspjót | hooked-spear | hooked spear |
 | ǫndugi | high-seat | high seat |

@@ -13,3 +13,5 @@ As printed: "words" in parts.json corrected from 790 to 378 (and in 041 to 952):
 Changed by the conventions: „ “ to “ ”; line-end hyphens joined; editor's headings, chapter and sentence numbers and margin matter left out.
 Editor’s square brackets dropped at 192.1–193.7, no word touched. One misprint corrected: 192.11.
 The helper who pinned the text (a fourth: neither a reader nor the settler) looked again at 191.1–5, 192.8–11 and 193.1–6 on fresh crops (300–330 dpi) and at the end of the part (220 dpi), and agrees with the settlement.
+
+Corrected on 26 December, by the reviewer of the draft: at 192.11 the settlement above was wrong. The editor's note to the stanza prints the word three times as lofgróenn (‘mit lob … bewachsen’), so the o and e stand apart rightly and only the accent is missing: lofgroenn → **lofgróenn**, not lofgrœnn. Seen at 300 dpi, text and note. The established text was changed at this one word and pinned again.

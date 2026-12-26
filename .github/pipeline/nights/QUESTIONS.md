@@ -6537,3 +6537,17 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Looked at by the reviewer: all the pages, half a page at a time; enlarged in both copies P1873L14, P1874L18, P1875L16, P1876L01, L02.
 - Qurʾān 6:103 and the notes on the clasp of hands, dasht and rustāq rest on general knowledge; no source was opened.
 - Nothing waits on the owner.
+
+## Night 635 (P1876L08–P1878L22, prepared 2026-12-26, unattended, extra run)
+- Drafted by one helper; reviewed once by a second, who translated the Arabic before reading the draft's English. A third helper published it: read the finished English once and ran the checks, but did not compare it with the pages or the Arabic again.
+- Two misprints corrected: P1876L18 بدعوا > يدعوا; P1877L19 فخرح > فخرج.
+- P1877L01 نصره, the name of Gharīb's mother, given here for the first time: read Naṣra; Nuṣra is possible (noted).
+- P1877L01 فارسل احضرها: read as told of ʿAjīb, 'he sent and had her brought'; the order 'send and bring her!' is possible (noted).
+- P1877L09 مقطع: read maqṭaʿ, 'a length of cloth', as in an earlier entry of the glossary (بِمَقْطَعِ); the vowels are ours (noted).
+- P1877L03: Gharīb's mother says the two slaves killed each other over her; in Night 624 a party of black men kills both (noted; compared with Night 624 as published).
+- P1878L11 قلَته: the print's a-vowel stands over the ل; kept, read qultahu (noted). P1878L03 اخ الملك: the short form is kept (noted).
+- Changed in review: the notes on Naṣra, on فارسل احضرها and on al-waswās (in Qurʾān 114:4 the word names the whisperer); Suhaym al-Layl and Banū Nabhān as in the nights before; 'great men' for كبار قومه; five new glossary entries reworded.
+- Looked at by the reviewer: all the pages, half a page at a time; enlarged in both copies P1876L18, P1877L14, L15, L23.
+- The notes on the Daylamites, Iram and Shaddād, al-Jazīra and hiya iyyāhā rest on general knowledge; no source was opened.
+- Advisory weighed: none. ʿAjīb kills Gharīb's mother, told in one line. Nothing is skipped.
+- Nothing waits on the owner.

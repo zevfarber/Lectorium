@@ -429,6 +429,13 @@ Place names stand in the Norse nominative in `l` and `i` (Raumsdalr, Sunnmœrr, 
 | einhleypingr | lone-runner | lone vagabond |
 | heljarmaðr | hell-man | fiend |
 | lyfsteinn | healing-stone | healing stone |
+| skáli (Grímr's, on Tvídœgra) | hut | hut |
+| leysa vel af hendi | release well off hand | send off generously |
+| ráðahagr | marriage | match |
+| kaupeyrir | trade-money | goods to trade with (note) |
+| málavǫxtr | state-of-the-case | how things stand |
+| þungr hugr | heavy mind | ill will |
+| ákafamaðr | impetuous-man | hot-headed man |
 | koma fyrir (of a man) | come for | pay for (note: be killed in return) |
 
 The famous exchange near the end (Guðrún and her son Bolli) is known in English almost word for word: build it from the grammar alone.

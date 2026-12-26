@@ -6280,3 +6280,15 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - No dictionary was opened: the notes on gharīm, ḥilm, the seal, laṭasha and dabbūs rest on general knowledge. The part label is ours.
 - Advisory weighed: none. A beating and one coarse insult; nothing is skipped.
 - Nothing waits on the owner.
+
+## Night 621 (P1838L13–P1840L23, prepared 2026-12-26, unattended, extra run)
+- Drafted by one helper; reviewed once by the publisher, who translated the Arabic before reading the draft's English. No second review.
+- Misprint corrected (emend.json): P1839L23 ضيافنه (ضيافته), seen enlarged in both copies.
+- P1840L21 تمنى weighed: 'to wish' makes no sense here; read as a spoken word for a respectful salute. No dictionary was opened, and the note now says 'it seems'.
+- P1840L16 بنا weighed: kept, where لنا would be expected; read as 'bring us', and the note says so.
+- Changed in review: those two notes; four more older glossary entries extended (حبيبك, لوجهك, بسيده, بهذا).
+- Looked at by the reviewer: all the pages, half a page at a time; enlarged in both copies P1838L14, P1839L03, L05, L06, L07, L15, L18, L19, L23, P1840L15, L16, L21, L22, L23.
+- Kept as printed: P1839L21 مائتا رجل after 'he sent', noted.
+- The notes on Qurʾān 66:6, subḥa, mārid and ʿalā al-raʾs rest on general knowledge. The part label is ours.
+- Advisory weighed: none. Beatings only; nothing is skipped.
+- Nothing waits on the owner.

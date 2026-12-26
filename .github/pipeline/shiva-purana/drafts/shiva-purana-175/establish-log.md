@@ -14,3 +14,12 @@ Two independent readings of the whole chapter on the strongest model, 2026-12-26
 - Close: the speaker line सनत्कुमारउवाच (written with a space), v. 39 यानियानि and °स्तानितानि. After v. 10 बहु there is no daṇḍa. A black mark before v. 4 तेजसा and marks before v. 16 दृष्ट्वा are no letters.
 
 No footnotes of the print were seen.
+
+## Looked at once more by the drafter (26 Dec 2026)
+- The leaves were read against this text once more on enlarged strips (r1/strips130.py), at reading speed: no difference in the letters.
+- V. 11 शरवर्षाञ्चकार zoomed and set beside पञ्चमे (twice), देवेभ्यश्चाभयं and कोपमुच्चैश्चकार: ञ्च, as settled.
+- V. 8 समं ततः: समं ends a line of the print and ततः begins the next, so the print shows neither a gap nor a join. The sense wants समंततः, one word (samantataḥ, 'on every side'); compare v. 16, where such a place was written as one word.
+
+## Set right by the reviewer (26 Dec 2026)
+- V. 8 is now written समंततः, one word, as v. 16 यथाप्रकृति° at its page end: the leaf shows समं at the end of one line and ततः at the head of the next, with no letter in doubt. No letter is changed, only the space taken out; the text has to be pinned again.
+- V. 11 शरवर्षाञ्चकार enlarged once more beside दंडश्चापि (v. 13): ञ्च, as settled.

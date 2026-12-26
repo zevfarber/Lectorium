@@ -7038,3 +7038,18 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Other words closed up and left so: P1988L11 مَالَمْ, P1990L11 السعيدان, P1992L08 السعيدان, P1990L17 ياغلام, P1991L02 اَيَامَنْ, P1993L19 كلما, P1995L03 وكلواحدة, P1995L18 بماترى. Wrongly divided and written by the word: P1990L15 دهمته, P1994L12 واشعارهن, P1994L13 انشدهن, P1994L17 انشدهن, P1995L04 الاعذب.
 - The running heads and the signature at the foot of p. 1994 are not transcribed. Headings: P1988L01 وحكي (the word ايضا opens the next line), P1991L17 وحكي ايضا, P1994L05 وحكى ايضا (with ى). Night 687 is still open at P1995L22, in the middle of a poem.
 - Nothing waits on the owner.
+
+## Night 664 (P1945L17–P1947L06, prepared 2026-12-26, unattended, extra run)
+- Drafted by one helper; reviewed once by a second, who translated the Arabic before reading the draft's English. A third helper published it: read the finished English once and ran the checks, but did not compare it with the pages or the Arabic again.
+- No misprints corrected.
+- P1946L07 وشتتهم: clear in both copies; read shattathum, from the simple verb. The usual shattatathum has one more ت, which may have been lost (noted).
+- P1945L22 أٰلّاف: a mark like a shadda in both copies, without use; kept and noted.
+- P1946L03 وقدمت السادات: read qadimat, 'came on'; quddimat, 'were brought forward', is possible (not noted for the reader).
+- P1946L13–L14 واترك, واجعلك, واكون: read as indicatives, because of the long ū of اكون.
+- The muskets (P1945L22, P1946L04) are noted as out of their time.
+- Changed in review: a set phrase in the English, one note, some glosses.
+- Looked at by the reviewer: all the pages, half a page at a time; enlarged in both copies P1946L07, and part of P1945L22.
+- From memory only: verb I shatta with an object; bunduqiyya as a late word; the hand held out for the pledge.
+- Advisory weighed: none; an ordinary battle. Nothing is skipped.
+- At publishing: Night 661 went live from another draft, whose glossary lacks أَرْوَاحَهُمْ in the encoding used here; the reviewed entry therefore goes in as a new one and not as an extension (+51, 7 extended; the review had +50, 8).
+- Nothing waits on the owner.

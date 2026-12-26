@@ -421,6 +421,12 @@ Place names stand in the Norse nominative in `l` and `i` (Upplǫnd, Rogaland, H�
 | garðshúsfreyja | yard-housewife | lady who owns a house and yard |
 | Spes | Spes (the note explains) |
 | svarkr | proud-woman | proud woman |
+| Haraldr Sigurðarson | Haraldr Sigurðarson (the note explains) |
+| húsfreyja (Spes) | the-housewife | the lady; ‘wife’ from chapter 90 on |
+| hlemmr | trapdoor | trapdoor |
+| undanfœrsla, fœraz undan | clearing, bring-oneself from-under | clear oneself (of a charge) |
+| byskup, biskup | bishop | bishop |
+| eiðakona | oath-woman | woman to swear with one |
 | Gǫnguskarðsóss, Hæringshlaup | left, in the nominative (the note explains) |
 | Steinn mjǫksiglandi | Steinn Much-Sailing |
 | Þórir haustmyrkr | Þórir Autumn-Dark |

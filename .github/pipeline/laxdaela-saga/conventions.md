@@ -186,6 +186,9 @@ Record: `../text-sources.json`.
 | England (farm) | England (left; the note explains) |
 | Hǫlluslappi | Halla's-lout (`l`); that lout of Halla's (`i`) |
 | Vatnsfirðingabúð, Borðeyrr | the Vatnsfirðingar's booth; Borðeyrr (left) |
+| Gunnarr Þiðrandabani | Gunnarr Þiðrandi's-slayer (`l`); Gunnarr, the slayer of Þiðrandi (`i`) |
+| Krossavík, Þorkell Geitisson | left; the note explains |
+| Njarðvíkingar | the Njarðvíkingar (`l`); the people of Njarðvík (`i`) |
 | Sópandaskarð, Langavatnsdalr, Eyjarvað, Bakkavað, Norðrá, Bœr, Reykjardalr | left; the note explains |
 | Gizorr hvíti | Gizorr the White |
 | Síðu-Hallr | Síðu-Hallr (`l`); Hallr of Síða (`i`) |
@@ -478,6 +481,10 @@ Place names stand in the Norse nominative in `l` and `i` (Raumsdalr, Sunnmœrr, 
 | teinært skip | ten-oared ship | ten-oared boat |
 | at sex vikum sumars | at six weeks of-summer | when six weeks of summer were left |
 | fyrirboðsmenn | beforehand-guests | guests invited to be there first |
+| þverpallr | cross-dais | cross-bench (note) |
+| brúðbekkr | bride-bench | bridal bench |
+| lín (á hǫfði) | linen | linen (note: a head-dress) |
+| leysa af hǫndum | loose off hands | send off |
 | koma fyrir (of a man) | come for | pay for (note: be killed in return) |
 
 The famous exchange near the end (Guðrún and her son Bolli) is known in English almost word for word: build it from the grammar alone.

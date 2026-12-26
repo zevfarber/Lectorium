@@ -188,6 +188,7 @@ Record: `../text-sources.json`.
 | Gellir Þorkelsson | Gellir (a name here, not a nickname) |
 | Drangar (on Skógarstrǫnd) | left; the note explains |
 | Steinþórr Þorláksson | Steinþórr Þorlákr's-son (`l`); Steinþórr Þorláksson (`i`); not Steinþórr Óláfsson |
+| Ljáeyrr, Steingrímsfjǫrðr | left; the note explains |
 | Sarpsborg | left; the note explains |
 | Mikligarðr | Mikligarðr (left; note: Constantinople) |
 | Væringjar | the Varangians (note) |
@@ -495,6 +496,11 @@ Place names stand in the Norse nominative in `l` and `i` (Raumsdalr, Sunnmœrr, 
 | manna forræði | charge of men | (being) in charge of men (note) |
 | ganga suðr | go south | go south (note) |
 | miskunnarmaðr | mercy-man | one who lives on others’ mercy |
+| fǫðurbœtr | father-compensation | compensation for a father |
+| nist | pin | pin (note: perhaps “seam”) |
+| boløx | pole-axe | wood-axe (note) |
+| spenna um þǫngulshǫfuð | clasp about tangle-head | clasp a head of seaweed (note: drown) |
+| efsta vika | the last week | the last week of Lent (note) |
 | ganga á mála | go on contract | enter (someone’s) pay |
 | bindaz e-m á hendr | bind oneself on (someone’s) hands | bind oneself to (someone’s) service |
 | nafnbót | title | title |

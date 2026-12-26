@@ -15932,5 +15932,53 @@
   "status": 200,
   "bytes": 891814,
   "sha256": "942aac53eb11398982e8dfb01a0c72a98548ad65d0514266cc9eb45c0842c81e"
+ },
+ {
+  "url": "https://en.wikipedia.org/w/index.php?title=List+of+Luwian+hieroglyphs&action=raw",
+  "dest": ".github/pipeline/azatiwada/source/ref/wikipedia-list-of-luwian-hieroglyphs.wiki",
+  "at": "2026-12-26T07:58:33Z",
+  "status": 404
+ },
+ {
+  "url": "https://ko.wikisource.org/w/index.php?title=%EC%97%B4%EB%85%80%EC%B6%98%ED%96%A5%EC%88%98%EC%A0%88%EA%B0%80&action=raw",
+  "dest": ".github/pipeline/run3/probe/kowikisource-chunhyang.txt",
+  "at": "2026-12-26T07:58:34Z",
+  "status": 404
+ },
+ {
+  "url": "https://archive.org/download/dhammapadampali00unkngoog/dhammapadampali00unkngoog_page_numbers.json",
+  "dest": ".github/pipeline/dhammapada/source/raw/fausboll1855_page_numbers.json",
+  "at": "2026-12-26T07:58:35Z",
+  "status": 404
+ },
+ {
+  "url": "https://archive.org/download/iii-1860/iii-1860_djvu.txt",
+  "dest": ".github/pipeline/afanasyev/source/raw/iii-1860_djvu.txt",
+  "at": "2026-12-26T07:58:40Z",
+  "status": 404
+ },
+ {
+  "url": "https://archive.org/download/XaaT_shri-shiva-maha-puran-visweswar-samhita-1955-shri-venkateswar-press-mumbai/page/n534.jpg",
+  "dest": ".github/pipeline/shiva-purana/source/pages/n0534.jpg",
+  "at": "2026-12-26T07:58:43Z",
+  "status": 200,
+  "bytes": 919006,
+  "sha256": "a5960de722abac4ce0f2098d711ac8a29be4c3af5b41b97322fce201c86e5448"
+ },
+ {
+  "url": "https://archive.org/download/XaaT_shri-shiva-maha-puran-visweswar-samhita-1955-shri-venkateswar-press-mumbai/page/n535.jpg",
+  "dest": ".github/pipeline/shiva-purana/source/pages/n0535.jpg",
+  "at": "2026-12-26T07:58:46Z",
+  "status": 200,
+  "bytes": 886195,
+  "sha256": "d11222d214bf8527688420b2839572f4fd4b646afb51d0e2f318cd544f214f91"
+ },
+ {
+  "url": "https://archive.org/download/XaaT_shri-shiva-maha-puran-visweswar-samhita-1955-shri-venkateswar-press-mumbai/page/n536.jpg",
+  "dest": ".github/pipeline/shiva-purana/source/pages/n0536.jpg",
+  "at": "2026-12-26T07:58:48Z",
+  "status": 200,
+  "bytes": 916048,
+  "sha256": "4b5dafa1cd7f7cecef8ddf0e6855e255455191e9340611b24b4f725c7397c9a4"
  }
 ]

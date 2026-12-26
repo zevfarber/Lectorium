@@ -6486,3 +6486,16 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - The notes on ʿimlāq and raṭl rest on general knowledge; no source was opened.
 - Advisory weighed: none; fighting only. Nothing is skipped.
 - Nothing waits on the owner.
+
+## Night 632 (P1868L11–P1870L18, prepared 2026-12-26, unattended, extra run)
+- Drafted by one helper; reviewed once by a second, in one pass, who translated the Arabic before reading the draft's English. A third helper published it: read the finished English once and ran the checks, but did not compare it with the pages or the Arabic again.
+- One misprint corrected: P1869L03 فقالو > فقالوا, seen in both copies by the drafter.
+- P1870L07 and Night 633: the name of the king's city, اسبانير, is vowelled Asbānīr here and Isbānīr in Night 630, as published. The print has no vowels on it. The note and the glossary say so. Asbānbur, the town it seems to recall, speaks for Asbānīr; whether Night 630 should be brought into line is open.
+- P1869L11 وعرضوا: clear in print, kept; verb II, ʿarriḍū, can be read, though iʿriḍū is likely (noted).
+- P1870L01 فكان غريبا: clear in print, kept as kāna with a wrong accusative; ka-anna is possible (noted).
+- P1870L11 بلغ غريب: no accusative alif in print, kept (noted). P1869L04 ويغَوث: the a-vowel stands over the غ in both copies, kept (noted).
+- Changed in review: Shīthin with its ending; the note on P1870L11; nine new glossary entries rewritten, six older ones extended. Added by the publisher: the note and the entry on Asbānīr; 'commanders' for 'captains' in the introduction.
+- Looked at by the reviewer: all the pages, half a page at a time; no line enlarged by the reviewer. The drafter enlarged ten lines in both copies.
+- Qurʾān 71:23, 6:125 and 79:32 were opened; that the first idol's name is also read Wudd is from memory.
+- Advisory weighed: none. The threat to burn those who refuse Islam is translated plainly. Nothing is skipped.
+- Nothing waits on the owner.

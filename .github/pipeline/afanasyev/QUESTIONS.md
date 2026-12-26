@@ -980,3 +980,10 @@
 - b-1: «Возьми меня.» (p. 342): the last letter is damaged and looks like а; given as я.
 - a, b-1, c: one misprint («съ бочкѣ» for «въ бочкѣ», p. 338) and four quotation marks (one not closed on p. 342, one on p. 345, two closed on p. 346 that nothing opened) are corrected through emend.json. «посовѣтуемъ».» (p. 340), with the point outside, is kept.
 - The second telling is one printed paragraph of 1,341 words; it is divided for length inside that paragraph (p. 343).
+
+## 2026-12-26 · po-koleno-nogi-v-zolote-d-1, -d-2, -e: established
+- d-2: «прикажите?» (p. 351), where pp. 350 and 352 have «прикажете», is kept as printed and is to be read as прикажете, as in the other tales that have it.
+- d-2: the marker after «прикажите?»» (p. 351) is printed 1), a number already used on that page; taken for 3), the only note without a marker (the son as a dove fetches the wolf with the bath-house), and it suits the place.
+- d-2: the note of p. 352 hangs in the print after «сказки сказываетъ»; its headword in the source file is «поднимается», three words earlier, because «сказываетъ» also comes before in the same part.
+- d-2: «проенулась» for «проснулась» and a closing quotation mark that nothing opened (both p. 353) are corrected through emend.json. The semicolon in «такъ диво; за тридевять земель» (p. 353; a colon on pp. 350 and 352) is kept.
+- e: «даровалъ» (p. 357) has a point grown onto its first о, taken for a speck.

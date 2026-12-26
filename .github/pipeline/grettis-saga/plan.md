@@ -56,12 +56,12 @@
 | grettis-saga-050 | Þórisdalr | chapter 61, pp. 220–224 | established |
 | grettis-saga-051 | Hallmundr’s poem | chapter 62, pp. 224–229 | established |
 | grettis-saga-052 | The haunting at Sandhaugar | chapters 63–64, pp. 229–235 | established |
-| grettis-saga-053 |  | chapter 65, pp. 235–238 | todo |
-| grettis-saga-054 |  | chapters 66–67, pp. 238–244 | todo |
-| grettis-saga-055 |  | chapters 68–69, pp. 244–250 | todo |
-| grettis-saga-056 |  | chapters 70–71, pp. 250–253 | todo |
-| grettis-saga-057 |  | chapter 72 (part 1 of 2), pp. 253–257 | todo |
-| grettis-saga-058 |  | chapter 72 (part 2 of 2), pp. 257–261 | todo |
+| grettis-saga-053 | The night visitor at Sandhaugar | chapter 65, pp. 235–238 | established |
+| grettis-saga-054 | Behind the waterfall | chapters 66–67, pp. 238–244 | established |
+| grettis-saga-055 | The way to Drangey | chapters 68–69, pp. 244–250 | established |
+| grettis-saga-056 | The men who owned Drangey | chapters 70–71, pp. 250–253 | established |
+| grettis-saga-057 | A stranger at the Hegranessþing | chapter 72 (part 1 of 2), pp. 253–258 | established |
+| grettis-saga-058 | The wrestling at the Hegranessþing | chapter 72 (part 2 of 2), pp. 258–261 | established |
 | grettis-saga-059 |  | chapters 73–75, pp. 261–266 | todo |
 | grettis-saga-060 |  | chapters 76–77, pp. 266–270 | todo |
 | grettis-saga-061 |  | chapter 78, pp. 270–274 | todo |

@@ -1013,8 +1013,11 @@
    ],
    "file": "grettis-saga-053.json",
    "establish": true,
-   "status": "todo",
-   "after": "þar um nóttina."
+   "status": "established",
+   "after": "þar um nóttina.",
+   "name": "The night visitor at Sandhaugar",
+   "closing": "ok bar at grjót.",
+   "sha256": "82ff591c1f7a23a7424d7286de4343333bc2bc2338476000ad536f66efaf1931"
   },
   {
    "id": "grettis-saga-054",
@@ -1030,7 +1033,11 @@
    ],
    "file": "grettis-saga-054.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "name": "Behind the waterfall",
+   "closing": "engi saga af honum.",
+   "after": "ok bar at grjót.",
+   "sha256": "370824ece81c1abe914b5fbf279a44142ccf6005069118849ce93237f83d38da"
   },
   {
    "id": "grettis-saga-055",
@@ -1046,7 +1053,11 @@
    ],
    "file": "grettis-saga-055.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "name": "The way to Drangey",
+   "closing": "Sturla Þórðarson hefir sagt.",
+   "after": "engi saga af honum.",
+   "sha256": "01ac43619d860fef94535bf892d9f964796c2e0930ea9ed3b57d9dd2c779b899"
   },
   {
    "id": "grettis-saga-056",
@@ -1062,13 +1073,17 @@
    ],
    "file": "grettis-saga-056.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "name": "The men who owned Drangey",
+   "closing": "Gretti ór eyjunni.",
+   "after": "Sturla Þórðarson hefir sagt.",
+   "sha256": "04bbd389b2b0bbda3cbc9ae2cfb8105896585aa9d037d6fc218cd3e7fb74ad02"
   },
   {
    "id": "grettis-saga-057",
    "seq": 57,
-   "pages": "253–257",
-   "cite": "chapter 72 (part 1 of 2), pp. 253–257",
+   "pages": "253–258",
+   "cite": "chapter 72 (part 1 of 2), pp. 253–258",
    "words": 793,
    "starts": "at the start of chapter 72 on p. 253",
    "ends": "in the middle of chapter 72: at the end of the last numbered sentence that begins on p. 257 and closes a scene or speech (choose the best break near the foot of that page)",
@@ -1077,20 +1092,28 @@
    ],
    "file": "grettis-saga-057.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "name": "A stranger at the Hegranessþing",
+   "closing": "grið yður eða eigi.”",
+   "after": "Gretti ór eyjunni.",
+   "sha256": "553c59c842e6716bd737c91970d8d6c5d59a0dfae5dd1aeb93b9a46467b3478a"
   },
   {
    "id": "grettis-saga-058",
    "seq": 58,
-   "pages": "257–261",
-   "cite": "chapter 72 (part 2 of 2), pp. 257–261",
+   "pages": "258–261",
+   "cite": "chapter 72 (part 2 of 2), pp. 258–261",
    "words": 793,
    "starts": "right after the previous part, at the next numbered sentence of chapter 72 (about p. 257)",
    "ends": "at the end of chapter 72, just before chapter 73 on p. 261",
    "chapters": [],
    "file": "grettis-saga-058.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "name": "The wrestling at the Hegranessþing",
+   "closing": "koma Gretti á brottu.",
+   "after": "grið yður eða eigi.”",
+   "sha256": "fe8569b2afe2b3cd16893ee7bb096b633b6d9416c565a73aa62dac47388d3546"
   },
   {
    "id": "grettis-saga-059",
@@ -1107,7 +1130,8 @@
    ],
    "file": "grettis-saga-059.json",
    "establish": true,
-   "status": "todo"
+   "status": "todo",
+   "after": "koma Gretti á brottu."
   },
   {
    "id": "grettis-saga-060",

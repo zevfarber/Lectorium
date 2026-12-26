@@ -906,7 +906,7 @@
 - Unit 59 (p. 36): the proverb «на честь не гребись, съ чести не вались» was not found in Dahl; its sense in the note is given as what it seems to be.
 
 ## 2026-12-26 · burya-bogatyr-ivan-koroviy-syn, baba-yaga-v2 established
-- burya-2: «а | а мнѣ Богъ коня далъ» (p. 15) has «а» twice, at a line end and the next line’s beginning. A plain slip, but the text is kept as printed, with a note, since dropping a printed word was avoided before (yorsh-shchetinnikov-c).
+- burya-2: «а | а мнѣ Богъ коня далъ» (p. 15) has «а» twice, at a line end and the next line’s beginning. A plain slip, but the text is kept as printed, with a note, since dropping a printed word was avoided before (yorsh-shchetinnikov-c). At review the correction was tried in a scratch copy: validate_afanasyev.py counts words and refuses it. The check was left alone; the words are published as printed, with the note.
 - burya-4: «позволь» (p. 23, «Просится: «позволь») has a first letter filled with ink; one reader has н, the other п. Read as п; not wholly certain. «покажъ» (p. 23) for «покажь» is kept.
 - burya-3: «говорятъ» (p. 20) has a filled vowel, read as я by its outline and corrected to «говоритъ»; if it is и, there is no misprint there.
 - burya: accents on «кро̀вь» (p. 17, low and flat) and «вы̀» (p. 20, grown into the letter) are kept as probable; the dot on «уйметъ» (p. 11) is taken for a speck.

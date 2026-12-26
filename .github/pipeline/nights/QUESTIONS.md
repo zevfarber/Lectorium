@@ -6367,3 +6367,16 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - The notes on Qaḥṭān, Nabhān, Ḥassān ibn Thābit, the saying about the fire, tufah and ʿazama rest on general knowledge; no source was opened.
 - Advisory weighed: none. Nothing is skipped.
 - Nothing waits on the owner.
+
+## Night 626 (P1851L06–P1854L04, prepared 2026-12-26, unattended, extra run)
+- Drafted by one helper; reviewed once by the publisher, who translated the Arabic before reading the draft's English. No second reviewer.
+- Five misprints corrected: P1851L11 لذيد > لذيذ; P1851L14, P1853L14, P1853L20 مرادس > مرداس; P1851L20 اغرف > اعرف (all enlarged in both copies but P1853L14, seen on the half-page image).
+- P1851L20 فما اعرف قتله الا منك: taken as 'I look to no one but you for his death'.
+- P1851L21–L22 وغافله حتى ينتهي: taken as 'until he has done' with his hunting; a note says that the text does not say with what.
+- P1853L06 الله يرمي كيده في نحره: read as a wish, 'May God turn his guile back upon his own throat'; the draft had a prophecy.
+- P1853L19 سهيم after فان, without the Classical ending: kept, said in the glossary.
+- Changed in review: that sentence in both English layers; the note on 'until he has done'; the glossary entry for مائه rewritten; seven more older glossary entries extended.
+- Looked at by the reviewer: all the pages, half a page at a time; enlarged in both copies P1851L10, L11, L14, L19, L20, P1852L12, P1853L13, L15, L20, L21.
+- The notes on the ʿAmāliqa, on the 'resurrection' that rose, on the protection of a neighbour and on 'uncle' rest on general knowledge; no source was opened.
+- Advisory weighed: none. Nothing is skipped.
+- Nothing waits on the owner.

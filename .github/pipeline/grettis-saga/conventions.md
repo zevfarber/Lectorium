@@ -400,6 +400,10 @@ Place names stand in the Norse nominative in `l` and `i` (Upplǫnd, Rogaland, H�
 | fóstra (Þorbjǫrn Hook's) | foster-mother | foster-mother |
 | Goðdalir | Guðdalir (one form, as in chapter 70; the note explains) |
 | eptirmálsmaðr | after-suit-man | man to take up the case for a killing |
+| Kársnautr | Kársnautr (a short sword; left, the note explains) |
+| hǫsmagi (the ram) | Grey-Belly |
+| Ósland, Grettisbúr | left, in the nominative (the note explains) |
+| níðingsverk | villain's-work | villain's deed |
 | Gǫnguskarðsóss, Hæringshlaup | left, in the nominative (the note explains) |
 | Steinn mjǫksiglandi | Steinn Much-Sailing |
 | Þórir haustmyrkr | Þórir Autumn-Dark |

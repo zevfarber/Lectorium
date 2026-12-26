@@ -400,6 +400,10 @@ Place names stand in the Norse nominative in `l` and `i` (Upplǫnd, Rogaland, H�
 | Steinn mjǫksiglandi | Steinn Much-Sailing |
 | Þórir haustmyrkr | Þórir Autumn-Dark |
 | útlegðarverk | outlawry-deed | deed that deserves outlawry |
+| fjǫrbaugssǫk | lesser-outlawry-case | case punished with lesser outlawry |
+| teinæringr | ten-oared-boat | ten-oared boat |
+| gerningavættr | sorcery-creature | witch |
+| Þuríðr (Þorbjǫrn Hook's foster-mother) | left; kerling is “the old woman” |
 | Vestfirðir (narrower sense) | left, in the nominative (the note says which) |
 | Áss (in Vatnsdalr) | left, in the nominative (the note explains) |
 | krókaspjót | hooked-spear | hooked spear |

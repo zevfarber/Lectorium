@@ -16,3 +16,6 @@ Two independent readings of the whole chapter on the strongest model, 2026-12-26
 
 ## Footnote of the print (n0524), not in the text
 - 1, over हरेस् (v. 16): इन्द्रस्येति भावः (the e-stroke is not to be seen: it looks like इन्द्रस्यति).
+
+## Drafter's comparison (2026-12-26)
+The drafter compared the whole text once more with n0523 to n0526 on enlarged strips: no difference. Zoomed again: v. 16 °सभाया है, v. 40 °द्यबै°, v. 59 षुरास् (closed headline, as pinned; still not certain by shape alone).

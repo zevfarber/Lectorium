@@ -6565,3 +6565,15 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Printed with the space in the wrong place and written by the word: P1933L15 وساروا قاصدين; P1936L19 سر واكشف; P1936L20 فسار المارد; P1937L10 سر واكشف; P1937L13 وجاءهم; P1938L23 فجندله.
 - The running heads (two lines on pp. 1932, 1933 and 1935) and the signature at the foot of p. 1938 are not transcribed.
 - Nothing waits on the owner.
+
+## Night 636 (P1879L01–P1881L11, prepared 2026-12-26, unattended, extra run)
+- Drafted by one helper; reviewed once by a second, who translated the Arabic before reading the draft's English. A third helper published it: read the finished English once and ran the checks, but did not compare it with the pages or the Arabic again. No misprint found.
+- P1879L12 وضربوا الخيام قبال بابل: the Arabic does not say who pitches the tents. The draft had Jamak's horsemen; the review reads Gharīb's army, because at P1880L04–L05 Jamak has his own tents pitched facing Gharīb's. The literal line keeps 'they', and the note gives both.
+- P1880L07 الكاسات: 'drums', cymbals possible; رمحوا: 'galloped', by the sense (both noted). P1880L16 فزمرت: 'whistled'. P1880L21, L23 مرمش: 'crunched', by the sense (noted).
+- P1879L10 جمك: the vowels are ours (noted). P1879L22 الأٰخره with a plain ه: kept (noted). P1880L17 فلاقي with dotted ي: kept.
+- P1880L19 عبيده: the small mark high over the ب stands in both copies; it looks like a tiny tooth with a dot, not a vowel, and is not written.
+- Changed in review: the tents (above) and the note on marmasha; six new glossary entries reworded (they carried remarks from other nights), two more older ones extended.
+- Looked at by the reviewer: all the pages, half a page at a time; enlarged in both copies P1880L18, L19, L20.
+- The Qurʾān references (1:2, 18:45, 20:47, 36:82, 38:31, 54:31) were compared with the Arabic by the drafter, not again by the reviewer. The notes on letters to unbelievers, blue eyes and jaḥjāḥ rest on general knowledge; no source was opened.
+- Advisory weighed: none. A ghoul kills, roasts and eats a giant, translated plainly. Nothing is skipped.
+- Nothing waits on the owner.

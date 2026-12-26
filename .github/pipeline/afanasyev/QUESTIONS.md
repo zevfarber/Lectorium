@@ -900,3 +900,7 @@
 - svinka-zolotaya-shchetinka-1: «ни я ли это былъ» (p. 269; «не я ли» the second time) and the comma in «стань, передо мною» (p. 270) are clear in the print and are kept, being possible misprints and not certain ones.
 - Three letters on which the readers differed are read as damaged type: с in «спрашиваютъ» (svinka-2, p. 274), н in «царевну» (sem-simeonov, p. 52), о in «положилъ» (ivan-durak, p. 190).
 - sem-simeonov: «далѣ» (p. 49) and «цѣпу» (p. 50, ‘chain’, Afanasyev’s footnote «По цѣпи») are kept as dialect forms.
+
+## 2026-12-26 · poydi-tuda-ne-znayu-kuda-b-1 published
+- Unit 36 (p. 34): «заклался дровами» is translated “walled himself in with firewood”, from закласть ‘to block up’ and the context; no dictionary entry for закласться was looked up. Marked in the note and the glossary.
+- Unit 59 (p. 36): the proverb «на честь не гребись, съ чести не вались» was not found in Dahl; its sense in the note is given as what it seems to be.

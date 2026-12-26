@@ -6190,3 +6190,14 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - No dictionary was opened: the notes on ʿalqa, ḥayṭ, khallīk, libās and ʿawra rest on general knowledge. The part label is ours.
 - Advisory weighed: none. Jūdar makes a phantom in his mother's shape undress at sword's point; nothing sexual is described and nothing is skipped, and runbook 0a ties the advisory to a skipped passage.
 - Nothing waits on the owner.
+
+## Night 615 (P1821L01–P1826L08, prepared 2026-12-26, unattended, extra run)
+- Drafted by one helper; reviewed once by the publisher, who translated the Arabic before reading the draft's English. No second review.
+- Misprint corrected (emend.json), the same in both copies: P1823L04 والخرح (والخرج).
+- Changed in review: 'charm(s)' in the idiomatic and 'talisman(s)' in the literal line for raṣad, as in Nights 613 and 614 (P1822L01, L05, P1825L15); the sense 'and you become' added to the entry فَتَصِيرُ that Night 614 made; three more older glossary entries extended (one pouch of a saddlebag; the means; dishes).
+- Looked at enlarged in both copies by the reviewer: P1821L04, L07, P1822L22, P1823L04, P1824L12, L14, P1825L13, L20. The other lines were not read again on the page by the reviewer.
+- Kept as printed and noted: P1823L04 محبور (perhaps مجبور); P1825L13 طلب twice (perhaps طلبت); P1825L18 اخواي and L23 اخونا in the form of the subject.
+- P1825L20 جارته, 'his woman neighbour', is clear in both copies; حارته, 'his quarter', would also fit. Not noted for the reader.
+- No dictionary was opened: the notes on foods, nawba, the beggar's cry and Bāb al-Naṣr rest on general knowledge. The part label is ours.
+- Advisory weighed: none. The phantom in the mother's shape is made to undress, as in Night 614; nothing sexual is described and nothing is skipped, and runbook 0a ties the advisory to a skipped passage.
+- Nothing waits on the owner.

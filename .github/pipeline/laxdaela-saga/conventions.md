@@ -184,6 +184,8 @@ Record: `../text-sources.json`.
 | Þorbjarnarson | Þorbjǫrn's-son (`l`); Þorbjarnarson (`i`) |
 | Vestfirðingar | Westfirthers (`l`); the men of the West Quarter (`i`) |
 | England (farm) | England (left; the note explains) |
+| Hǫlluslappi | Halla's-lout (`l`); that lout of Halla's (`i`) |
+| Vatnsfirðingabúð, Borðeyrr | the Vatnsfirðingar's booth; Borðeyrr (left) |
 | Sópandaskarð, Langavatnsdalr, Eyjarvað, Bakkavað, Norðrá, Bœr, Reykjardalr | left; the note explains |
 | Gizorr hvíti | Gizorr the White |
 | Síðu-Hallr | Síðu-Hallr (`l`); Hallr of Síða (`i`) |
@@ -471,6 +473,11 @@ Place names stand in the Norse nominative in `l` and `i` (Raumsdalr, Sunnmœrr, 
 | spásaga | prophecy | prophecy |
 | kǫld ráð | cold counsels | cold counsels (note: hostile) |
 | sitja upp til stafa | sit up to the-posts | sit leaning against the posts |
+| hattkíla | hood | hood (note: found only here, uncertain) |
+| boðinn ok búinn | offered and ready | ready and willing |
+| teinært skip | ten-oared ship | ten-oared boat |
+| at sex vikum sumars | at six weeks of-summer | when six weeks of summer were left |
+| fyrirboðsmenn | beforehand-guests | guests invited to be there first |
 | koma fyrir (of a man) | come for | pay for (note: be killed in return) |
 
 The famous exchange near the end (Guðrún and her son Bolli) is known in English almost word for word: build it from the grammar alone.

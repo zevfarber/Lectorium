@@ -7245,6 +7245,7 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Kept joined: السعيدان, عبدالله. سوأل kept with its hamza (noted).
 - Looked at by the reviewer: all the pages; three lines of p. 367 and P1977L01–L15 except L06 beside the Toronto copy.
 - From memory only: ālāʾ in Sura 55; Kisrā = Khosrow; the night phantom as a theme of love poetry. Metre scanned by hand on most lines, not all.
+- Nothing waits on the owner.
 
 ## PDF 2018–2025 (pp. 1996–2003, vol. 3 pp. 387–394, archived 2026-12-26, unattended)
 - **Two readings by two helpers, each blind to the other.** A program compared them: 17 lines differed, 8 of them only in spacing. A third helper settled them on enlarged crops of our scan beside the Toronto copy, looked in the same way at about twenty other places, ten words also on the untreated scan, and then read the whole once more against images of our scan, a third of a page each. The final ى/ي, the separate final ه/ة and most marks of the verse were enlarged by the two readers, not again by the third. There is no Google Vision draft of these pages, so that check for slips was not made.

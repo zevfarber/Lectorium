@@ -7053,3 +7053,18 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Advisory weighed: none; an ordinary battle. Nothing is skipped.
 - At publishing: Night 661 went live from another draft, whose glossary lacks أَرْوَاحَهُمْ in the encoding used here; the reviewed entry therefore goes in as a new one and not as an extension (+51, 7 extended; the review had +50, 8).
 - Nothing waits on the owner.
+
+## Night 665 (P1947L07–P1949L03, prepared 2026-12-26, unattended, extra run)
+- Drafted by one helper; reviewed once by a second, who translated the Arabic before reading the draft's English. A third helper published it: read the finished English once and ran the checks, but did not compare it with the pages or the Arabic again.
+- No misprints corrected.
+- P1948L01 اعدل اباك: the letters are clear in both copies. Read iʿdil, 'set right'; the sense is a guess. اعذل, 'reproach', with one dot more, would also suit; both are in the note.
+- P1948L06 وباتوا حتى فرغ النهار: 'they spent the night until the day ended', plain in both copies; 'until the night ended' may have been meant. Kept and noted.
+- P1947L18 فخلا عنه: taken of the club, 'it missed him'; it could be the son who got out of the way (noted).
+- P1947L12–L13: the son who neither sleeps nor takes pleasure was a prisoner by then; that the father was first meant is only a suggestion, and the note says so.
+- P1948L13 فهم عليه: hamma ʿalā, 'rushed at', as in P1951L18, where the print has a shadda.
+- Changed in review: one note, two glosses.
+- Looked at by the reviewer: all the pages, half a page at a time; beside the Toronto copy P1948L01, L02, L06, L13.
+- From memory only: Qurʾān 14:29 and 38:60 for 'an evil resting-place', 6:103 for 'sight does not reach Him'.
+- Advisory weighed: none. Nothing is skipped.
+- At publishing: one line of English, 'We hear and obey', worded as in the nights around it.
+- Nothing waits on the owner.

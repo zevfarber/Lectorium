@@ -171,6 +171,7 @@ Record: `../text-sources.json`.
 | Víðdœlir | Víðidalr-men (`l`); the men of Víðidalr (`i`) |
 | Dǫnustaðir, Steinþórr gróslappi | left; the note explains |
 | Þorsteinn svarti | Þorsteinn the Black |
+| Bollatoptir, Stakkagil, Barmr, Øxnagróf, Ránarvellir, Hamarengi | left; the note explains |
 | Gizorr hvíti | Gizorr the White |
 | Síðu-Hallr | Síðu-Hallr (`l`); Hallr of Síða (`i`) |
 | Guðmundr enn ríki | Guðmundr the Powerful (`l`); the Mighty (`i`) |
@@ -412,6 +413,12 @@ Place names stand in the Norse nominative in `l` and `i` (Raumsdalr, Sunnmœrr, 
 | ganga á sættir | go on settlements | break a settlement |
 | hvatamaðr | urging-man | (one) who urges (it) on |
 | brýning | whetting | whetting |
+| sel | shieling; shieling-hut | shieling; hut |
+| ganga milli bols ok hǫfuðs | go between trunk and head | part head from body |
+| blæja (worn) | cloth | cloth (note: worn as an apron) |
+| sveigr | head-cloth | cloth wound about the head |
+| námkyrtill | námkyrtill | gown (note) |
+| hǫfuðsbani | head-slayer | the one who will be (someone's) death |
 | koma fyrir (of a man) | come for | pay for (note: be killed in return) |
 
 The famous exchange near the end (Guðrún and her son Bolli) is known in English almost word for word: build it from the grammar alone.

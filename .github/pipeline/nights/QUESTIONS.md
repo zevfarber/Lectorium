@@ -6619,3 +6619,16 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Printed closed up and left so: P1940L05 فبرزله, P1944L09 برزله, P1940L21 وترجعابي, P1940L22 يامولانا, P1941L18 السعيدان, P1943L20 ظنامني, P1944L22 ماحل, P1945L10 ماضرنا, P1946L12 مالك, P1946L13 ثأرابي, P1947L12 بماجرى, P1947L13 وماجرى, and رعدشاه from P1943L22 on (رعد شاه where the print sets it apart).
 - The running heads (two lines on pp. 1941 and 1947) and the signature at the foot of p. 1946 are not transcribed.
 - Nothing waits on the owner.
+
+## Night 639 (P1885L19–P1888L07, prepared 2026-12-26, unattended, extra run)
+- Drafted by one helper; reviewed once by a second, who translated the Arabic before reading the draft's English. A third helper published it: read the finished English once and ran the checks, but did not compare it with the pages or the Arabic again.
+- One misprint corrected: P1887L20 حقى > حتى.
+- P1886L08 اكتفى شري: 'is spared my mischief'; 'has had enough of' is possible (noted).
+- P1887L12 البنج الطيار: 'flying', taken as banj that works by its smoke; a guess (noted). P1887L18 نخاشيش and P1886L16 مرمش: by the sense (the first noted, the second in the glossary).
+- P1887L23 برده: read burdatin with a plain h, since البردة follows twice; burdihi, 'in his cloak', is possible (noted). P1887L20 سفنجه: sifinja, the vowels are ours.
+- P1886L12: the first على of the line looks like علي in our copy, in Toronto and in the untreated scan (compare P1887L10, archived علي). The archive has على and was not changed; the sense is the same. Looked at once more by another helper on 26 December, who found one small dot under the bowl, not two: the archive stays على.
+- Changed in review: one English sentence, which had words not in the Arabic; Suhaym al-Layl as in the nights before; two new glossary entries reworded, four older ones extended.
+- Looked at by the reviewer: all the pages, half a page at a time; enlarged in both copies P1886L12, P1887L10–L12, L19, L20, L22, L23.
+- The notes on ghull, the 'flower' of a candle, mashʿal, nibāl and nushshāb rest on general knowledge; no source was opened.
+- Advisory weighed: none. A ghoul has a dead champion roasted and eats him, translated plainly, as in Night 636. Nothing is skipped.
+- Nothing waits on the owner.

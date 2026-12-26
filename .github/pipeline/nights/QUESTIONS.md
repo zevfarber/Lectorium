@@ -6094,3 +6094,13 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - The heading on p. 192, بلغنى ايها الملك, is treated as a heading, as in Night 596.
 - No dictionary was opened: the notes on alzama, on samn and on adhina rest on general knowledge. The part label is ours. No advisory: nothing is skipped.
 - Nothing waits on the owner.
+
+## Night 606 (P1801L21–P1803L21, prepared 2026-12-26, unattended)
+- Drafted by the publisher; reviewed once by an independent helper, whose 10 points were all applied.
+- Misprints corrected (emend.json, 3): P1802L15 اها (لها), P1803L04 المك (الملك), P1803L21 الصباج (الصباح). All were seen in our scan.
+- The name جودر is pointed جُودَر, Jūdar, after the form usual in English; the print gives no vowels and Jawdar is possible (noted). It is declined (Jūdaran, Jūdarin), as the print's جودرا requires. Later nights of this tale should keep the same form.
+- Not certain, kept as printed and noted: P1802L05 على, read ʿalayya; P1803L03 انفيها, read 'I banish her' (the command 'banish her!' is possible); P1802L12 لم تعط, a masculine form said to a woman.
+- P1802L04 علّي and P1803L20 اّم carry the shadda over the wrong letter in the print. علّي is kept so, as in earlier nights; اّم is pointed أُمِّ in the usual way. Both are noted.
+- The story title stays that of the King and His Son, which ends in this night; the tale of Jūdar begins under وبلغني ايضا on p. 194. From Night 607 the title should be that of the new tale (page heading: حكاية التاجر اسمه عمر واولاده).
+- No dictionary was opened. The part label is ours. No advisory: nothing is skipped.
+- Nothing waits on the owner.

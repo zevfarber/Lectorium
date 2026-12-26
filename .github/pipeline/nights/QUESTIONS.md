@@ -6380,3 +6380,15 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - The notes on the ʿAmāliqa, on the 'resurrection' that rose, on the protection of a neighbour and on 'uncle' rest on general knowledge; no source was opened.
 - Advisory weighed: none. Nothing is skipped.
 - Nothing waits on the owner.
+
+## Night 627 (P1854L05–P1857L10, prepared 2026-12-26, unattended, extra run)
+- Drafted by one helper; reviewed once by the publisher, who translated the Arabic before reading the draft's English. No second reviewer.
+- Ten misprints corrected: مرادس > مرداس seven times (P1854L12, L15, L19, L20, L22, P1855L03, L06); P1855L21 بغثك > بعثك; P1856L21 قكذّبوة > فكذّبوه and فاهلكم > فاهلكهم.
+- P1855L21 ليعد مني حسك: read as one verb cut in two, yuʿdimanī, 'to rob me of the sound of you'. Likely, not certain; the note says so.
+- P1855L09 خلد: the vowels (Khuld) are a guess, noted. P1856L07 وعلقوا على خيولهم: taken as putting on nosebags, from the sense; no dictionary was opened.
+- P1856L03 مائتا: in our scan the alif after the mīm is hardly visible, a trace of it shows in the Toronto copy; the archive's reading is kept.
+- Changed in review: the notes on ليعد مني and on the nosebags; five new glossary entries reworded, four more older ones extended.
+- Looked at by the reviewer: all the pages, half a page at a time; enlarged in both copies P1855L20, L21, P1856L02, L03.
+- The Qurʾān references (6:103, 89:11, 51:41, 7:73 and 7:77, 65:3, 87:19) were compared with the Arabic by the drafter, not again by the reviewer. The notes on Shaddād, Nimrod, the khāfiqān and the farāʾiṣ rest on general knowledge; no source was opened.
+- Advisory weighed: none. Nothing is skipped.
+- Nothing waits on the owner.

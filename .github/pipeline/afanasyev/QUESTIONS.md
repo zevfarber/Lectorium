@@ -941,3 +941,11 @@
 - zhar-ptitsa-i-vasilisa-tsarevna-a: «ступай-|попрощайся» (p. 138) is divided at the line end; the hyphen is kept, but the print may have meant nothing by it. The same word is not found within a line of the tale.
 - nesmeyana-tsarevna: «кого деньгами» (p. 284) has a stroke grown into the top of the г; taken for a speck, since it does not stand over a vowel.
 - tereshichka: «отпоили» (p. 122) has a п open at the top; read as a worn letter, no misprint.
+
+## 2026-12-26 · sivko-burko and kosoruchka: what are they waiting for?
+- The LOG lines of 2026-12-26 say that sivko-burko-1, -2 and kosoruchka-1, -2 (established, first in the list) "wait for a decision", but no file here says which decision or whose. Decided meanwhile: they stay `established` and are passed over. Zev: if nothing stands in the way, say so here and the next run takes them; if something does, mark them `blocked` with the reason.
+
+## 2026-12-26 · molozhavye-yabloki-i-zhivaya-voda-a published
+- Guesses, marked in the notes: сима as "wall" (the print glosses it only крѣпость), "poods" for the seven-hundred mace, "chimes" for прозвончики, the trapdoor for западня, лоушка = ловушка.
+- Stresses not confirmed in a dictionary, to be looked at before the voice reads the tale: растанье, тожно, сима, прозвончикъ, навохрить, лопоть, лоушка, шелкову (marked uncertain in the glossary); отселя, негораздо, ягишна (not marked).
+- The shared entry for «по» lacks ‘after, upon’ (по пріѣздѣ) and has no room for it under 260 characters.

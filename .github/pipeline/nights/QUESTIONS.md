@@ -6418,3 +6418,16 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - The Qurʾān references (11:59, 22:3, 66:6) were compared with the Arabic by the drafter, not again by the reviewer. The notes on al-Hind son of Ham, thunderbolt iron, the muṣḥaf, the burquʿ and jāh rest on general knowledge; no source was opened.
 - Advisory weighed: none. Nothing is skipped.
 - Nothing waits on the owner.
+
+## Night 629 (P1860L07–P1863L10, prepared 2026-12-26, unattended, extra run)
+- Drafted by one helper; reviewed once by the publisher, who translated the Arabic before reading the draft's English. No second reviewer.
+- One misprint corrected: P1860L09 الخيل > الخليل.
+- P1860L18 لِصَاص (kasra and fatḥa printed, seen in both copies): read as two words, li-Ṣāṣ, 'to Ṣāṣ', of the throne's first owner. That وكان اصله could also mean the ghoul's own descent is said in the note.
+- فخرتاج: vowelled Fakhr(u) Tāj(in); the vowels are ours, now said in the note. P1861L16 بشرت: read as a passive, a wish. P1862L05 فعظم: read ʿaẓẓama, 'he glorified'.
+- P1861L18: the figures leave five hundred of the two thousand riders unaccounted for (noted).
+- Changed in review: the notes on Ṣāṣ and on Sābūr and Fakhr Tāj; five new glossary entries reworded, eight more older ones extended.
+- Looked at by the reviewer: all the pages, half a page at a time; enlarged in both copies P1860L17, L18, P1862L06.
+- The rhymed saying on al-ʿawāqib was checked: it stands in Nights 4, 149, 150, 220 and 584 too.
+- The Qurʾān references (3:67, 13:4) and the notes on ʿĀd and Shaddād, Sābūr, the Daylamites and dayr rest on general knowledge; no source was opened.
+- Advisory weighed: none. Fakhr Tāj says in one clause that she fears for her maidenhood, and the ghoul swears he has not touched her. Nothing is skipped.
+- Nothing waits on the owner.

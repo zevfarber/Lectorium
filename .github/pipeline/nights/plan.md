@@ -843,6 +843,7 @@ repository is the state, never this table. Run it rather than trusting what is w
 | Night 610 | P1811L01–P1812L14 | published 2026-12-26 (unattended), 38 sense units (no verse), drafted by the publisher + 1 independent review (17 points, 16 applied); +61 glossary entries, 38 extended; 1 emend (جوذرا→جودرا). Jūdar and His Brothers, continued |
 | Night 611 | P1812L15–P1813L16 | published 2026-12-26 (unattended), 26 sense units (no verse), drafted by the publisher + 1 independent review (4 points, all applied); +24 glossary entries, 20 extended; 2 emends (أذا→اذا; transcription slip جاوني→جاءني). Jūdar and His Brothers, continued |
 | Night 612 | P1813L17–P1816L13 | published 2026-12-26 (unattended), 55 sense units (no verse), drafted by one helper + 1 review by the publisher; +60 glossary entries, 12 extended; no misprint. Jūdar and His Brothers, continued |
+| Night 613 | P1816L14–P1818L19 | published 2026-12-26 (unattended), 45 sense units (no verse), drafted by one helper + 1 review by the publisher; +72 glossary entries, 8 extended; 1 emend (متي→متى). Jūdar and His Brothers, continued |
 
 A night runs 84–224 archived lines (about 5½ printed pages), so eight transcribed pages yield
 roughly one and a half nights. Eight units are waiting as of 2026-09-18, so the next several

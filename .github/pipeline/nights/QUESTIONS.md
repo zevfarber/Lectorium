@@ -6473,3 +6473,16 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - The Qurʾān references (55:48, 55:52, 56:30–32) and the notes on Asbānbar and the Daylamites rest on general knowledge; no source was opened.
 - Advisory weighed: none. Nothing is skipped.
 - Nothing waits on the owner.
+
+## Night 631 (P1866L03–P1868L10, prepared 2026-12-26, unattended, extra run)
+- Drafted by one helper; reviewed once by a second, in one pass, who translated the Arabic before reading the draft's English. A third helper published it: read the finished English once and ran the checks, but did not compare it with the pages or the Arabic again.
+- One misprint corrected: P1866L16 حل > حمل, seen in both copies.
+- P1867L01 ولم يطلب له طعام: clear in print, kept as printed and read as a passive, yuṭlab, 'no food was sought for him'. The usual phrase has yaṭib, 'be pleasant', which may be meant (noted).
+- P1866L17 اللهِ (i-vowel) and لَدِينِ (a-vowel): as printed, seen in both copies (noted). يا لَدِينِ is read as a call for help on behalf of the faith.
+- P1868L05 ضربتين, 'two blows': taken as one from each man.
+- Banū Haṭṭāl and al-Ṣamṣām: the vowels are ours (noted).
+- Changed in review: the note on yā la-; two English phrases; four new glossary entries rewritten, six older ones extended.
+- Looked at by the reviewer: all the pages, half a page at a time; enlarged in both copies P1866L16, L17.
+- The notes on ʿimlāq and raṭl rest on general knowledge; no source was opened.
+- Advisory weighed: none; fighting only. Nothing is skipped.
+- Nothing waits on the owner.

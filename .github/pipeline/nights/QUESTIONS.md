@@ -7199,3 +7199,14 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Looked at by the reviewer: all the pages, half a page at a time; about fifteen lines beside the Toronto copy.
 - From memory only: Qurʾān 21:58–67, 27:21, 36:78–79, 54:31; hashīm as dry stalks.
 - Nothing waits on the owner.
+
+## Night 677 (P1969L20–P1971L15, prepared 2026-12-26, unattended, extra run)
+- Drafted by one helper; reviewed once by a second, who translated the Arabic before reading the draft's English. A third helper published it: read the finished English once and ran the checks, but did not compare it with the pages or the Arabic again.
+- Misprint corrected (emend.json, 1), seen in both copies: P1970L14 المودة (المردة).
+- P1970L04–L05: none of the queen's people is left, then the aʿwān ask for quarter; taken as her followers (noted as our reading).
+- P1970L10 عدت الى ما كنت عليه: what Zilzāl went back to is not said (noted). His four years do not agree with the tale's nine for Gharīb (noted).
+- P1970L15 استضاف: 'was a guest', against the book sense (noted). P1971L08 اثنوا عليه: 'Him' taken as God; Gharīb is possible.
+- P1971L07 وقبلو without the silent alif, in both copies, kept (noted). Kept joined: السعيدان, لايشغله, ماالخبر, لاولكن, مرادشاه.
+- Looked at by the reviewer: all the pages, half a page at a time; two lines beside the Toronto copy.
+- The vowels of Murād Shāh are ours.
+- Nothing waits on the owner.

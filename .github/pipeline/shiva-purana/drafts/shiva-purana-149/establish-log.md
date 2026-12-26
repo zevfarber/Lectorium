@@ -19,3 +19,6 @@ Two independent readings of the whole chapter on the strongest model, 2026-12-26
 - v. 24 a small broken figure over भ of भवंतौ (no footnote on the leaf); v. 51 specks after दृष्टे; small dots in v. 3.
 
 No footnotes on this chapter; the numeral ३७ at the foot of n0482 is the printer's sheet number. A reader has underlined some words.
+
+## Drafter's comparison (2026-12-26)
+The drafter compared the whole text once more with n0481 to n0483 on enlarged strips: no difference. v. 14: the small dot after ह of विवाहविधि° is plainly there on the strip; its size was not measured again, and it stays a fleck as pinned, not certain.

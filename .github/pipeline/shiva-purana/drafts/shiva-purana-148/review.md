@@ -1,6 +1,6 @@
 # Review — shiva-purana-148 (Pārvatī Khaṇḍa 55, Śiva returns to Kailāsa)
 
-One helper, on the strongest model, who had not drafted or glossed the part; two passes. The reviewer wrote an own translation of all 38 verses before opening the draft's English and notes. The places to begin at (v. 19 and two or three glosses) had been given with the task.
+One helper, on the strongest model, who had not drafted or glossed the part; two passes. The reviewer wrote an own translation of all 38 verses before opening the draft's English and notes. The places to begin at (v. 19 and two or three glosses) had been given with the task, and the establish-log had been read.
 
 **Text.** The whole chapter was compared once by eye with the leaves n0427 – n0429, on overlapping strips: no difference. v. 15 महाराज्ञ्युप° looks on the strip rather like इ; sense and metre want ज्ञ्, and it is left as pinned. It was not enlarged again.
 

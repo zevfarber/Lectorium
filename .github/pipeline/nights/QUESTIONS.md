@@ -6834,3 +6834,17 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Looked at by the reviewer: all the pages, half a page at a time; enlarged in both copies P1921L16, P1922L02–L03.
 - Advisory weighed: none; an ordinary battle. Nothing is skipped.
 - Nothing waits on the owner.
+
+## Night 653 (P1922L10–P1924L09, prepared 2026-12-26, unattended, extra run)
+- Drafted by one helper; reviewed once by a second, who translated the Arabic before reading the draft's English. A third helper published it: read the finished English once and ran the checks, but did not compare it with the pages or the Arabic again.
+- Two misprints corrected: P1923L21 نرل > نزل; P1924L04 لملك > الملك.
+- P1922L16 وقالوا: the print does not say who speaks. Taken as the two marids, speaking to the Muslims' army: only they bring the news, and the army answers two (لهما). The plural verb stands for two, as in شتتوهم, P1922L14 (noted).
+- P1922L19 ارواح without the final alif: kept (noted). P1922L21–L22 فجازيا هما, one word over the line end: two tokens; the two kings are taken as the subject.
+- P1923L20 جردوم: vowels a guess (noted); عظيمة has a worn mīm in both copies.
+- P1923L22 دمره: the mīm is broken in both copies and looks like ع; no other word fits, and the archive is right.
+- Changed in review: two notes; nothing in the text.
+- Looked at by the reviewer: all the pages, half a page at a time; enlarged in both copies P1922L15–L16, L19–L21, P1923L19–L22, P1924L04.
+- Qurʾān 6:103, 21:53 and 26:74 were compared with the text of the verses.
+- Not checked in a source by the reviewer: that the Qurʾān does not name Japheth, and the length of a span, are from memory.
+- Advisory weighed: none. Nothing is skipped.
+- Nothing waits on the owner.

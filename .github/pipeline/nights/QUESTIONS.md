@@ -7013,3 +7013,16 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - From memory only: Qurʾān 11:59 and 111:4; leading a man backwards on a beast as a public disgrace.
 - Advisory weighed: none; prisoners are beheaded in one plain clause. Nothing is skipped.
 - Nothing waits on the owner.
+
+## Night 663 (P1943L14–P1945L16, prepared 2026-12-26, unattended, extra run)
+- Drafted by one helper; reviewed once by a second, who translated the Arabic before reading the draft's English. A third helper published it: read the finished English once and ran the checks, but did not compare it with the pages or the Arabic again.
+- Misprints corrected (emend.json, 3), plain in both copies: P1944L11 الفل (الفيل), P1944L19 بهذ (بهذا), P1944L21 الكيلحان (الكيلجان).
+- P1945L11 الاثتان, read الاثنان (emend.json, the fourth entry): our scan and the untreated scan show two dots after the ث, the Toronto copy one. Very likely a speck in our copy, not a misprint of the edition; the note says that the copies differ. The archive keeps الاثتان. If it is corrected later, this entry, the note of unit 31 and the glossary line go with it.
+- P1945L03 العمى: clear in both copies, kept; ʿāyana … al-ʿamā, 'saw blindness', is nowhere else in the archive and its sense is a guess (noted).
+- P1944L04 القراح: al-qirāḥ, 'full-grown', is a guess (noted), as in Night 648.
+- P1943L17 ما هي عادتك: taken as a denial (noted). P1944L21 يرد: 'go back' (noted). P1945L13 ضمان هذا العسكر: whose army is not clear (noted). P1945L08 يداوي: read as a passive, yudāwā.
+- Changed in review: one line of English beside a set phrase, two notes, some glosses.
+- Looked at by the reviewer: all the pages, half a page at a time; enlarged in both copies P1944L11, L19, L21, P1945L03, L10, L11.
+- From memory only: qayl as a title of the princes of Yemen; wahaq as a lasso; qinnab as hemp.
+- Advisory weighed: none; an ordinary battle. Nothing is skipped.
+- Nothing waits on the owner.

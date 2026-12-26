@@ -6268,3 +6268,15 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - No dictionary was opened: the notes on ʿirḍ, liquid gold, mamlūk, Sind, the lock and the caliph's title, and the reference Qurʾān 12:98, rest on general knowledge; the metre was scanned by hand as basīṭ. The part label is ours.
 - Advisory weighed: none. Girls and boys are snatched away by jinn to be slaves; nothing sexual is described and nothing is skipped.
 - Nothing waits on the owner.
+
+## Night 620 (P1836L09–P1838L12, prepared 2026-12-26, unattended, extra run)
+- Drafted by one helper; reviewed once by the publisher, who translated the Arabic before reading the draft's English. No second review.
+- Misprint corrected (emend.json), the same in both copies: P1836L13 قانقهر (فانقهر).
+- P1837L16 الودوا سأله weighed: both copies divide the words so. Only the spacing is wrong (الود واسأله), so it stays as printed, with a note; the two glossary entries are for the fragments.
+- P1838L04 العلوق weighed: read as a plural of ʿilq and given as 'catamites', as the glossary already gives ʿilq in earlier nights; the draft's 'good-for-nothing' softened it. That it is this plural is our guess, and the note says 'seems'.
+- Changed in review: that word in all three places; the note on the doorkeeper (no man, as Night 621 shows); two more older glossary entries extended.
+- Looked at enlarged in both copies by the reviewer: P1836L13, P1837L05, L10, L12, L16, L17, P1838L01, L02, L04, L09, L10. The other lines were not read again on the page by the reviewer.
+- Kept as printed: P1837L10 ياتيني without hamza; P1838L09 دبوسا for one blow of the mace, noted.
+- No dictionary was opened: the notes on gharīm, ḥilm, the seal, laṭasha and dabbūs rest on general knowledge. The part label is ours.
+- Advisory weighed: none. A beating and one coarse insult; nothing is skipped.
+- Nothing waits on the owner.

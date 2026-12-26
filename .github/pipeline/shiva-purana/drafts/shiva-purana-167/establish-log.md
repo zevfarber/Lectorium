@@ -17,3 +17,7 @@ Two independent readings of the whole chapter on the strongest model, 2026-12-26
 - Close: v. 33 नत्वास्तुत्वा, v. 45 °स्विनःपुरा, v. 53 मूर्तिःपंचमी, v. 59 सविधिर्विष्णुः.
 
 No footnotes of the print were seen.
+
+## Looked at once more by the drafter (26 Dec 2026)
+- The leaves were read against this text once more on enlarged strips (r1/strips130.py), at reading speed: no difference.
+- V. 59 इत्युक्त्वा zoomed: the letter is pressed flat in the fold; the ring cannot be told for certain, taken as the readers did.

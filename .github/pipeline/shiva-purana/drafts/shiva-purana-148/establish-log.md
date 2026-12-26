@@ -19,3 +19,6 @@ Two independent readings of the whole chapter on the strongest model, 2026-12-26
 - Worn व looking like त्र read by sense (vv. 4, 36, 37).
 
 No footnotes on this chapter.
+
+## Drafter's comparison (2026-12-26)
+The drafter compared the whole text once more with n0427 to n0429 on enlarged strips: no difference. v. 15 महाराज्ञ्युप° was zoomed beside इत्या° (v. 20), ज्ञान° (v. 8) and प्रज्ञा° (v. 35): the zoom does not settle it by shape alone; kept as pinned.

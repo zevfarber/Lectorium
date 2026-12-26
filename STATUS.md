@@ -2,7 +2,7 @@
 
 Generated from the repository by `.github/scripts/build_status.py` on every change to the library or a production folder. **This file is the status. Do not report status from notes, old plans, memory or scheduled-task prompts; read this file (or re-run the script).**
 
-_Last changed: 2026-12-26 16:35 UTC_
+_Last changed: 2026-12-26 16:49 UTC_
 
 Counting rule: a work is finished when its production folder has a `DONE` file, or when it has no production folder at all. Parts listed under "set aside" are in the work's `BLOCKED` file and wait for a decision; the queue moves past them.
 
@@ -35,8 +35,8 @@ Counting rule: a work is finished when its production folder has a `DONE` file, 
 - **The Poetic Edda** (`poetic-edda`) — FINISHED: 30 of 30 parts published
 - **The Prose Edda** (`prose-edda`) — waiting in line: 42 of 47 parts published
 - **Egils saga** (`egils-saga`) — waiting in line: 36 of 59 parts published
-- **Grettis saga** (`grettis-saga`) — waiting in line: 41 of 70 parts published
-- **Laxdæla saga** (`laxdaela-saga`) — waiting in line: 42 of 70 parts published
+- **Grettis saga** (`grettis-saga`) — waiting in line: 44 of 70 parts published
+- **Laxdæla saga** (`laxdaela-saga`) — waiting in line: 44 of 70 parts published
 - **Völsunga saga** (`volsunga-saga`) — FINISHED: 28 of 28 parts published
 
 ## Run 3 (`queue-run3.txt`)
@@ -51,7 +51,7 @@ Counting rule: a work is finished when its production folder has a `DONE` file, 
 - **The Kalpasūtra** (`kalpasutra`) — FINISHED: 32 of 32 parts published
 - **Chunhyang (The Song of the Faithful Wife Chunhyang)** (`chunhyang`) — ON HOLD, source record (see below): 17 of 43 parts published
 - **Afanasyev’s Russian Fairy Tales** (`afanasyev`) — WORKING NOW: 160 of 390 parts published
-- **The Rāmāyaṇa of Vālmīki** (`ramayana`) — waiting in line: 210 of 648 parts published
+- **The Rāmāyaṇa of Vālmīki** (`ramayana`) — waiting in line: 213 of 648 parts published
 
 ## Run 4 (`queue-run4.txt`)
 
@@ -62,7 +62,7 @@ Counting rule: a work is finished when its production folder has a `DONE` file, 
 
 ## The Nights run
 
-- **The Thousand and One Nights** — in progress: 610 nights published. Last log line: 2026-12-26T16:34Z (unattended) · Night 611 (P1812L15–P1813L16) · 26 units, no verse · nothing skipped · 271 words · check_slice + validate_night PASS · drafted 
+- **The Thousand and One Nights** — in progress: 613 nights published. Last log line: 2026-12-26T16:48Z (unattended, extra run) · Night 614 (P1818L20–P1820L22) · 43 units, no verse · nothing skipped · 551 words · check_slice + validate_night PASS
 
 ## Not on any queue, not finished
 

@@ -20,3 +20,7 @@ Two independent readings of the whole chapter on the strongest model, 2026-12-26
 - Close: v. 1 विधितात. The colophon has no शंखचूडवधे.
 
 No footnotes of the print were seen.
+
+## Looked at once more by the drafter (26 Dec 2026)
+- The leaves were read against this text once more on enlarged strips (r1/strips130.py), at reading speed: no difference.
+- V. 9: the line of print ends after नाना, as settled. V. 22 शतंगुण° and v. 25 नत्र zoomed: as settled; the dot in v. 22 is a flat bar like the others at the fold and stays not quite certain.

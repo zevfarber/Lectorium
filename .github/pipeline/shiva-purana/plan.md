@@ -188,11 +188,11 @@
 | shiva-purana-182 |  |  | established |
 | shiva-purana-183 |  |  | established |
 | shiva-purana-184 |  |  | established |
-| shiva-purana-185 |  |  | todo |
-| shiva-purana-186 |  |  | todo |
+| shiva-purana-185 |  |  | established |
+| shiva-purana-186 |  |  | established |
 | shiva-purana-187 |  |  | todo |
-| shiva-purana-188 |  |  | todo |
-| shiva-purana-189 |  |  | todo |
+| shiva-purana-188 |  |  | established |
+| shiva-purana-189 |  |  | established |
 | shiva-purana-190 |  |  | todo |
 | shiva-purana-191 |  |  | todo |
 | shiva-purana-192 |  |  | todo |

@@ -718,6 +718,21 @@ Record: `../text-sources.json`.
 | bjóða til ruðningar um kvið | bid to clearing about the-verdict (`l`); invite challenges to the jury (`i`) |
 | vera sǫk horfinn | be by-the-charge forsaken (`l`); lose the suit (`i`) |
 | vestr á árbakka | west on the-river-bank (`l`); west on the river bank (`i`) |
+| ryðja (ór kviðinum) | clear (`l`); challenge (off the jury) (`i`) |
+| ryðja við e-n | clear with (`l`); base a challenge on kinship with (`i`) |
+| lǫgruðning | lawful-clearing (`l`); lawful challenge (`i`) |
+| ónýttr (of a juror) | made-void (`l`); disqualified (`i`) |
+| þrímenningr | third-degree-kinsman (`l`); second cousin (`i`) |
+| guðsifjar | god-kinships (`l`); spiritual kinship (`i`) |
+| at alþingismáli réttu ok allsherjar lǫgum | by right Althing-speech and the laws of-the-whole-people (`l`); in the right words of the Althing and by the law of all the people (`i`) |
+| frumsǫk | first-charge (`l`); original suit (`i`) |
+| framar (vǫrn, sókn) | further-forward (`l`); ahead of (`i`) |
+| sakarspell | suit-spoiling (`l`); cost (someone) the suit (`i`) |
+| lǫgvillur | law-delusions (`l`); false law (`i`) |
+| e-m séz yfir | over seen-itself to someone (`l`); has overlooked something (`i`) |
+| rengja | make-wrong (`l`); refute (`i`) |
+| búðsetumaðr | hut-dwelling-man (`l`); cottager (`i`) |
+| málnyta | milking-stock (`l`); milking animals (`i`) |
 
 Place names stand in the Norse nominative in `l` and `i` (Vǫllr, Rangárvellir, Laxárdalr, Hvítá, Vík).
 

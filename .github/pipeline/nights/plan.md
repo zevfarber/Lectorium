@@ -910,6 +910,7 @@ repository is the state, never this table. Run it rather than trusting what is w
 | Night 677 | P1969L20–P1971L15 | published 2026-12-26 (unattended), 32 sense units (no verse), drafted by one helper + 1 review by another helper; +49 glossary entries, 10 extended; one misprint corrected. ʿAjīb and Gharīb, continued |
 | Night 678 | P1971L16–P1973L10 | published 2026-12-26 (unattended), 32 sense units (no verse), drafted by one helper + 1 review by another helper; +46 glossary entries, 11 extended; two misprints corrected. ʿAjīb and Gharīb, continued |
 | Night 679 | P1973L11–P1975L02 | published 2026-12-26 (unattended), 31 sense units (no verse), drafted by one helper + 1 review by another helper; +40 glossary entries, 7 extended; four misprints corrected. ʿAjīb and Gharīb, continued |
+| Night 680 | P1975L03–P1977L15 | published 2026-12-26 (unattended), 49 sense units (11 of verse), drafted by one helper + 1 review by another helper; +86 glossary entries, 12 extended; one misprint corrected; a new tale begins at P1976L16 (ʿAbd Allāh ibn Maʿmar and ʿUtba). ʿAjīb and Gharīb, continued |
 
 A night runs 84–224 archived lines (about 5½ printed pages), so eight transcribed pages yield
 roughly one and a half nights. Eight units are waiting as of 2026-09-18, so the next several

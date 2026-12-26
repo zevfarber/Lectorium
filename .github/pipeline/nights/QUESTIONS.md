@@ -6513,3 +6513,14 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Qurʾān 71:23, 6:125 and 79:32 were opened; that the first idol's name is also read Wudd is from memory.
 - Advisory weighed: none. The threat to burn those who refuse Islam is translated plainly. Nothing is skipped.
 - Nothing waits on the owner.
+
+## Night 633 (P1870L19–P1873L04, prepared 2026-12-26, unattended, extra run)
+- Drafted by one helper; reviewed once by a second, in one pass, who translated the Arabic before reading the draft's English. A third helper published it: read the finished English once and ran the checks, but did not compare it with the pages or the Arabic again.
+- Two misprints corrected: P1871L13 اركبوباجمعكم > اركبواباجمعكم; P1871L16 اسولااق > الاسواق. The second was enlarged in both copies by the drafter, the first seen on our half-page image only.
+- P1871L05 اسبانير المدائن: read 'Asbānīr of al-Madāʾin'. Le Strange, Lands of the Eastern Caliphate (1905), p. 34, has Asbānbur among the towns of al-Madāʾin, with the great palace in it; in Arabic the names differ only in dots, and the note calls it 'probably' the one meant. Night 630, as published, has Isbānīr, and Asbānbar in its note (see Night 632).
+- P1872L02 رمى الديباج: 'laid down brocade' is our reading of 'threw brocade' (noted). خرد شاه: Khirad Shāh, a guess (noted).
+- P1872L18 احسن: 'fairer'; 'better' is possible. P1872L19–L20 ومالها: 'she has no husband', put in English as 'shall have'.
+- Changed in review: the notes on al-Madāʾin, the brocade and the half-rhyme al-khabar – al-khayr; eleven glossary extensions added or rewritten.
+- Looked at by the reviewer: all the pages, half a page at a time; no line enlarged by the reviewer. The drafter enlarged three lines in both copies.
+- Advisory weighed: none. Nothing is skipped.
+- Nothing waits on the owner.

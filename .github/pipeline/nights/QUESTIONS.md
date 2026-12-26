@@ -6470,6 +6470,7 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - P1865L18 سِيْمَتُهَا: kept, 'their mark'; شيمتها, 'their nature', is possible and is named in the note.
 - P1864L09 لَهَيْبُ and P1865L17 وَلَمَ: verse vowels kept as printed; the romanisation gives lahību and wa-lam, and the notes say so.
 - P1865L22 والعديد: kept, 'lamenting', the mourners' word. P1864L21 لاسقينهم: kept, la-asqiyannahum. P1865L12 اسبانير: vowelled Isbānīr; the vowels are ours.
+- Changed after publication, 2026-12-26, with Night 637: P1865L12 اسبانير is now vowelled Asbānīr, as in Nights 632 and 633 (text, romanization, both English lines, note, glossary; the entry for Isbānīr is taken out), and the note names Asbānbur (Le Strange, see Night 633) for Asbānbar. The note in Night 632 now says ‘as in Night 630’. This settles what Night 632 left open. The checks were run again on Nights 630 and 632: PASS.
 - The Qurʾān references (55:48, 55:52, 56:30–32) and the notes on Asbānbar and the Daylamites rest on general knowledge; no source was opened.
 - Advisory weighed: none. Nothing is skipped.
 - Nothing waits on the owner.
@@ -6576,4 +6577,16 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Looked at by the reviewer: all the pages, half a page at a time; enlarged in both copies P1880L18, L19, L20.
 - The Qurʾān references (1:2, 18:45, 20:47, 36:82, 38:31, 54:31) were compared with the Arabic by the drafter, not again by the reviewer. The notes on letters to unbelievers, blue eyes and jaḥjāḥ rest on general knowledge; no source was opened.
 - Advisory weighed: none. A ghoul kills, roasts and eats a giant, translated plainly. Nothing is skipped.
+- Nothing waits on the owner.
+
+## Night 637 (P1881L12–P1883L11, prepared 2026-12-26, unattended, extra run)
+- Drafted by one helper; reviewed once by a second, who translated the Arabic before reading the draft's English. A third helper published it: read the finished English once and ran the checks, but did not compare it with the pages or the Arabic again.
+- Three misprints corrected: P1881L13 قال > قالت; P1883L06 وامنزج > وامتزج; P1883L07 الجرب > الحرب.
+- P1882L23 وَقرَش: read qarasha, 'he ground (his teeth)', an everyday sense taken from the context (noted); both small strokes stand in both copies.
+- P1881L21: the Arabic does not say whether Gharīb or Jamak puts Islam to the people; left open (noted).
+- P1882L19 ذنب ابي وامي: 'the crime against my father and my mother' (noted). P1882L15 فردِّ and P1883L01 شلّ: the printed marks are kept (noted).
+- Changed in review: the notes on qarasha and on aslim taslam; four new glossary entries reworded, one older entry extended.
+- Looked at by the reviewer: all the pages, half a page at a time; enlarged in both copies P1882L22, L23, P1883L06.
+- Aslim taslam was seen in the letter to Heraclius in al-Bukhārī. The notes on Mayyāfāriqīn, iʿtaqala and Qurʾān 20:47 rest on general knowledge; no source was opened.
+- Advisory weighed: none. Nothing is skipped.
 - Nothing waits on the owner.

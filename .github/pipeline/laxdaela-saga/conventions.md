@@ -172,6 +172,11 @@ Record: `../text-sources.json`.
 | Dǫnustaðir, Steinþórr gróslappi | left; the note explains |
 | Þorsteinn svarti | Þorsteinn the Black |
 | Bollatoptir, Stakkagil, Barmr, Øxnagróf, Ránarvellir, Hamarengi | left; the note explains |
+| Þorgils Hǫlluson | Þorgils Halla's-son (`l`); Þorgils Hǫlluson (`i`) |
+| Þorkell Eyjólfsson | Þorkell Eyjólfr's-son (`l`); Þorkell Eyjólfsson (`i`) |
+| Eyrbyggjar | the Eyrbyggjar (`l`); the people of Eyrr (`i`) |
+| Hǫrðadalr, Áss, Kroppr, Tvídœgra, Fiskivǫtn | left; the note explains |
+| Skǫfnungr | Skǫfnungr (left; the note explains) |
 | Gizorr hvíti | Gizorr the White |
 | Síðu-Hallr | Síðu-Hallr (`l`); Hallr of Síða (`i`) |
 | Guðmundr enn ríki | Guðmundr the Powerful (`l`); the Mighty (`i`) |
@@ -419,6 +424,11 @@ Place names stand in the Norse nominative in `l` and `i` (Raumsdalr, Sunnmœrr, 
 | sveigr | head-cloth | cloth wound about the head |
 | námkyrtill | námkyrtill | gown (note) |
 | hǫfuðsbani | head-slayer | the one who will be (someone's) death |
+| leiðiorð | leave-word | parting talk |
+| samtýnis | same-homefield | next door |
+| einhleypingr | lone-runner | lone vagabond |
+| heljarmaðr | hell-man | fiend |
+| lyfsteinn | healing-stone | healing stone |
 | koma fyrir (of a man) | come for | pay for (note: be killed in return) |
 
 The famous exchange near the end (Guðrún and her son Bolli) is known in English almost word for word: build it from the grammar alone.

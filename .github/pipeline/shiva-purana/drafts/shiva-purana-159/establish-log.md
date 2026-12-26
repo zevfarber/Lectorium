@@ -20,3 +20,6 @@ Two independent readings of the whole chapter on the strongest model, 2026-12-26
 
 ## Footnote of the print (n0540), not in the text
 - 1, over °भ्यहनद् (v. 11): शब्लुगभाव आर्षः.
+
+## Drafter's comparison (2026-12-26)
+The drafter compared the whole text once more with n0539 to n0542 on enlarged strips (r1/strips130.py), without closer crops: no difference. V. 19 चख्नतुः is the regular dual perfect of khan, no misprint.

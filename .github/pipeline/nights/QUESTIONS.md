@@ -7429,3 +7429,15 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Looked at by the reviewer: all the pages, half a page at a time; the seven verse lines and P2005L18, P2005L19, P2007L06 beside the Toronto copy.
 - From memory only: Muʿāwiya's dates.
 - Nothing waits on the owner.
+
+## Night 692 (P2008L03–P2009L22, prepared 2026-12-26, unattended, extra run)
+- Drafted by one helper; reviewed once by a second, who translated the Arabic before reading the draft's English. Published by a third on 2026-12-26, who ran the checks and read the finished English once, without the page images.
+- One tale, the Bedouin before Muʿāwiya, continued. Title from the page heading of pp. 399–400.
+- Misprints corrected (emend.json, 2), seen in both copies: P2009L04 سوقع (موقع), P2009L19 واصطكث (واصطكت).
+- P2009L05 وعليّ منكرا: munkiran, 'finding fault with me' (ankara ʿalā in Lane); 'denying my claim' is possible, noted.
+- P2009L06 واستوى بي الريح: kept as printed; 'set me down' is a guess and the note says so. The words around it echo Qurʾān 22:31, where the verb is another.
+- P2009L20 بن الحكم without alif, kept, noted.
+- Verse as printed, noted: P2008L09 (missing vowels, final sukūn), L10 الْاَرَضِ, L11 اَيْسرُهُ, L12 لِخُصُوْمْتِئ and يَعْدِلً; P2009L15 الطَّبِيْبُِ and يُحَارُ, L16 فُوْأَدِيَ, L17 تَهْطَلُ. P2008L13 مَنِيَّتيْ only in the glossary.
+- P2009L10–L11 (the husband tormented until he divorces) weighed under rule 0a and kept: one sentence, nothing described. No advisory.
+- Looked at by the reviewer: both pages, half a page at a time; the ten verse lines and six prose lines beside the Toronto copy.
+- Nothing waits on the owner.

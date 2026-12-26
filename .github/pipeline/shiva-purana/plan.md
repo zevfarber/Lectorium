@@ -147,8 +147,8 @@
 | shiva-purana-141 |  |  | published |
 | shiva-purana-142 |  |  | published |
 | shiva-purana-143 |  |  | established |
-| shiva-purana-144 |  |  | todo |
-| shiva-purana-145 |  |  | todo |
+| shiva-purana-144 |  |  | established |
+| shiva-purana-145 |  |  | established |
 | shiva-purana-146 |  |  | todo |
 | shiva-purana-147 |  |  | todo |
 | shiva-purana-148 |  |  | todo |

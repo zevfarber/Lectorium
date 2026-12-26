@@ -169,6 +169,7 @@ Record: `../text-sources.json`.
 | Þórhǫllusynir, Ósvífrssynir, Óláfssynir | Þórhalla's-sons (`l`); the sons of Þórhalla (`i`), and so on |
 | Hólmgǫngu-Ljótr, Auðun festargarmr | Duel-Ljótr, Auðun Chain-Dog |
 | Víðdœlir | Víðidalr-men (`l`); the men of Víðidalr (`i`) |
+| Dǫnustaðir, Steinþórr gróslappi | left; the note explains |
 | Gizorr hvíti | Gizorr the White |
 | Síðu-Hallr | Síðu-Hallr (`l`); Hallr of Síða (`i`) |
 | Guðmundr enn ríki | Guðmundr the Powerful (`l`); the Mighty (`i`) |
@@ -401,5 +402,11 @@ Place names stand in the Norse nominative in `l` and `i` (Raumsdalr, Sunnmœrr, 
 | lúka upp gerðum | close up awards | announce the terms (note) |
 | ferjandi | to-be-ferried | (one who) may be given passage abroad (note) |
 | ógildr | without-compensation | for whom nothing is to be paid |
+| taka e-m vist | take lodging for | find (someone) a place |
+| taka hús á e-m | take houses on | surround in his house |
+| mannfýla | rascal | wretch |
+| kappsmaðr | man-of-zeal | man of (very) great pride |
+| mœðgin | mother-and-son | mother and son |
+| auðkvisi | degenerate | failure (in a family) |
 
 The famous exchange near the end (Guðrún and her son Bolli) is known in English almost word for word: build it from the grammar alone.

@@ -216,8 +216,8 @@
 | shiva-purana-210 |  |  | established |
 | shiva-purana-211 |  |  | established |
 | shiva-purana-212 |  |  | established |
-| shiva-purana-213 |  |  | todo |
-| shiva-purana-214 |  |  | todo |
+| shiva-purana-213 |  |  | established |
+| shiva-purana-214 |  |  | established |
 | shiva-purana-215 |  |  | todo |
 | shiva-purana-216 |  |  | todo |
 | shiva-purana-217 |  |  | todo |

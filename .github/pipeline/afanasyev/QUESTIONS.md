@@ -924,3 +924,6 @@
 - po-shchuchyemu-velenyu: «по̀мѣряйся» (p. 231) has a stroke over the first о much thinner than the other accents of the page; given as an accent, probable only (the usual stress is помѣ́ряйся).
 - letuchiy-korabl-1: «кугь соломы» (p. 140): the letter is filled with ink; read as г, a misprint for «куль», against a reader who took it for a damaged л. The corrected text is the same either way.
 - molozhavye-yabloki-i-zhivaya-voda-a: «нриставилъ» (p. 45) is read with н, a misprint for «приставилъ»; a п filled with ink cannot be quite excluded. The corrected text is the same either way.
+- zhar-ptitsa-i-sery-volk-4: «Тогда-Василій-царевичъ» (p. 132) has a stray hyphen after «Тогда»; kept as printed, because the validator refuses a correction that makes two words of one. The modern line should separate them, and the unit’s note should say so.
+- zhar-ptitsa-i-sery-volk-1: «онѝ» (p. 123) has a mark thinner than the other accents of the page; given as an accent, probable only.
+- molozhavye-yabloki-i-zhivaya-voda-c: «краса-черная» (p. 67): the second letter is damaged; read as е with a broken cross-stroke, against a reader who took it for о («чорная»).

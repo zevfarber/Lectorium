@@ -744,6 +744,22 @@ Record: `../text-sources.json`.
 | verja lýriti | forbid by-a-ban (`l`); forbid by lawful ban (`i`) |
 | láta dœma (vǫrnina) | let judge (`l`); have (the defence) put to judgment (`i`) |
 | hvárirtveggju váttarnir | both-sets-of the-witnesses (`l`); both sets of witnesses (`i`) |
+| vefengja dóm / mál (part 091) | divide on (`l`); have the court (declared) divided (`i`) |
+| varða fjǫrbaugsgarð | be punishable with life-ring-yard (`l`); (claim, carry) the lesser outlawry (`i`) |
+| fjǫrbaugr / alaðsfestr | the-life-ring / the-sustenance-pledge (`l`); the life-ring / the pledge for his keep (`i`) |
+| festum helgandi | by-mooring-ropes to-be-hallowed (`l`); protected at its (the ship's) moorings (`i`) |
+| féránsdómr | the-court-of-confiscation (`l`); the court of confiscation (`i`) |
+| alsekr skógarmaðr | a wholly-guilty forest-man (`l`); a full outlaw in every respect (`i`) |
+| til sekðar fullrar (charge for the lesser outlawry) | to outlawry full (`l`); for the full penalty of outlawry (`i`); for the greater, “full outlawry” |
+| stefna lǫgstefnu | summon with-a-lawful-summons (`l`); give a lawful summons (`i`) |
+| sǫnnunarmenn | confirming-men (`l`); oath-helpers (`i`) |
+| fimtardómseiðr | the-Fifth-Court's-oath (`l`); the oath of the Fifth Court (`i`) |
+| þegnskapr (in an oath) | free-man's-honour (`l`); honour as free men (`i`) |
+| finna fé (til laga né til ólaga) | find money (to law nor to un-law) (`l`); pay money (for a lawful end or for an unlawful one) (`i`) |
+| Þingvallarbúar | Þingvǫllr-neighbours (`l`); neighbours of Þingvǫllr (`i`) |
+| illu heilli | with-ill omen (`l`); an unlucky hour (`i`) |
+| verða fyrri at bragði | become sooner at the-move (`l`); move before (`i`) |
+| koma fyrir lítit | come for little (`l`); do little good (`i`) |
 
 Place names stand in the Norse nominative in `l` and `i` (Vǫllr, Rangárvellir, Laxárdalr, Hvítá, Vík).
 

@@ -7153,3 +7153,14 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Changed in review: two lines of English, one note, one gloss reworded, one extension taken out.
 - From memory only: Qurʾān 22:14 and 36:82; minqāsh as a tool; the Georgians as Christians; the Oxus running into the Aral; markab as masculine; ramath.
 - Nothing waits on the owner.
+
+## Night 673 (P1962L13–P1964L07, prepared 2026-12-26, unattended, extra run)
+- Drafted by one helper; reviewed once by a second, who translated the Arabic before reading the draft's English. A third helper published it: read the finished English once and ran the checks, but did not compare it with the pages or the Arabic again. Nothing is skipped; no advisory. No misprint found.
+- P1962L15 الكرج: al-Kurj, the Georgians, as in Night 672 (the vowels are ours).
+- P1964L01 يا خجلتاه * من الذي يراني: read min, 'my shame before Him who sees me', after خجلتي من ربي (P729L10). The draft had man, 'who is it that sees me?'; the note gives both.
+- P1963L07 فقال نحبسه: no speaker is named; given to the vizier because of P1963L17 (noted). P1963L20 لما حبس غريبا … قعد: the king shuts up, Gharīb sits (noted).
+- P1963L22 المؤكل is printed with a hamza for الموكل, in both copies: kept, noted. علي there is read ʿalā.
+- P1963L12 والابواب مغلقة: read as nominative, 'while the doors were shut'; an accusative after wajadnā is possible.
+- Looked at by the reviewer: all the pages, half a page at a time; six lines beside the Toronto copy.
+- From memory only: naḥr as the cut at the base of the throat; qubba as a small domed building.
+- Nothing waits on the owner.

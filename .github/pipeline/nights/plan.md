@@ -925,6 +925,7 @@ repository is the state, never this table. Run it rather than trusting what is w
 | Night 692 | P2008L03–P2009L22 | published 2026-12-26 (unattended), 35 sense units (ten verse lines), drafted by one helper + 1 review by another helper; +94 glossary entries, 20 extended; two misprints corrected. The Bedouin before Muʿāwiya, continued |
 | Night 693 | P2010L01–P2013L16 | published 2026-12-26 (unattended), 59 sense units (fifteen verse lines), drafted by one helper + 1 review by another helper; +192 glossary entries, 14 extended; two misprints corrected; a new tale begins at P2012L13 (Ḥusayn al-Khalīʿ and the Woman of Basra). The Bedouin before Muʿāwiya ends / Ḥusayn al-Khalīʿ and the Woman of Basra begins |
 | Night 694 | P2013L17–P2015L07 | published 2026-12-26 (unattended), 26 sense units (two verse lines), drafted by one helper + 1 review by another helper; +63 glossary entries, 8 extended; one misprint corrected. Ḥusayn al-Khalīʿ and the Woman of Basra, continued |
+| Night 695 | P2015L08–P2018L09 | published 2026-12-26 (unattended), 56 sense units (no verse), drafted by one helper + 1 review by another helper; +147 glossary entries, 21 extended; six misprints corrected; a new tale begins at P2017L12 (Isḥāq al-Mawṣilī, the Girl and the Blind Man). Ḥusayn al-Khalīʿ and the Woman of Basra ends / Isḥāq al-Mawṣilī, the Girl and the Blind Man begins |
 
 A night runs 84–224 archived lines (about 5½ printed pages), so eight transcribed pages yield
 roughly one and a half nights. Eight units are waiting as of 2026-09-18, so the next several

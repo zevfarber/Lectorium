@@ -33,4 +33,4 @@ Second pass, over the half pages, the units and the glossary: nothing further.
 
 ## Publishing (third helper)
 - Installed on main as it stood on 2026-12-26 at 20:53 UTC (koshchey-bezsmertnoy-v8-1 already published; gusi-lebedi, kroshechka-khavroshechka, sivko-burko and kosoruchka not): 72 new entries, 3 broadened, 7 overrides; build made (no correction to apply) and validator PASS (81 units, 798 words).
-- The publisher drafted and reviewed nothing here. It read the English, the notes, the new and broadened entries and the whole modern line through once and changed nothing. It did not look at the pages, and did not look anything up.
+- The publisher drafted and reviewed nothing here. It read the running English (not the literal lines), the notes, the new and broadened entries and the whole modern line through once and changed nothing. It did not look at the pages, and did not look anything up.

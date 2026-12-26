@@ -183,6 +183,7 @@ Record: `../text-sources.json`.
 | Húnbogi enn sterki | Húnbogi the Strong |
 | Þorbjarnarson | Þorbjǫrn's-son (`l`); Þorbjarnarson (`i`) |
 | Vestfirðingar | Westfirthers (`l`); the men of the West Quarter (`i`) |
+| England (farm) | England (left; the note explains) |
 | Sópandaskarð, Langavatnsdalr, Eyjarvað, Bakkavað, Norðrá, Bœr, Reykjardalr | left; the note explains |
 | Gizorr hvíti | Gizorr the White |
 | Síðu-Hallr | Síðu-Hallr (`l`); Hallr of Síða (`i`) |
@@ -462,6 +463,10 @@ Place names stand in the Norse nominative in `l` and `i` (Raumsdalr, Sunnmœrr, 
 | hekla | hekla | short cloak (note) |
 | spangabrynja | plate-coat | coat of plates |
 | víkingligsti | the most-viking-like | every bit a viking |
+| taka á e-m selit | take on someone the shieling | surround in the hut |
+| skolli | the fox | the fox |
+| atgeirr | atgeirr | atgeirr (note; as in Njáls saga) |
+| klækisverk | coward's-deed | shameful deed |
 | koma fyrir (of a man) | come for | pay for (note: be killed in return) |
 
 The famous exchange near the end (Guðrún and her son Bolli) is known in English almost word for word: build it from the grammar alone.

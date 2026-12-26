@@ -6140,3 +6140,14 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - دائرة الفلك is 'the Circle of the Heavens' and المكحلة 'the kohl-jar'; the Red King is al-Malik al-Aḥmar. Later nights should keep these.
 - No dictionary was opened: the notes on raṣad, shamardal, insiyāb, abṭan and the Red King rest on general knowledge. The part label is ours. No advisory: nothing is skipped.
 - Nothing waits on the owner.
+
+## Night 611 (P1812L15–P1813L16, prepared 2026-12-26, unattended)
+- Drafted by the publisher; reviewed once by an independent helper, whose 4 points were all applied.
+- Misprint corrected (emend.json): P1812L22 أذا (اذا), seen in our scan.
+- Transcription slip corrected (emend.json): P1812L18, where the archive has جاوني, is جاءني on the page: the sign has the shape of the free-standing hamza in ابناء two lines below, not of a wāw. The archive itself is unchanged.
+- Not certain, kept as printed and noted: P1813L15 محبور القلب, listed above as a probable misprint for مجبور, is read 'glad of heart', since the edition also has محبور الخاطر at P647L17 and P1823L04.
+- P1813L01 ويرِميه: the kasra that stands in the gap of the lost ر is not kept in the pointing, which is the usual yarmīhi; the note tells the reader of it.
+- P1812L22 بركه is left without its dots, as the edition's ه for ة. فاس and مكناس are pointed as diptotes, Fāsa and Miknāsa; later nights should keep the same forms.
+- P1812L19 تقويم is read as a reckoning from the stars, and على وجه (P1812L20, P1813L13) as 'through the presence and luck of'. No dictionary was opened: the notes on these, on ghalbān and on 'on my neck' rest on general knowledge.
+- The part label is ours. No advisory: nothing is skipped.
+- Nothing waits on the owner.

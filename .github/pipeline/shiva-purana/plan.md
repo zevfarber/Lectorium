@@ -168,11 +168,11 @@
 | shiva-purana-162 |  |  | established |
 | shiva-purana-163 |  |  | established |
 | shiva-purana-164 |  |  | established |
-| shiva-purana-165 |  |  | todo |
-| shiva-purana-166 |  |  | todo |
-| shiva-purana-167 |  |  | todo |
-| shiva-purana-168 |  |  | todo |
-| shiva-purana-169 |  |  | todo |
+| shiva-purana-165 |  |  | established |
+| shiva-purana-166 |  |  | established |
+| shiva-purana-167 |  |  | established |
+| shiva-purana-168 |  |  | established |
+| shiva-purana-169 |  |  | established |
 | shiva-purana-170 |  |  | todo |
 | shiva-purana-171 |  |  | todo |
 | shiva-purana-172 |  |  | todo |

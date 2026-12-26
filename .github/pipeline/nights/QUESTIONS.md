@@ -7321,3 +7321,16 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Looked at by the reviewer: all the pages, half a page at a time; the ten verse lines enlarged; four lines beside the Toronto copy.
 - From memory only: Yūnus al-Kātib a singer of the eighth century; al-Walīd ibn Yazīd caliph in 743, killed in 744.
 - Nothing waits on the owner.
+
+## Night 686 (P1992L07–P1994L14, prepared 2026-12-26, unattended, extra run)
+- Drafted by one helper; reviewed once by a second, who translated the Arabic before reading the draft's English. A third helper published it: read the finished English once and ran the checks, but did not compare it with the pages or the Arabic again.
+- The tale of Hārūn al-Rashīd and the girls ends in it and the tale of al-Aṣmaʿī and the three girls begins (P1994L05). Title from the page heading of pp. 382–384.
+- Misprint corrected (emend.json, 1), seen in both copies: P1994L09 لرسلوا (ارسلوا). ليرسلوا, with a letter lost, would give nearly the same sense.
+- Verse as printed, noted: P1992L13 اَسَتَرِيْحَ, P1992L18 قُوَلِيْ, P1993L04 لَطَيْفِكِ; the romanization gives what is meant.
+- P1993L01 سداد: 'a right road' is a guess, and the note says so.
+- P1993L16 الانعام: read inʿām, 'bounty'; anʿām, 'cattle', is as good (noted).
+- P1994L05 وحكى: read ḥukiya, like the heading P1991L17. P1994L10 اعلم: read as passive, uʿlima.
+- Weighed under §0a: the marriage is told in one plain phrase and nothing says that the girl is a child; nothing skipped, no advisory.
+- Looked at by the reviewer: all the pages, half a page at a time; the twelve verse lines enlarged; one line beside the Toronto copy.
+- From memory only: al-Aṣmaʿī of Baṣra, died about 830; the chief's tent in the middle of the camp.
+- Nothing waits on the owner.

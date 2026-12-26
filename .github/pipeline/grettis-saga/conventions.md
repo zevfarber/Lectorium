@@ -418,6 +418,9 @@ Place names stand in the Norse nominative in `l` and `i` (Upplǫnd, Rogaland, H�
 | vápnaþing | weapon-assembly | inspection of weapons |
 | gjaldkeri, ráðsmenn (of a town) | bailiff, councilmen | bailiff, councilmen |
 | dybliza | dungeon | dungeon |
+| garðshúsfreyja | yard-housewife | lady who owns a house and yard |
+| Spes | Spes (the note explains) |
+| svarkr | proud-woman | proud woman |
 | Gǫnguskarðsóss, Hæringshlaup | left, in the nominative (the note explains) |
 | Steinn mjǫksiglandi | Steinn Much-Sailing |
 | Þórir haustmyrkr | Þórir Autumn-Dark |

@@ -165,6 +165,8 @@ Record: `../text-sources.json`.
 | Hvítadalr, Svínadalr | left; the note explains |
 | Án hrísmagi | Án Brushwood-Belly |
 | Hafragil, Mjósyndi, Norðrsel | left; the note explains |
+| Hafratindar, Skorey | left; the note explains |
+| Þórhǫllusynir, Ósvífrssynir, Óláfssynir | Þórhalla's-sons (`l`); the sons of Þórhalla (`i`), and so on |
 | Gizorr hvíti | Gizorr the White |
 | Síðu-Hallr | Síðu-Hallr (`l`); Hallr of Síða (`i`) |
 | Guðmundr enn ríki | Guðmundr the Powerful (`l`); the Mighty (`i`) |
@@ -386,5 +388,11 @@ Place names stand in the Norse nominative in `l` and `i` (Raumsdalr, Sunnmœrr, 
 | svínsminni | pig's-memory | a pig's memory (note: a short one) |
 | við annan mann | with second man | with one other (man) |
 | sitja fyrir | sit before | lie in wait for |
+| fyrirsát | ambush | ambush |
+| níðingsverk | nithing's-deed | a vile deed (note) |
+| lýsa vígi á hendr sér | declare killing on hands to-himself | declare oneself the killer (note) |
+| nón | nones | mid-afternoon (note) |
+| eptirmál | after-suit | the right to seek redress for a killing |
+| jarðhús | earth-house | underground hiding-place |
 
 The famous exchange near the end (Guðrún and her son Bolli) is known in English almost word for word: build it from the grammar alone.

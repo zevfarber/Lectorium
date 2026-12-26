@@ -149,10 +149,10 @@
 | shiva-purana-143 |  |  | published |
 | shiva-purana-144 |  |  | established |
 | shiva-purana-145 |  |  | established |
-| shiva-purana-146 |  |  | todo |
-| shiva-purana-147 |  |  | todo |
-| shiva-purana-148 |  |  | todo |
-| shiva-purana-149 |  |  | todo |
+| shiva-purana-146 |  |  | established |
+| shiva-purana-147 |  |  | established |
+| shiva-purana-148 |  |  | established |
+| shiva-purana-149 |  |  | established |
 | shiva-purana-150 |  |  | todo |
 | shiva-purana-151 |  |  | todo |
 | shiva-purana-152 |  |  | todo |

@@ -7260,3 +7260,15 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Looked at by the reviewer: all the pages, half a page at a time; nine lines beside the Toronto copy.
 - From memory only: the proverb of the two leaf-gatherers; al-Ḥubāb; the Mosque of the Confederates; Hajar; al-Samāwa; wars; the dowry 'of the like'; the dates of al-Ḥajjāj, ʿAbd al-Malik and ʿAbd Allāh ibn Ṭāhir.
 - Nothing waits on the owner.
+
+## Night 682 (P1981L20–P1983L09, prepared 2026-12-26, unattended, extra run)
+- Drafted by one helper; reviewed once by a second, who translated the Arabic before reading the draft's English. A third helper published it: read the finished English once and ran the checks, but did not compare it with the pages or the Arabic again.
+- The tale of Hind and al-Ḥajjāj ends here; 683 begins another, without a heading.
+- Misprints corrected (emend.json, 2): P1982L09 الحجاح and P1982L11 الححاج (both الحجاج).
+- Verse is as printed; the romanization gives the forms meant (noted): P1982L20 هِنُد, تَسْهَرِيْنِ; L22 نُبَالِيَ, اَرَوَاحُنَا.
+- P1982L06 القذي: dotted, kept (noted). The caliph's joke there is broad; it is translated plainly.
+- P1983L03 البلد: the stroke of the د is broken in both copies; read as archived.
+- Kept joined: وتهزأبه.
+- Looked at by the reviewer: all the pages, half a page at a time; two lines and part of a third beside the Toronto copy.
+- From memory only: ballāna, a bath-attendant.
+- Nothing waits on the owner.

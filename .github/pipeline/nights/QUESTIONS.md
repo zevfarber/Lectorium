@@ -7296,3 +7296,16 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Looked at by the reviewer: all the pages, half a page at a time; eight lines beside the Toronto copy.
 - From memory only: Sulaymān's dates (715–717) and governorship of Palestine; Rabaʿī as 'of Rabīʿa'; Qurʾān 20:72.
 - Nothing waits on the owner.
+
+## Night 684 (P1986L01–P1990L09, prepared 2026-12-26, unattended, extra run)
+- Drafted by one helper; reviewed once by a second, who translated the Arabic before reading the draft's English. A third helper published it: read the finished English once and ran the checks, but did not compare it with the pages or the Arabic again.
+- **Title:** the tale of Khuzayma and ʿIkrima, with which the night opens; Yūnus the Scribe begins at P1988L01 and gives 685 its title. The part name has both.
+- Misprints corrected (emend.json, 4 entries for 3 places), seen in both copies: P1986L21 مانا لك (ما نالك, the space misplaced); P1987L20 وأٰزريجان (وأٰزربيجان); P1988L03 كاون (وكان).
+- P1988L12, L15 واسقاه: who pours for whom is not said; probably the youth for Yūnus (noted).
+- P1988L18 قلت and P1990L02 لي: the story slips into the first person; kept (noted).
+- P1988L21 ما بقيت is read baqītu, 'as long as I live'; baqīta, 'as long as you live', is as possible (not noted for the reader).
+- P1989L18–L19: the heir is called al-Walīd ibn Sahl; in history he was al-Walīd ibn Yazīd (noted).
+- Kept as printed: وارمانيه, والحيأ, ورأها, ما له; joined: واضرّبه, ماتريد, ياعكرمة, مالم, اوتكون, الاميران.
+- Looked at by the reviewer: all the pages, half a page at a time; both verses and some lines of prose beside the Toronto copy.
+- From memory only: Yūnus as a singer of Medina; Hishām's dates; al-Walīd ibn Yazīd; al-Ramla founded by Sulaymān; nabīdh.
+- Nothing waits on the owner.

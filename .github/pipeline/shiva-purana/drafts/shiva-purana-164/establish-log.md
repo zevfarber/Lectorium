@@ -22,3 +22,6 @@ Two independent readings of the whole chapter on the strongest model, 2026-12-26
 ## Footnotes of the print, not in the text
 - n0553: 1, over स्ववृषात् (v. 26): स्वधर्मात्सतीत्वरूपात्.
 - n0554: 1 and 2, over वनस्पत्यस्त्रयो (v. 46): यणार्षः; पुंस्त्वमार्षम् (the dot of पुं is not seen in print).
+
+## Looked at once more by the drafter (26 Dec 2026)
+- The leaves were read against this text once more on enlarged strips, at reading speed and without new close crops: no difference.

@@ -888,3 +888,9 @@
 - lisichka-sestrichka-i-volk: the long footnote with three other tellings (pp. 20–22) is summed up in the note of unit 38, not translated in full. The stress of повыбросала (given as повы́бросала) is not confirmed.
 - koshchey-bezsmertnoy-v2-2, unit 60 (p. 251): «колдася ужь кличутъ кличъ»; Afanasyev’s footnote gives only “когда”. Translated from the context as “for ever so long”, and marked as a guess in the note and the glossary.
 - English spelling: “Koshchei” in every title (parts.json changed for v2-1, v2-2, v7, v8).
+
+## 2026-12-26 · teremok-myshki, telpushok, moroz-solntse-i-veter, muzhik-medved-i-lisa, norka-zver established
+- telpushok: «ляжь па лапату» (p. 41) has a clear п; corrected to «на лапату» (‘lie down on the shovel’), as the tale has «на» for ‘on’ elsewhere. The first «ряку» (p. 40) is worn and read я from its remains; a thick stroke over «такъ» (p. 40) is taken for a speck.
+- norka-zver-1: «паидя» (p. 49, no breve; «пайдя» is probably meant) and «атходтя» (p. 49) are kept as printed, being possible misprints and not certain ones. «звить» (p. 48) has a worn и that looks like п.
+- norka-zver-2: «акъ на томъ свѣтѣ» (p. 52) is corrected to «якъ»; «вашовъ» (p. 52) is kept as a dialect form (‘went in’).
+- moroz-solntse-i-veter: the Latin letters j and h of the print are kept as Latin letters inside the Cyrillic words.

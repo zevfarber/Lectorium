@@ -7081,3 +7081,17 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Looked at by the reviewer: all the pages, half a page at a time; beside the Toronto copy P1949L21, L22, P1950L08.
 - From memory only: jāmiʿ as the mosque of the Friday prayer.
 - Nothing waits on the owner.
+
+## Night 667 (P1950L12–P1952L23, prepared 2026-12-26, unattended, extra run)
+- **Weighed under §0a and kept: P1952L10–L18.** Rustam reports how Fakhr Tāj's father had her bound and examined by midwives, who said her virginity was gone. No sexual act is told, the tale gives no age for her (archive P1840–P1955 searched for words of age), and the passage is the reason for her death. Nights 634, 659 and 666 leave out only the lines on the wedding nights themselves and keep what refers to them. Against it: it refers back to the night left out in 634, when Gharīb was about fifteen. A judgment, and reversible; the smallest run would be P1952L16–L17. Nothing is skipped; no advisory.
+- Drafted by one helper; reviewed once by a second, who translated the Arabic before reading the draft's English. A third helper published it: read the finished English once and ran the checks, but did not compare it with the pages or the Arabic again.
+- Misprints corrected (emend.json, 3), seen in both copies: P1950L21 ومثسيا (ومشيا), P1951L09 قاتوا (فاتوا), P1952L21 جيجون (جيحون).
+- P1951L18 فهّم: both copies print the shadda over the h; we set it over the m, hamma (noted). No emend entry, since only a mark moves.
+- P1952L19 فتبقَ: the a over the ق is printed, the last long vowel is not; kept. 'You remain', of the king, is possible (noted).
+- P1950L22 من هذا العسكر: read man, 'who is this army'; min is possible. P1951L04 الحصن: taken as Saʿdān's castle (noted). P1952L20 ابعدابها: read ubʿudā bihā; abʿidā is possible.
+- Suhaym is with Gharīb although he was left as sultan of Babylon (noted).
+- Changed in review: two lines of English, one gloss reworded, one extension taken out.
+- Looked at by the reviewer: all the pages, half a page at a time; beside the Toronto copy P1950L21, P1951L18, P1952L16, L19, L21.
+- From memory only: the Quran's words on creating and shaping, and ḥizb Allāh; Rustam as the hero of Persian legend; dhubāb of a sword; libās as drawers.
+- At publishing: the note on P1950L17 now also says that Night 661 has Fakhr Tāj at Kūfa, which does not go with what Rustam tells here. The contradiction is the edition's own.
+- Nothing waits on the owner.

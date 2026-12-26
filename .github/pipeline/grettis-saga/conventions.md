@@ -371,6 +371,11 @@ Place names stand in the Norse nominative in `l` and `i` (Upplǫnd, Rogaland, H�
 | heptisax | shaft-sword | shaft-sword |
 | undir forsinn, undir forsinum | under the-waterfall | behind the waterfall (where the cave is meant) |
 | landhreinsun | land-cleansing | cleansing of the land |
+| Breiðabólstaðr, Sǫkkólfsdalr, Austrá, Vatnsskarð, Reykjaskarð, Sæmundarhlíð, Langholt, Glaumbœr, Reynines, Reykir (on Skagafjǫrðr) | left, in the nominative (the note explains) |
+| Bǫrkr enn digri | Bǫrkr the stout | Bǫrkr the Stout |
+| Glaumr (Þorbjǫrn) | Glaumr | Glaumr (note: ‘noise’) |
+| Skagfirðingar | the-Skagafjǫrðr-people | the people of Skagafjǫrðr |
+| gerningar, forneskja | sorceries, the-old-lore | sorcery, the old craft |
 | Vestfirðir (narrower sense) | left, in the nominative (the note says which) |
 | Áss (in Vatnsdalr) | left, in the nominative (the note explains) |
 | krókaspjót | hooked-spear | hooked spear |

@@ -1754,8 +1754,11 @@
    ],
    "file": "njals-saga-090.json",
    "establish": true,
-   "status": "todo",
-   "after": "þá er þú berr fram vǫrnina.”"
+   "status": "established",
+   "after": "þá er þú berr fram vǫrnina.”",
+   "name": "Eyjólfr’s defence",
+   "closing": "ok gengu þau fram.",
+   "sha256": "da146e45ded5d09aeb07184cdcb87abd76e170110bd4fe6359a334cb9943ee5a"
   },
   {
    "id": "njals-saga-091",
@@ -1770,7 +1773,8 @@
    ],
    "file": "njals-saga-091.json",
    "establish": true,
-   "status": "todo"
+   "status": "todo",
+   "after": "ok gengu þau fram."
   },
   {
    "id": "njals-saga-092",

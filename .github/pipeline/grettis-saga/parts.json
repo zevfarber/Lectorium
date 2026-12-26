@@ -890,8 +890,8 @@
   {
    "id": "grettis-saga-047",
    "seq": 47,
-   "pages": "210–214",
-   "cite": "chapter 59 (part 1 of 2), pp. 210–214",
+   "pages": "210–215",
+   "cite": "chapter 59 (part 1 of 2), pp. 210–215",
    "words": 755,
    "starts": "at the start of chapter 59 on p. 210",
    "ends": "in the middle of chapter 59: at the end of the last numbered sentence that begins on p. 214 and closes a scene or speech (choose the best break near the foot of that page)",
@@ -900,21 +900,28 @@
    ],
    "file": "grettis-saga-047.json",
    "establish": true,
-   "status": "todo",
-   "after": "næstir honum váru."
+   "status": "established",
+   "after": "næstir honum váru.",
+   "name": "Gísli in coloured clothes",
+   "closing": "út með fjallinu.",
+   "sha256": "d83a4b659688405ee1bd602c8630fb121c2f6d25f99fb2fc903b635166d54baa"
   },
   {
    "id": "grettis-saga-048",
    "seq": 48,
-   "pages": "214–217",
-   "cite": "chapter 59 (part 2 of 2), pp. 214–217",
+   "pages": "215–217",
+   "cite": "chapter 59 (part 2 of 2), pp. 215–217",
    "words": 755,
    "starts": "right after the previous part, at the next numbered sentence of chapter 59 (about p. 214)",
    "ends": "at the end of chapter 59, just before chapter 60 on p. 217",
    "chapters": [],
    "file": "grettis-saga-048.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "name": "Gísli runs",
+   "closing": "eða drepinn ella.",
+   "after": "út með fjallinu.",
+   "sha256": "9411286e7dbd092180f8518db79c98770f02379e987ba19cabc89e537f1616e4"
   },
   {
    "id": "grettis-saga-049",
@@ -929,7 +936,11 @@
    ],
    "file": "grettis-saga-049.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "name": "The fight at Grettisoddi",
+   "closing": "þar um vetrinn.",
+   "after": "eða drepinn ella.",
+   "sha256": "c350750c5855ad1fb6f3e3151bab3edac32ad4b321feb5b893e72f1dcc575ce3"
   },
   {
    "id": "grettis-saga-050",
@@ -944,7 +955,11 @@
    ],
    "file": "grettis-saga-050.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "name": "Þórisdalr",
+   "closing": "í ýmsum stǫðum.",
+   "after": "þar um vetrinn.",
+   "sha256": "24aa112844ae715b588a6c129c0e0e40e23c5d66c00262c2e4eedaa31136297a"
   },
   {
    "id": "grettis-saga-051",
@@ -959,7 +974,11 @@
    ],
    "file": "grettis-saga-051.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "name": "Hallmundr’s poem",
+   "closing": "frá honum sǫgð.",
+   "after": "í ýmsum stǫðum.",
+   "sha256": "1e31ab9f33883b923ba8587e94749b2af90605d426b0654437a6e19bc0ad6226"
   },
   {
    "id": "grettis-saga-052",
@@ -975,7 +994,11 @@
    ],
    "file": "grettis-saga-052.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "name": "The haunting at Sandhaugar",
+   "closing": "þar um nóttina.",
+   "after": "frá honum sǫgð.",
+   "sha256": "97d40aab152287668fae99ba0f6651dde31d5cdcf68127ea4e111bf8b1c816bf"
   },
   {
    "id": "grettis-saga-053",
@@ -990,7 +1013,8 @@
    ],
    "file": "grettis-saga-053.json",
    "establish": true,
-   "status": "todo"
+   "status": "todo",
+   "after": "þar um nóttina."
   },
   {
    "id": "grettis-saga-054",

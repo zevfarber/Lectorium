@@ -50,12 +50,12 @@
 | grettis-saga-044 | On Arnarvatnsheiðr | chapters 55–56, pp. 199–204 | published |
 | grettis-saga-045 | The cleft in the rock | chapter 57, pp. 204–207 | established |
 | grettis-saga-046 | The hole through the mountain | chapter 58, pp. 208–210 | established |
-| grettis-saga-047 |  | chapter 59 (part 1 of 2), pp. 210–214 | todo |
-| grettis-saga-048 |  | chapter 59 (part 2 of 2), pp. 214–217 | todo |
-| grettis-saga-049 |  | chapter 60, pp. 217–220 | todo |
-| grettis-saga-050 |  | chapter 61, pp. 220–224 | todo |
-| grettis-saga-051 |  | chapter 62, pp. 224–229 | todo |
-| grettis-saga-052 |  | chapters 63–64, pp. 229–235 | todo |
+| grettis-saga-047 | Gísli in coloured clothes | chapter 59 (part 1 of 2), pp. 210–215 | established |
+| grettis-saga-048 | Gísli runs | chapter 59 (part 2 of 2), pp. 215–217 | established |
+| grettis-saga-049 | The fight at Grettisoddi | chapter 60, pp. 217–220 | established |
+| grettis-saga-050 | Þórisdalr | chapter 61, pp. 220–224 | established |
+| grettis-saga-051 | Hallmundr’s poem | chapter 62, pp. 224–229 | established |
+| grettis-saga-052 | The haunting at Sandhaugar | chapters 63–64, pp. 229–235 | established |
 | grettis-saga-053 |  | chapter 65, pp. 235–238 | todo |
 | grettis-saga-054 |  | chapters 66–67, pp. 238–244 | todo |
 | grettis-saga-055 |  | chapters 68–69, pp. 244–250 | todo |

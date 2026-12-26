@@ -881,3 +881,8 @@
 - ilya-muromets-i-solovey-razboynik-a, -b: the small signs on the dirty pp. 74, 75 and 78 are less sure than the words. «князь Илья-Муромца почтилъ» (p. 77) is kept.
 - sivko-burko-2: «ширянку» (p. 257) is a clear я, corrected to «ширинку». «Записана тамъ-же» points to the collector’s line of an earlier tale, not looked up yet. The English title is now “Sivko, Burko, Prophetic Voronko”, provisional.
 - kosoruchka-1, -2: a closing quotation mark is supplied (p. 55). «поѣ̀димъ» (p. 54) is read with a grave accent; «Помолилась Богу» (p. 57) without a comma (a faint mark between the words, taken for a speck).
+
+## 2026-12-26 · lisichka-sestrichka-i-volk, vasilisa-popovna published
+- vasilisa-popovna: «шелепетье» (pp. 54, 55) is in neither Dahl nor Ushakov. Decided meanwhile: ‘girls’ frippery’, called a guess in the note and the glossary. A dictionary of the Urals or Siberian dialects might settle it.
+- vasilisa-popovna: the stresses of единова, довѣдома, эвдакаго, шелепетья, крыльчикѣ, ягинишна and Тихановъ are not confirmed (marked in the glossary), nor is that of передбанокъ; to be looked at before the voice reads the tale.
+- lisichka-sestrichka-i-volk: the long footnote with three other tellings (pp. 20–22) is summed up in the note of unit 38, not translated in full. The stress of повыбросала (given as повы́бросала) is not confirmed.

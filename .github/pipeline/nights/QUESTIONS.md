@@ -6485,6 +6485,20 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Looked at by the reviewer: all the pages, half a page at a time; enlarged in both copies P1866L16, L17.
 - The notes on ʿimlāq and raṭl rest on general knowledge; no source was opened.
 - Advisory weighed: none; fighting only. Nothing is skipped.
+
+## PDF 1946–1953 (pp. 1924–1931, vol. 3 pp. 315–322, archived 2026-12-26, unattended)
+- **Two readings by two helpers, each blind to the other.** A program compared them: 9 lines differed, 4 of them only in spacing; the typing order of a shadda in الّا and of a small alif in P1930L20 أٰلاف (typed as in the archive) is not counted. A third helper settled them on enlarged crops of our scan beside the Toronto copy, looked in the same way at about thirty-five other places, and then read the whole once more against half-page images of our scan. The untreated scan was not used. The other final ى/ي and the separate final ه/ة were enlarged by the two readers, not again by the third.
+- Settled for the first reader, letters (3 lines): P1927L11 نادي (a thick blob under the bowl in both copies, taken as two dots run together; نادى is meant; still open); P1927L13 غيرّ (the shadda stands over the ر in both copies; غيّر is meant); P1927L20 هذا ليوم (one alif only between the ذ and the ل in both copies; هذا اليوم is meant).
+- Settled for the first reader, printed closed up in both copies and left so (4 lines): P1925L06 قالواسمعا; P1927L01 بماجرى; P1929L14 لوكنا; P1931L05 بمادبر.
+- Settled for the second reader (2 lines): P1925L11 على (a faint bowl with one small tick under it in both copies, no two dots; still open, could be علي); P1929L23 عمان (the head of the ع is closed and round in both copies; a ه at the beginning of a word has a different shape, as in P1928L19 وهما).
+- Changed by the third helper against both readers: P1925L02 حريو (the last letter has the full round head of a و in both copies, unlike the ر of P1927L14 سريري; حرير is meant).
+- Looked at and kept as printed: P1924L04 لملك (الملك is meant; a faint thin upright stands before the ل in our copy, perhaps an alif that took no ink, and nothing in the Toronto copy); P1924L13 مشيابين, closed up; P1926L17 أبائك; P1927L06 ألة; P1929L15 يروج (يروح is meant; the dot is clear in both); P1930L02 مدينه and P1930L04 مائه without dots; P1931L01 يبقي.
+- Looked at and kept, worn or damaged in both copies: P1927L21 برقان (the ق has lost its loop); P1929L04 ووصلت (the ص is broken and looks like ع); P1929L18 المردة (the م is open below); P1924L19 سمع (a small point on the head of the ع, joined to it; not taken as a dot); P1930L08 الوادي and P1931L21 واجمع (the top of the alif is broken off; not taken as a hamza).
+- Looked at and kept, still open: P1925L19 عمى (a blob under the bowl in both copies, smaller than in P1927L11; عمي is meant); P1928L22 على (marks under the bowl in our copy, a dot inside it in the Toronto copy); P1931L02 على and P1931L12 على (one small tick under the bowl in both).
+- Sound in the Toronto copy, marked or damaged in ours: P1924L02 جفيره (specks over the ه); P1925L17 جرى (a double speck under the bowl); P1927L22 فاخطأته; P1929L01 سبقه (a ragged top on the ه); P1929L12 ايام (one dot of the ي in ours).
+- Marks printed on prose words and kept: the shadda of P1924L02 ودبّ, P1927L15 واردّ, P1927L21 وهزّها, P1928L05 درّ, P1928L16 بعدّتي, P1930L04 عدّتهم, of حلّا in P1928L11 and of الّا throughout; the small alif of P1924L03 ثلٰثة, P1928L01 الأٰخر, P1928L21 ثلٰثين, P1929L08 أٰخذ, P1929L10 ثلٰثمائة, P1929L12 ثلٰثة, P1930L20 أٰلاف, P1930L21 ثلٰثة, P1930L22 أٰخرنا, P1931L08 أٰلة. The third helper enlarged only part of these.
+- Printed with the space in the wrong place and written by the word: P1927L20 آخر ايامك; P1928L08 وتراموا بشهب; P1930L02 فقالوا سمعا; P1930L14 دقوا كؤوس.
+- The running heads and the signature at the foot of p. 1930 are not transcribed.
 - Nothing waits on the owner.
 
 ## Night 632 (P1868L11–P1870L18, prepared 2026-12-26, unattended, extra run)

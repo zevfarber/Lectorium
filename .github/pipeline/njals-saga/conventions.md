@@ -733,6 +733,13 @@ Record: `../text-sources.json`.
 | rengja | make-wrong (`l`); refute (`i`) |
 | búðsetumaðr | hut-dwelling-man (`l`); cottager (`i`) |
 | málnyta | milking-stock (`l`); milking animals (`i`) |
+| koma fyrir e-n (of testimony) | come for (`l`); come in the place of (`i`) |
+| hrekja mál fyrir e-m | drive back (`l`); (someone) be driven back in the case (`i`) |
+| eyða máli | lay waste (`l`); (a suit) come to nothing (`i`) |
+| rangkvaddr | wrongly-called (`l`); wrongly called (`i`) |
+| lagarétting | law-righting (`l`); point of law (`i`) |
+| kjósa sókn undir sik | choose under oneself (`l`); reserve to oneself the right to prosecute (`i`) |
+| e-m bregðr í brún | start in the-brow (`l`); be taken aback (`i`) |
 
 Place names stand in the Norse nominative in `l` and `i` (Vǫllr, Rangárvellir, Laxárdalr, Hvítá, Vík).
 

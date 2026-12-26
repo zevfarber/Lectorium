@@ -6329,3 +6329,16 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Printed closed up and left so: P1884L15 مالنا; P1886L16 مافعل; P1888L09 السعيدان and P1890L17 السعيدان (السعيد ان is meant). Printed with the space in the wrong place and written by the word: P1888L14 واخمدوا حسه; P1889L07 احملوا سلاحكم; P1889L14 شديدا ودخلوا; P1889L19 وكان السبب; P1890L04 سيار اني; P1891L04 وصاروا قاصدين; P1891L05 وجدوا حولها.
 - The running heads and the signature at the foot of p. 1890 are not transcribed.
 - Nothing waits on the owner.
+
+## Night 624 (P1845L01–P1848L09, prepared 2026-12-26, unattended, extra run)
+- Drafted by one helper; reviewed once by the publisher, who translated the Arabic before reading the draft's English. No second reviewer.
+- Two misprints corrected: P1845L04 وسطانا > وسلطانا; P1847L18 الارية > الجارية (both enlarged in both copies).
+- The tale of Jūdar ends at P1845L15 and a new tale begins at P1845L16. The title of the tale that ends is kept for this night, as in Night 606; the part names both. From Night 625 the title is the first page heading of the new tale (p. 236): حكاية الملك كندمر وولده عجيب.
+- P1846L11 وكنفوه 'they closed round him': the dot is worn in our scan and shows as one dot in the Toronto copy. وكتفوه 'they bound him' may be meant; kept as printed, with a note.
+- P1847L21 تعريص: taken loosely as 'wantonness'; no dictionary was opened, and the note says that the sense is loose.
+- كندمر: the vowels Kundamir are a guess, said in a note.
+- Changed in review: the note on P1846L11; 'examined his father's concubines' for 'had them examined'; two more older glossary entries extended.
+- Looked at by the reviewer: all the pages, half a page at a time; enlarged in both copies P1845L04, L16, P1846L11, L12, P1847L18, L21, L22, P1848L02.
+- The notes on the ʿidda, on marriage contracts and on the two Qurʾān phrases rest on general knowledge; the verses were not looked up.
+- Advisory weighed: none. Two slaves mean to force a woman and are killed; nothing is described and nothing is skipped.
+- Nothing waits on the owner.

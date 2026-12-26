@@ -7132,3 +7132,14 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Looked at by the reviewer: all the pages, half a page at a time; thirteen lines beside the Toronto copy.
 - From memory only: Qurʾān 14:29; mā baqītu with a verb and ḥakā ʿalā as everyday Arabic; the diviner's sand tray.
 - Nothing waits on the owner.
+
+## Night 671 (P1959L06–P1961L02, prepared 2026-12-26, unattended, extra run)
+- Drafted by one helper; reviewed once by a second, who translated the Arabic before reading the draft's English. A third helper published it: read the finished English once and ran the checks, but did not compare it with the pages or the Arabic again. Nothing is skipped; no advisory (a battle and a drugging; nothing to weigh under §0a).
+- Misprints corrected (emend.json, 2), seen in both copies: P1959L07 فالت (قالت), P1960L23 مبنح (مبنج).
+- وردشاه is again the lord of Shīrāz, as in Night 670, which carries the note on the name; kept as printed.
+- P1960L21 مرعش stands without the alif the tale elsewhere gives its accusative; vowelled without tanwīn (noted). P1960L01 خمسمائه: final ه kept (noted).
+- P1960L09 عزم: read ʿazama, 'recited spells'; ʿazzama is possible. P1960L07 حين دخل جبل قاف: taken of Gharīb; Barqān is possible.
+- The vowels of Sīrān and Zaʿāziʿ are ours. That the Castle of Fruits is Sīrān's own castle is an inference (noted).
+- Changed in review: one line of English.
+- From memory only: the dirham as about three grams; Zaʿāziʿ as violent winds; khamada of a fire.
+- Nothing waits on the owner.

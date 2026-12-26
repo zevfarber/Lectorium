@@ -17,3 +17,6 @@ Two independent readings of the whole chapter on the strongest model, 2026-12-26
 
 ## Footnotes of the print (n0520), not in the text
 - 1, over सर्वान्वय° (v. 30): सर्वस्मिन्नन्वयो यस्येति भावः । 2, over तपते (v. 33): आत्मनेपमार्षम् (sic, for आत्मनेपद°).
+
+## Drafter's comparison (2026-12-26)
+The drafter compared the whole text once more with n0518 to n0521 on enlarged strips, with closer crops of v. 24 बहुरूपाय, v. 29 तंपोधनः and v. 31 यासि: no difference. v. 24: on the squeezed line at the fold the first letter is worn; ब and व were not told apart with certainty. v. 29: the dot over त is plainly there on the crop.

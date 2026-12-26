@@ -894,3 +894,9 @@
 - norka-zver-1: «паидя» (p. 49, no breve; «пайдя» is probably meant) and «атходтя» (p. 49) are kept as printed, being possible misprints and not certain ones. «звить» (p. 48) has a worn и that looks like п.
 - norka-zver-2: «акъ на томъ свѣтѣ» (p. 52) is corrected to «якъ»; «вашовъ» (p. 52) is kept as a dialect form (‘went in’).
 - moroz-solntse-i-veter: the Latin letters j and h of the print are kept as Latin letters inside the Cyrillic words.
+
+## 2026-12-26 · svinka-zolotaya-shchetinka, sem-simeonov, ivan-durak established
+- ivan-durak: «положилъ къ кучу» (p. 190) has a clear к; corrected to «въ кучу». Footnote 1 has «№ II» for no. 11 of Part V; kept, footnotes not being corrected.
+- svinka-zolotaya-shchetinka-1: «ни я ли это былъ» (p. 269; «не я ли» the second time) and the comma in «стань, передо мною» (p. 270) are clear in the print and are kept, being possible misprints and not certain ones.
+- Three letters on which the readers differed are read as damaged type: с in «спрашиваютъ» (svinka-2, p. 274), н in «царевну» (sem-simeonov, p. 52), о in «положилъ» (ivan-durak, p. 190).
+- sem-simeonov: «далѣ» (p. 49) and «цѣпу» (p. 50, ‘chain’, Afanasyev’s footnote «По цѣпи») are kept as dialect forms.

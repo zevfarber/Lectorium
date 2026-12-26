@@ -20,5 +20,5 @@ Units count from 0.
 
 ## Looked at and kept
 u4 í hendingu, u9 kendi, u13 skiljaz, u16 fyrr “rather”: as the editor explains them. u26 fyrir vera: “was there”; the note gives “in the way”.
-LEXICON: no entry needed (the new forms with f were listed through norse_g2p).
+LEXICON: none was added when the part was published, and that was a mistake: yfirferðar (yfir + ferð) was read with v. Put right the same day, with part 049.
 Build: 30 units, 52 new forms. Validator: PASS.

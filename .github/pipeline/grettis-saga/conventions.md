@@ -346,6 +346,10 @@ Place names stand in the Norse nominative in `l` and `i` (Upplǫnd, Rogaland, H�
 | Kaldárdalr, Áslaugarhlíð, Kolbeinsstaðir, Borgarhraun, Haffjarðará, Hrossholt | left, in the nominative (the note explains) |
 | limi, hrísla | the-switch, bush | switch, bush |
 | fjándinn | the-fiend | the Fiend |
+| Lœkjarbugr, Akrar, Jǫrvi, Fagraskógar, Hraundalr, Grettisoddi | left, in the nominative (the note explains) |
+| Arnórr jarlaskáld | Arnórr Jarls'-Poet | Arnórr the Jarls' Poet |
+| Mýramenn | the-Mýrar-men | the men of Mýrar |
+| manntak | manliness | mettle |
 | Vestfirðir (narrower sense) | left, in the nominative (the note says which) |
 | Áss (in Vatnsdalr) | left, in the nominative (the note explains) |
 | krókaspjót | hooked-spear | hooked spear |

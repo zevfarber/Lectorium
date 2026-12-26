@@ -6085,3 +6085,12 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - The literal English says 'sandalwood' throughout, to keep the wood apart from the cobbler's 'sandal'; Night 603 has 'sandal' for both.
 - No dictionary was opened: the notes on markūb, 'shoe', and on diya rest on general knowledge. The part label is ours. No advisory: nothing is skipped.
 - Nothing waits on the owner.
+
+## Night 605 (P1799L20–P1801L20, prepared 2026-12-26, unattended)
+- Drafted by the publisher; reviewed once by an independent helper, whose 8 points were all applied.
+- No misprints found; pp. 191–192 of our scan were looked at.
+- P1801L14 لم تعطيه, listed above as odd in grammar, is regular: the verb is said to a woman, whose jussive keeps the yāʾ. P1800L01 رجل فاسق is read as the subject of an existential kāna ('there was a man').
+- Not certain, kept as printed and noted: P1801L19 والزم بها جماعة من غرمائها, read 'charged some of her adversaries with keeping hold of her' ('made them answer for her' is possible). Night 606 repeats the clause; keep the two alike. P1801L04 فدخلوها has a feminine pronoun for the masculine بستان.
+- The heading on p. 192, بلغنى ايها الملك, is treated as a heading, as in Night 596.
+- No dictionary was opened: the notes on alzama, on samn and on adhina rest on general knowledge. The part label is ours. No advisory: nothing is skipped.
+- Nothing waits on the owner.

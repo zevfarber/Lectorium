@@ -7456,3 +7456,15 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - P2013L10: 'sends out a pattern' is a guess at the sense.
 - From general knowledge only: al-Khalīʿ as the poet al-Ḥusayn ibn al-Ḍaḥḥāk; the Mirbad. Muḥammad ibn Sulaymān al-Rabīʿī is not identified.
 - Nothing left out, no advisory. Nothing waits on the owner.
+
+## Night 694 (P2013L17–P2015L07, prepared 2026-12-26, unattended, extra run)
+- Drafted by one helper; reviewed once by a second, who translated the Arabic before reading the draft's English. Published by a third on 2026-12-26, who ran the checks and read the finished English once, without the page images.
+- Ḥusayn al-Khalīʿ and the woman of Basra, continued. Title from the page heading of pp. 405–407, used from this night on (Night 693 keeps the Bedouin's).
+- Misprint corrected (emend.json, 1), seen in both copies: P2013L20 ممتحنه (ممتحنة).
+- **Weighed under §0a and kept: P2014L21–P2015L03** (two women at play over wine; pinching, biting, a drawstring undone). No age is given and nothing says that either is a child; no sexual act is described. Nothing is skipped; no advisory.
+- P2014L13 وانتحال الجسم: taken as 'wasting' (nuḥūl); the dictionaries do not give that sense, noted.
+- P2014L15 يمّسك: the shadda stands over the m, yamassaki is meant; kept, noted.
+- P2014L13–L15: all given to the poet; the print marks no change of speaker.
+- P2014L20 جارية سيران, ثمنها عليه من عمان: Sīrān taken as her owner, Oman as the place she was bought; both guesses, noted.
+- Verse as printed: P2014L07 نَشُمُّ, عِيْشَةٍ (glossary).
+- Nothing waits on the owner.

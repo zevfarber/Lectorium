@@ -987,3 +987,11 @@
 - d-2: the note of p. 352 hangs in the print after «сказки сказываетъ»; its headword in the source file is «поднимается», three words earlier, because «сказываетъ» also comes before in the same part.
 - d-2: «проенулась» for «проснулась» and a closing quotation mark that nothing opened (both p. 353) are corrected through emend.json. The semicolon in «такъ диво; за тридевять земель» (p. 353; a colon on pp. 350 and 352) is kept.
 - e: «даровалъ» (p. 357) has a point grown onto its first о, taken for a speck.
+
+## 2026-12-26 · tsar-morskoy-i-vasilisa-premudraya-v6-a-1, -a-2, -a-3, -b-1, -b-2: established
+- a-2: «съ плечъ долей!» (p. 208) has a clear е where p. 209 has «долой»; corrected through emend.json, as are a missing full stop («съ докладомъ «Спасибо», p. 210) and a stray comma («Стучатся, въ двери», p. 211).
+- a-3: «Ивана-царевича обратила» (p. 212) has only a tiny point where the hyphen should stand, and one reader left it out; given with the hyphen, probable only. «уткою, Прискакалъ» (p. 212) is corrected to a full stop.
+- b-1: «стремить» (p. 214) has a broken letter that one reader took for я (стремять). Given as и: the letter has a flat foot and head on the left, the head in the sentence is one, and Afanasyev’s own note is singular («Торчитъ»).
+- b-1: the loose stroke over «отдать» (p. 214) and the one over «динь» (p. 215) are taken for specks; b-2: «дитки» (p. 216) has a broken и that could be taken for е.
+- The second telling is in Ukrainian and is handled as the earlier Ukrainian tales (source line: Russian voice, translation from the Ukrainian; notes give the modern Ukrainian word). Its mixed Russian and Ukrainian forms are kept; nothing is corrected.
+- The English titles have “Part VI” in the brackets, because no. 23 of Part V has the same English title with first and second tellings of its own. The printed titles differ only in word order.

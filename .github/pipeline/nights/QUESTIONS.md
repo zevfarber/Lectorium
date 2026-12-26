@@ -6673,3 +6673,16 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - The Qurʾān references and the notes on the idol of dates, ʿajwa and jīra rest on general knowledge; no source was opened.
 - Advisory weighed: none. Women are taken captive, told in a few words. Nothing is skipped.
 - Nothing waits on the owner.
+
+## Night 643 (P1895L21–P1898L12, prepared 2026-12-26, unattended, extra run)
+- Drafted by one helper; reviewed once by a second, who translated the Arabic before reading the draft's English. A third helper published it: read the finished English once and ran the checks, but did not compare it with the pages or the Arabic again.
+- No misprint corrected.
+- P1897L03 واعرض: read wa-aʿraḍa as narrative, 'he offered', for ʿaraḍa (noted); 'and offer!' is possible, but the text goes on 'and twenty thousand of them became Muslims'.
+- P1896L08 أأمرنا: read uʾmurnā, 'command us' (noted; both hamzas clear in our copy).
+- P1897L12 حتى اصبح الصباح خرج: ḥattā taken as 'and when' (noted); 'they slept … until morning came' is possible.
+- Names: al-Juland after al-Julandā, Karkar a guess (noted); Jawāmard after Persian jawānmard (noted).
+- Changed in review: three glossary entries (asaranī; aʿraḍa, 'to offer', and naʾtī without bi- added to older entries).
+- Looked at by the reviewer: all the pages, half a page at a time; enlarged in both copies P1896L03 (بنى is what the print has).
+- Qurʾān 71:26 (dayyār) was compared with the text of the verse. The notes on the Julandā family and on jawānmard rest on general knowledge; no source was opened.
+- Advisory weighed: none. Ten thousand captives are killed in half a line; Gharīb and Mahdiyya sleep 'without zinā', noted plainly. Nothing is skipped.
+- Nothing waits on the owner.

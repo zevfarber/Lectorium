@@ -62,12 +62,12 @@
 | laxdaela-saga-056 | What was promised | chapters 65–66, pp. 197–200 | established |
 | laxdaela-saga-057 | The blue cloak | chapters 67–68, pp. 200–205 | established |
 | laxdaela-saga-058 | The guest in the hat | chapter 69, pp. 205–208 | established |
-| laxdaela-saga-059 |  | chapter 70, pp. 208–211 | todo |
-| laxdaela-saga-060 |  | chapters 71–72, pp. 211–215 | todo |
-| laxdaela-saga-061 |  | chapter 73, pp. 215–218 | todo |
-| laxdaela-saga-062 |  | chapter 74, pp. 218–221 | todo |
-| laxdaela-saga-063 |  | chapter 75, pp. 221–224 | todo |
-| laxdaela-saga-064 |  | chapters 76–77, pp. 224–228 | todo |
+| laxdaela-saga-059 | A wife for Bolli | chapter 70, pp. 208–211 | established |
+| laxdaela-saga-060 | Snorri speaks for peace | chapters 71–72, pp. 211–215 | established |
+| laxdaela-saga-061 | The road to Mikligarðr | chapter 73, pp. 215–218 | established |
+| laxdaela-saga-062 | The dream of the beard | chapter 74, pp. 218–221 | established |
+| laxdaela-saga-063 | The price of Hjarðarholt | chapter 75, pp. 221–224 | established |
+| laxdaela-saga-064 | The ferry at Easter | chapters 76–77, pp. 224–228 | established |
 | laxdaela-saga-065 |  | chapter 78, pp. 228–234 | todo |
 | laxdaela-saga-066 |  | chapters 79–80, pp. 234–238 | todo |
 | laxdaela-saga-067 |  | chapters 81–83, pp. 238–242 | todo |

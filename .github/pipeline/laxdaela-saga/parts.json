@@ -1123,8 +1123,11 @@
    ],
    "file": "laxdaela-saga-059.json",
    "establish": true,
-   "status": "todo",
-   "after": "ok et mesta mikilmenni ok góðr drengr."
+   "status": "established",
+   "after": "ok et mesta mikilmenni ok góðr drengr.",
+   "name": "A wife for Bolli",
+   "closing": "Var hann nú at Helgafelli um vetrinn, en Bolli í Tungu.",
+   "sha256": "4fb484c4815aad44aac282258582d5290bc28a69ccbcacf3f217344fcd32a516"
   },
   {
    "id": "laxdaela-saga-060",
@@ -1140,7 +1143,11 @@
    ],
    "file": "laxdaela-saga-060.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "name": "Snorri speaks for peace",
+   "closing": "var Guðrún ok allvel til hennar.",
+   "after": "Var hann nú at Helgafelli um vetrinn, en Bolli í Tungu.",
+   "sha256": "1cb25a4d88c2f4887389884df34f6f4ec560153caab4c7dc4e2894b18e8cfe7a"
   },
   {
    "id": "laxdaela-saga-061",
@@ -1155,7 +1162,11 @@
    ],
    "file": "laxdaela-saga-061.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "name": "The road to Mikligarðr",
+   "closing": "Þótti Væringjum mikils vert um Bolla, meðan hann var í Miklagarði.",
+   "after": "var Guðrún ok allvel til hennar.",
+   "sha256": "2b792dd2b5e697a482c12620daa112bf370e696cf2f8443ae90ce88520a6308f"
   },
   {
    "id": "laxdaela-saga-062",
@@ -1170,7 +1181,11 @@
    ],
    "file": "laxdaela-saga-062.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "name": "The dream of the beard",
+   "closing": "vetr vinum sínum, er hann hafði út haft.",
+   "after": "Þótti Væringjum mikils vert um Bolla, meðan hann var í Miklagarði.",
+   "sha256": "bf8fad4e200d043e2cbab93b62e0af44d47b240ad4365c9ce6971951aafd881c"
   },
   {
    "id": "laxdaela-saga-063",
@@ -1185,7 +1200,11 @@
    ],
    "file": "laxdaela-saga-063.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "name": "The price of Hjarðarholt",
+   "closing": "Líðr nú fǫstunni, ok kemr en efsta vika.",
+   "after": "vetr vinum sínum, er hann hafði út haft.",
+   "sha256": "a132e2237b2ce2cb067d4e5458987d575a0ecc41991b9824c64b178be9036b99"
   },
   {
    "id": "laxdaela-saga-064",
@@ -1201,7 +1220,11 @@
    ],
    "file": "laxdaela-saga-064.json",
    "establish": true,
-   "status": "todo"
+   "status": "established",
+   "name": "The ferry at Easter",
+   "closing": "með allri blíðu en fyrr, er hann var með honum.",
+   "after": "Líðr nú fǫstunni, ok kemr en efsta vika.",
+   "sha256": "92f01cc5f0a1ba6e85ede4f68e10a9e5a163aead3fd7f9301d4fe044d60e7966"
   },
   {
    "id": "laxdaela-saga-065",
@@ -1216,7 +1239,8 @@
    ],
    "file": "laxdaela-saga-065.json",
    "establish": true,
-   "status": "todo"
+   "status": "todo",
+   "after": "með allri blíðu en fyrr, er hann var með honum."
   },
   {
    "id": "laxdaela-saga-066",

@@ -19,3 +19,7 @@ Two independent readings of the whole chapter on the strongest model, 2026-12-26
 - Before v. 21 there is a second double daṇḍa but no speaker line, although Sanatkumāra speaks again.
 
 No footnotes of the print were seen.
+
+## Looked at once more by the drafter (26 Dec 2026)
+- The leaves were read against this text once more on enlarged strips (r1/strips130.py), at reading speed: no difference.
+- V. 13 सर्वदेवेम्यो and v. 35 इत्युक्त्वा zoomed: as settled.

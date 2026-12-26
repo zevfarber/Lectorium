@@ -7532,3 +7532,10 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - **Weighed under §0a and kept: P2027L12–P2028L03.** A married couple quarrel over having no child; no act is told, and nothing suggests that the wife is a child. Night 250 has the same quarrel. No advisory.
 - Doubtful, noted: P2028L01 والعاقة (as in Night 250); P2027L23 الصوف, what it is pounded for; P2027L08 مقوصرا; P2027L07 منصف, its vowels; P2027L22 لاذكر, dhakar or dhikr. P2028L11 وقلن: the two dots run together.
 - Nothing left out. Nothing waits on the owner.
+
+## Night 700 (P2028L17–P2031L17, prepared 2026-12-26, unattended, extra run)
+- Drafted by one helper; reviewed once by a second, who translated the Arabic before reading the draft's English. Published by a third on 2026-12-26, who ran the checks and read the finished English once, without the page images.
+- Weighed under §0a and kept whole, no advisory: P2031L01–L04 and L12–L13, the merchant's son, beardless, no age given, who looks at the young woman and makes a vulgar joke about the bride he is offered. No act is told, and he is nobody's object of desire; the remarks concern a grown married woman. Night 701 was weighed by the same measure, and there two lines are left out. The owner may rule otherwise.
+- Kept as printed and noted: P2030L23 علي for على; P2031L09 اخطب ابنتك without li-. P2028L19 لتتبرك kept, as in Night 699.
+- Doubtful, noted: P2030L20 حمل (ḥimal, our vowels); P2030L23 العقوص and تشن (sense from the context).
+- Nothing waits on the owner.

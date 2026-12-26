@@ -956,3 +956,8 @@
 - finist-yasny-sokol-v7-1: a closing quotation mark that nothing opened (p. 4) is taken out, as in zhar-ptitsa-i-sery-volk. «чуть ни прыгнула» (p. 2) is kept, though one expects «не».
 - finist-yasny-sokol-v7-2: «слышалъ» (p. 6) has a stub under the ш, and one reader read «слыщалъ»; given as a damaged ш. If it is a щ, it is a misprint and the corrected text is the same. «не ѣздила» (p. 7): a thin detached stroke over the е, which one reader took for an acute, is taken for a speck.
 - The English titles of finist-yasny-sokol-v7-1 and -2 are the same as those of the tale from Part VIII (finist-yasny-sokol-1, -2), as with the other tales that stand in two parts of the edition.
+
+## 2026-12-26 · molozhavye-yabloki-i-zhivaya-voda-b-1
+- «(в)змолился» (42) leaves a stray “(” before взмолился in `say` and `tr`: mtHere takes in only a closing bracket. The build and the checks were not changed. The same as shut-2, unit 28.
+- дивье чарство (34, 55, 59; also b-2, 80): "the Maidens' Realm" is a guess; the notes to 34 and to b-2, 80 say so.
+- «живая вода» is "the water of life" in the first telling, as in the title, and "the living water" here, as in other tales; a note to 4 joins the two.

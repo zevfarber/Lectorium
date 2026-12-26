@@ -912,3 +912,4 @@
 - burya: accents on «кро̀вь» (p. 17, low and flat) and «вы̀» (p. 20, grown into the letter) are kept as probable; the dot on «уйметъ» (p. 11) is taken for a speck.
 - baba-yaga-v2-a: «считатъ; «это» (p. 290) has a damaged semicolon where the other countings have a colon; kept.
 - tri-tsarstva-v1: the stroke at «русскую» (p. 46) stands between у and с, clear above both, thin and even; the acutes of this Part (p. 51 «гаво́ря», «прихо́дя») are short wedges that sit on their vowel. Taken for a speck, as before.
+- ilya-muromets-i-solovey-razboynik-a (2026-12-26, published): «басурманскія» stands three times, once as a genitive singular (unit 20) and twice as a plural (16, 44). A tale can have only one modern form of a word, so the modern line has басурманския in all three; the note on unit 16 names the ordinary plural, басурманские.

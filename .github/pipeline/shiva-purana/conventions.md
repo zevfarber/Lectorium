@@ -53,6 +53,9 @@ parts, four times a day; `r3.py next` hands out a part only when all its leaves 
   note to that colophon; a heading before the first speaker (अथ नन्दीश्वरावतारमाह, 203; 205; 210) in the note to v. 1 of the chapter
   it heads. This covers such rubrics only. Text of the chapter itself that has no form in the pin check (the prose mantra of
   187, the opening verse of 198) is never left out this way: those parts are blocked until Zev decides.
+- Counting figures inside a verse (Zev, 2026-12-27): where the printer numbers the items of a list within a śloka, the figures are
+  left out of the text like the verse numbers, the pieces they part are joined as sandhi asks, and the note to the verse mentions
+  them. So 215, v. 26, printed कपाली १ पिंगलो २ भीमो ३ विरूपाक्षो ४ विलोहितः ॥ ५ ॥ शास्ताऽ ६ जपाद ७ हिर्बुध्न्य ८ श्शंभु ९ श्चण्डो १० भवस्तथा ११.
 
 ## Draft
 - l / i / n as in every Lectorium text; speaker units get l only ("Nārada said."). The first chapter of each story

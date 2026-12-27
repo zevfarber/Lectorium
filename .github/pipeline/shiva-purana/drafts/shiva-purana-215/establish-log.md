@@ -20,3 +20,6 @@ Two independent readings of the whole chapter on the strongest model, 2026-12-26
 ## Printed as it stands
 - v. 1 एकादशवतारान् (the sense wants एकादशावतारान्); v. 5 °मराकं; v. 17 देवदुःखविनाशकः, तवासदम्; v. 23 °मादराम् (perhaps for °मादरात्); v. 31 भक्तवत्वसलाः (for भक्तवत्सलाः; one syllable too many); the colophon °संहितायां एकादशा°, without sandhi.
 - Close: vv. 10, 14 सतांगतिः, v. 18 शरणंते, v. 27 °तनयाःस्मृताः.
+
+## Pinned, 2026-12-27
+- Zev decided that the counting figures of v. 26 are left out and mentioned in the note to the verse. The text is settled-unpinned.json with v. 26 as कपाली पिंगलो भीमो विरूपाक्षो विलोहितः | शास्ताऽजपादहिर्बुध्न्यश्शंभुश्चण्डो भवस्तथा; nothing else was changed. This replaces the section "Not pinned" above.

@@ -218,7 +218,7 @@
 | shiva-purana-212 |  |  | published |
 | shiva-purana-213 |  |  | published |
 | shiva-purana-214 |  |  | published |
-| shiva-purana-215 |  |  | todo |
+| shiva-purana-215 |  |  | blocked |
 | shiva-purana-216 |  |  | todo |
 | shiva-purana-217 |  |  | todo |
 | shiva-purana-218 |  |  | todo |

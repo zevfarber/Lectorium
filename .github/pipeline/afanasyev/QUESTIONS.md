@@ -1017,3 +1017,8 @@
 
 ## 2026-12-27 · volshebnoe-koltso-1 (Part VII no. 38, first part)
 - «(и)спортилъ» (18) leaves a stray “(” before испортил in `say` and `tr`: mtHere takes in only a closing bracket. The build and the checks were not changed. The same as shut-2, unit 28, and molozhavye-yabloki-i-zhivaya-voda-b-1, unit 42.
+
+## 2026-12-27 · ptichiy-yazyk-a (Part VI no. 46, first telling)
+- «ни днемъ-ни ночью» (p. 197) has a short stroke like a hyphen where a comma is expected. Decided meanwhile: kept as printed and said in the note of unit 26, not treated as a misprint.
+- «что̀» in «если что̀ недоброе» means ‘anything’; its glossary entry is full (260 characters) and could not be broadened. The note of unit 36 covers it.
+- sivko-burko-1, -2 and kosoruchka-1, -2 are still passed over (entry of 2026-12-26).

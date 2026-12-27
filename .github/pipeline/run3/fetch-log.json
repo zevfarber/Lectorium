@@ -18508,5 +18508,157 @@
   "status": 200,
   "bytes": 877266,
   "sha256": "3a418569cbd3c3d17bd2bf35b561ad8c3e82267ef41d3f9a76010a37a46399f6"
+ },
+ {
+  "url": "https://en.wikipedia.org/w/index.php?title=List+of+Luwian+hieroglyphs&action=raw",
+  "dest": ".github/pipeline/azatiwada/source/ref/wikipedia-list-of-luwian-hieroglyphs.wiki",
+  "at": "2026-12-27T00:00:38Z",
+  "status": 404
+ },
+ {
+  "url": "https://ko.wikisource.org/w/index.php?title=%EC%97%B4%EB%85%80%EC%B6%98%ED%96%A5%EC%88%98%EC%A0%88%EA%B0%80&action=raw",
+  "dest": ".github/pipeline/run3/probe/kowikisource-chunhyang.txt",
+  "at": "2026-12-27T00:00:39Z",
+  "status": 404
+ },
+ {
+  "url": "https://archive.org/download/dhammapadampali00unkngoog/dhammapadampali00unkngoog_page_numbers.json",
+  "dest": ".github/pipeline/dhammapada/source/raw/fausboll1855_page_numbers.json",
+  "at": "2026-12-27T00:00:40Z",
+  "status": 404
+ },
+ {
+  "url": "https://archive.org/download/iii-1860/iii-1860_djvu.txt",
+  "dest": ".github/pipeline/afanasyev/source/raw/iii-1860_djvu.txt",
+  "at": "2026-12-27T00:00:43Z",
+  "status": 404
+ },
+ {
+  "url": "https://archive.org/download/ksu.q2920.srimadvalmikiram0000trkr/page/n12.jpg",
+  "dest": ".github/pipeline/ramayana/source/pages/ksu.q2920.srimadvalmikiram0000trkr/n0012.jpg",
+  "at": "2026-12-27T00:00:45Z",
+  "status": 200,
+  "bytes": 1189901,
+  "sha256": "9c1b804ddbb787f86082d3cecdb22e88e2d542e4120b8c7482ae0dddc0b4cb8a"
+ },
+ {
+  "url": "https://archive.org/download/ksu.q2920.srimadvalmikiram0000trkr/page/n13.jpg",
+  "dest": ".github/pipeline/ramayana/source/pages/ksu.q2920.srimadvalmikiram0000trkr/n0013.jpg",
+  "at": "2026-12-27T00:00:50Z",
+  "status": 200,
+  "bytes": 1499805,
+  "sha256": "932e7f07a521deff4be9bdef827656d2fd6a00509a8940523245edf6fd13c28d"
+ },
+ {
+  "url": "https://archive.org/download/ksu.q2920.srimadvalmikiram0000trkr/page/n14.jpg",
+  "dest": ".github/pipeline/ramayana/source/pages/ksu.q2920.srimadvalmikiram0000trkr/n0014.jpg",
+  "at": "2026-12-27T00:00:53Z",
+  "status": 200,
+  "bytes": 1403608,
+  "sha256": "79f235fb44042a48095c755ff1fa29108faa3c47c7956d59c8a89d197f3c9f74"
+ },
+ {
+  "url": "https://archive.org/download/ksu.q2920.srimadvalmikiram0000trkr/page/n57.jpg",
+  "dest": ".github/pipeline/ramayana/source/pages/ksu.q2920.srimadvalmikiram0000trkr/n0057.jpg",
+  "at": "2026-12-27T00:00:56Z",
+  "status": 200,
+  "bytes": 1242904,
+  "sha256": "979d381f5da66eb15ef0d162fdef8fd1e682d44229bb952f6b99a5fbd22fe871"
+ },
+ {
+  "url": "https://archive.org/download/ksu.q2920.srimadvalmikiram0000trkr/page/n58.jpg",
+  "dest": ".github/pipeline/ramayana/source/pages/ksu.q2920.srimadvalmikiram0000trkr/n0058.jpg",
+  "at": "2026-12-27T00:00:59Z",
+  "status": 200,
+  "bytes": 1128444,
+  "sha256": "2771ebd5f058d8afb5d4c14b6edef7abaaf540f7e7cc869bc3b2280ba017e8b2"
+ },
+ {
+  "url": "https://archive.org/download/ksu.q2920.srimadvalmikiram0000trkr/page/n59.jpg",
+  "dest": ".github/pipeline/ramayana/source/pages/ksu.q2920.srimadvalmikiram0000trkr/n0059.jpg",
+  "at": "2026-12-27T00:01:01Z",
+  "status": 200,
+  "bytes": 1385655,
+  "sha256": "a4a6caa927968fa8d28f900bb39ecc4078cbb4db32330bca30a43398a82da04f"
+ },
+ {
+  "url": "https://archive.org/download/ksu.q2920.srimadvalmikiram0000trkr/page/n60.jpg",
+  "dest": ".github/pipeline/ramayana/source/pages/ksu.q2920.srimadvalmikiram0000trkr/n0060.jpg",
+  "at": "2026-12-27T00:01:03Z",
+  "status": 200,
+  "bytes": 1194739,
+  "sha256": "d7a48a8eed8c4047f63cea4354e0a85a647c4368a9037fe731da485e9273921c"
+ },
+ {
+  "url": "https://archive.org/download/ksu.q2920.srimadvalmikiram0000trkr/page/n61.jpg",
+  "dest": ".github/pipeline/ramayana/source/pages/ksu.q2920.srimadvalmikiram0000trkr/n0061.jpg",
+  "at": "2026-12-27T00:01:06Z",
+  "status": 200,
+  "bytes": 1338884,
+  "sha256": "c71c756659f6855a5affef65c417b69ca7d27ee60c982af27cf7d5b059df2f48"
+ },
+ {
+  "url": "https://archive.org/download/ksu.q2920.srimadvalmikiram0000trkr/page/n62.jpg",
+  "dest": ".github/pipeline/ramayana/source/pages/ksu.q2920.srimadvalmikiram0000trkr/n0062.jpg",
+  "at": "2026-12-27T00:01:08Z",
+  "status": 200,
+  "bytes": 1407290,
+  "sha256": "8045b70bbd2c12b3dc722b5d278c71da15fd5fb7e63e770ea1755f0d1d2fcb07"
+ },
+ {
+  "url": "https://archive.org/download/ksu.q2920.srimadvalmikiram0000trkr/page/n63.jpg",
+  "dest": ".github/pipeline/ramayana/source/pages/ksu.q2920.srimadvalmikiram0000trkr/n0063.jpg",
+  "at": "2026-12-27T00:01:11Z",
+  "status": 200,
+  "bytes": 1463130,
+  "sha256": "6a30b1bb3681c0069d022daed422be15d7aaf5588847dea76c27e7b3e4b804dd"
+ },
+ {
+  "url": "https://archive.org/download/ksu.q2920.srimadvalmikiram0000trkr/page/n64.jpg",
+  "dest": ".github/pipeline/ramayana/source/pages/ksu.q2920.srimadvalmikiram0000trkr/n0064.jpg",
+  "at": "2026-12-27T00:01:14Z",
+  "status": 200,
+  "bytes": 1391065,
+  "sha256": "d748cf5ddd431e123e1971ad692ccd8e001bb5bfbccc7f266753dc15c4d84614"
+ },
+ {
+  "url": "https://archive.org/download/ksu.q2920.srimadvalmikiram0000trkr/page/n65.jpg",
+  "dest": ".github/pipeline/ramayana/source/pages/ksu.q2920.srimadvalmikiram0000trkr/n0065.jpg",
+  "at": "2026-12-27T00:01:16Z",
+  "status": 200,
+  "bytes": 1569759,
+  "sha256": "08443be431a0607a94aa16db7f124fb8c67b92b05fd99d48926e2ad816ee6aac"
+ },
+ {
+  "url": "https://archive.org/download/ksu.q2920.srimadvalmikiram0000trkr/page/n66.jpg",
+  "dest": ".github/pipeline/ramayana/source/pages/ksu.q2920.srimadvalmikiram0000trkr/n0066.jpg",
+  "at": "2026-12-27T00:01:19Z",
+  "status": 200,
+  "bytes": 1454375,
+  "sha256": "044c64095c1815e78db96d713a6c91082bf5c7dd62681477d380b8635c50a838"
+ },
+ {
+  "url": "https://archive.org/download/ksu.q2920.srimadvalmikiram0000trkr/page/n67.jpg",
+  "dest": ".github/pipeline/ramayana/source/pages/ksu.q2920.srimadvalmikiram0000trkr/n0067.jpg",
+  "at": "2026-12-27T00:01:21Z",
+  "status": 200,
+  "bytes": 1317226,
+  "sha256": "20d66d2af742f2ca113abf9006e02be5a33862fd6c4c17d78f6383b0140e929d"
+ },
+ {
+  "url": "https://archive.org/download/XaaT_shri-shiva-maha-puran-visweswar-samhita-1955-shri-venkateswar-press-mumbai/page/n686.jpg",
+  "dest": ".github/pipeline/shiva-purana/source/pages/n0686.jpg",
+  "at": "2026-12-27T00:01:23Z",
+  "status": 200,
+  "bytes": 914532,
+  "sha256": "e487a1dbead8d33a1991695bcf36d969b257f38a0442744fb2d464a0deefb41d"
+ },
+ {
+  "url": "https://archive.org/download/XaaT_shri-shiva-maha-puran-visweswar-samhita-1955-shri-venkateswar-press-mumbai/page/n687.jpg",
+  "dest": ".github/pipeline/shiva-purana/source/pages/n0687.jpg",
+  "at": "2026-12-27T00:01:26Z",
+  "status": 200,
+  "bytes": 885565,
+  "sha256": "993868d5bef9b14c6395ab1b63dbb2432f924b9b453b34ba2f4a2ac51774c7dc"
  }
 ]

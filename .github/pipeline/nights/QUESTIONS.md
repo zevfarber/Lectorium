@@ -7598,3 +7598,11 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - P2038L21 وتجيء is read as tajīʾī, 'you come', to the maid, spelled without its last letter.
 - The boy is robbed of his clothes and jewels; nothing in it falls under §0a. No advisory.
 - Nothing waits on the owner.
+
+## Night 705 (P2043L01–P2045L20, published 2026-12-27, unattended)
+- Drafted by the run itself in one slice of 63 lines, not by several helpers. Reviewed once by a helper, who read the Arabic before the draft; its corrections (two vowels, one night reference) and four points of wording were applied. The page images were not consulted.
+- Misprints corrected (emend.json, 3 entries): P2043L13 المأئتي (المائتي, the only such spelling in the archive), P2044L18 شرّا لطريق (شرّ الطريق, the emir Ḥasan's nickname).
+- Not certain, and said so in the notes: P2044L17 للغراب, taken as the galley called ghurāb and not the raven; P2043L13 تحت القلة الشربات, 'in return for the jug of sherbet'; P2043L10 الحليق, 'clean-shaven', which the tale does not explain.
+- P2044L16 and P2045L01 ماعرف are read ʿarrafa, 'showed'. P2045L18 رأٰها is taken of the fritters, though it could be Baghdad.
+- The old woman is hung up by her hair; nothing in the night falls under §0a. No advisory.
+- Nothing waits on the owner.

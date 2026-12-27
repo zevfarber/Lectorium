@@ -7583,3 +7583,10 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Misprints corrected (emend.json, 4 entries): P2034L21 اغساره (اعساره), P2034L22 رائجة (رائحة), P2035L21 منذز مان (منذ زمان).
 - Settled from Dozy's Supplement (vol. 1), which cites these lines: P2035L02 الدسترة, a hand-saw (Persian), though it is an odd tool for emptying vats, and the note says so; P2035L21 البعيد, 'the far one', for 'you' in a curse; P2034L19 بطال, out of work. The vowels of dastara are ours.
 - Nothing waits on the owner.
+
+## Night 703 (P2036L04–P2038L12, published 2026-12-27, unattended)
+- Drafted by the run itself in one slice: the night has only 54 lines. Reviewed once by a helper, who translated the Arabic before reading the draft.
+- Misprints corrected (emend.json, 6 entries): P2036L22 لا تزوج (لاتزوج, wrongly divided), P2037L07 فراي (فراى), P2037L22 تتلمج (تتلمح, as in P2027L06; the dot is clear in a crop of our scan), P2037L23 علي (على), P2038L01 دفرف (دفوف).
+- Not certain, and said so in the notes: P2037L21 سقط الفول, taken as the waste of the beans that stays hard in boiling; P2038L01 مغانيا, 'singing-women' or 'songs'. The vowels of yashbaṭ (P2038L06) are ours.
+- The wālī is 'the prefect' in English, as in Night 698.
+- Nothing waits on the owner.

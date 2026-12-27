@@ -782,6 +782,23 @@ Record: `../text-sources.json`.
 | fern manngjǫld | four-fold man-payments (`l`); fourfold wergild (`i`) |
 | gǫrr útan | made out(-of the land) (`l`); sentenced to go abroad (`i`) |
 | eiga útkvæmt | have out-coming (`l`); be allowed to come back (`i`) |
+| Seljalandsmúli, Kerlingardalsá, Skógar | as in the Norse; explained in the note |
+| skammarvíg | shame-killing (`l`); shameful killing (`i`) |
+| torfhrip | turf-crate (`l`); peat crate (`i`) |
+| øxarhamarr | the-axe's-hammer (`l`); the back of the axe (`i`) |
+| skaptkringla | shaft-disc (`l`); top (`i`) |
+| fangaráð | means-of-escape (`l`); way out (`i`) |
+| taka á rás undan | take to running away (`l`); run for it (`i`) |
+| eptirreið | ride-after (`l`); pursuit (`i`) |
+| hafa í minnum | have in memories (`l`); be well remembered (`i`) |
+| segja sínar farar eigi sléttar | say their journeys not smooth (`l`); say that their journey had not gone smoothly (`i`) |
+| slíks at ván | of-such in expectation (`l`); only to be expected (`i`) |
+| kveða á | state (`l`); say outright (`i`) |
+| gera sér allt til ágætis | do for-oneself all to renown (`l`); turn everything to one's own renown (`i`) |
+| nærgætr | near-guessing (`l`); close to guessing (`i`) |
+| e-m verðr sárkeypt við e-n | become sorely-bought with (`l`); find someone a costly man to deal with (`i`) |
+| vígsmál (eiga … eptir e-n) | the-killing-case after (`l`); the suit for the killing of (`i`) |
+| at sínum þriðjungi | at his-own third (`l`); his own third of the payment (`i`) |
 
 Place names stand in the Norse nominative in `l` and `i` (Vǫllr, Rangárvellir, Laxárdalr, Hvítá, Vík).
 

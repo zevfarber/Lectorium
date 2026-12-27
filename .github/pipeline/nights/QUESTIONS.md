@@ -7590,3 +7590,11 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Not certain, and said so in the notes: P2037L21 سقط الفول, taken as the waste of the beans that stays hard in boiling; P2038L01 مغانيا, 'singing-women' or 'songs'. The vowels of yashbaṭ (P2038L06) are ours.
 - The wālī is 'the prefect' in English, as in Night 698.
 - Nothing waits on the owner.
+
+## Night 704 (P2038L13–P2042L22, published 2026-12-27, unattended)
+- Drafted by the run itself in one slice of 101 lines, not by several helpers, and cut into 95 short units, more than the usual 30–60. Reviewed once by a helper, who translated the Arabic before reading the draft; its ten corrections were applied. The page images were not consulted.
+- Misprints corrected (emend.json, 7 entries): P2039L10 فقال (فقالت, the old woman speaks), P2040L02 تجدا لولد (تجد الولد), P2040L09 العجوزا خذت (العجوز اخذت), P2041L19 علي (على), P2042L08 فحكي (فحكى).
+- Not certain, and said so in the notes: P2038L15 يا فضيحة الشوم, why she says it; P2038L16 برقة, its vowels; P2039L09 عذرة, the jeweller's name, written ʿAdhra; P2041L09 استهوى and P2041L21 هويت, taken as 'caught a chill' from the context.
+- P2038L21 وتجيء is read as tajīʾī, 'you come', to the maid, spelled without its last letter.
+- The boy is robbed of his clothes and jewels; nothing in it falls under §0a. No advisory.
+- Nothing waits on the owner.

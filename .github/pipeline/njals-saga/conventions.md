@@ -760,6 +760,12 @@ Record: `../text-sources.json`.
 | illu heilli | with-ill omen (`l`); an unlucky hour (`i`) |
 | verða fyrri at bragði | become sooner at the-move (`l`); move before (`i`) |
 | koma fyrir lítit | come for little (`l`); do little good (`i`) |
+| reifa / reifing | sum up / summing-up |
+| reifingarmaðr | the-summing-up-man (`l`); the judge who sums up (`i`) |
+| stefnuvætti | the-summons-witness (`l`); testimony of the summons (`i`) |
+| hálf fjórða tylpt | half the-fourth twelve (`l`); three and a half twelves (`i`) |
+| standa á sporði e-m | stand on tail to (`l`); be a match for (`i`) |
+| ór vǫndu at ráða | out-of a-hard (matter) to find-a-way (`l`); hard to find a way out of (`i`) |
 
 Place names stand in the Norse nominative in `l` and `i` (Vǫllr, Rangárvellir, Laxárdalr, Hvítá, Vík).
 

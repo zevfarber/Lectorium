@@ -99,7 +99,7 @@
 | njals-saga-093 | Þórhallr Leaves His Booth | chapter 145 (part 1 of 2), pp. 368–374 | published |
 | njals-saga-094 | Hallr of Síða Speaks for Peace | chapter 145 (part 2 of 2), pp. 374–379 | published |
 | njals-saga-095 | Kári and Þorgeirr Ride East | chapter 146, pp. 379–384 | published |
-| njals-saga-096 |  | chapters 147–148, pp. 384–388 | todo |
+| njals-saga-096 | Kári Comes to Bjǫrn in Mǫrk | chapters 147–148, pp. 384–388 | established |
 | njals-saga-097 |  | chapter 149, pp. 388–391 | todo |
 | njals-saga-098 |  | chapters 150–151, pp. 391–396 | todo |
 | njals-saga-099 |  | chapter 152, pp. 396–399 | todo |

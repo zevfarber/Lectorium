@@ -1014,3 +1014,6 @@
 ## 2026-12-27 · tsar-morskoy-i-vasilisa-premudraya-v6-c-5 (Part VI no. 48, third telling, fifth part), and kroshechka-khavroshechka: «сестры» in the modern line
 - c-5: «сестры» is сестры́ (‘three sisters’, genitive singular) in unit 48 and сёстры (‘the sisters’) in unit 51. `mtHere` holds one modern form for a whole tale, so the modern line and `say` have «сестры», without ё, in both places (the shared override would give the wrong «три сёстры»); the notes to 48 and 51 say which is which. To be settled before this tale is voiced. The same case as «жены» (entered earlier).
 - kroshechka-khavroshechka, already published: unit 33, «три сестры», has the same fault. It has no `mtHere` for the word, so the shared override gives «три сёстры» in the modern line and in `say`, where it should be сестры́. Not changed now; to be settled before that tale is voiced.
+
+## 2026-12-27 · volshebnoe-koltso-1 (Part VII no. 38, first part)
+- «(и)спортилъ» (18) leaves a stray “(” before испортил in `say` and `tr`: mtHere takes in only a closing bracket. The build and the checks were not changed. The same as shut-2, unit 28, and molozhavye-yabloki-i-zhivaya-voda-b-1, unit 42.

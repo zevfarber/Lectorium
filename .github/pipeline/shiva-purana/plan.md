@@ -219,7 +219,7 @@
 | shiva-purana-213 |  |  | published |
 | shiva-purana-214 |  |  | published |
 | shiva-purana-215 |  |  | blocked |
-| shiva-purana-216 |  |  | todo |
+| shiva-purana-216 |  |  | established |
 | shiva-purana-217 |  |  | todo |
 | shiva-purana-218 |  |  | todo |
 | shiva-purana-219 |  |  | todo |

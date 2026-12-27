@@ -1022,3 +1022,8 @@
 - «ни днемъ-ни ночью» (p. 197) has a short stroke like a hyphen where a comma is expected. Decided meanwhile: kept as printed and said in the note of unit 26, not treated as a misprint.
 - «что̀» in «если что̀ недоброе» means ‘anything’; its glossary entry is full (260 characters) and could not be broadened. The note of unit 36 covers it.
 - sivko-burko-1, -2 and kosoruchka-1, -2 are still passed over (entry of 2026-12-26).
+
+## 2026-12-27 · ptichiy-yazyk-b (Part VI no. 46, second telling): established
+- «распрашивать: откуда» (p. 201): a thin straight stroke touches the lower dot; one reader took the mark for a semicolon. Given as a colon, which the sense also wants; the semicolons on these pages have a thick curved tail.
+- «выкупить» (p. 198): a thin flat stroke over the ы is taken for a speck; «вы̀купить» is possible.
+- sivko-burko-1, -2 and kosoruchka-1, -2 are still passed over (entry of 2026-12-26).

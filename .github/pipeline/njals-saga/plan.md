@@ -97,7 +97,7 @@
 | njals-saga-091 | Summons to the Fifth Court | chapter 144 (part 1 of 2), pp. 361–365 | published |
 | njals-saga-092 | The Fifth Court Gives Judgment | chapter 144 (part 2 of 2), pp. 366–368 | published |
 | njals-saga-093 | Þórhallr Leaves His Booth | chapter 145 (part 1 of 2), pp. 368–374 | published |
-| njals-saga-094 | The Settlement at the Althing | chapter 145 (part 2 of 2), pp. 374–379 | established |
+| njals-saga-094 | Hallr of Síða Speaks for Peace | chapter 145 (part 2 of 2), pp. 374–379 | established |
 | njals-saga-095 |  | chapter 146, pp. 379–384 | todo |
 | njals-saga-096 |  | chapters 147–148, pp. 384–388 | todo |
 | njals-saga-097 |  | chapter 149, pp. 388–391 | todo |

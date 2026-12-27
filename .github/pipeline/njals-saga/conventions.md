@@ -766,6 +766,16 @@ Record: `../text-sources.json`.
 | hálf fjórða tylpt | half the-fourth twelve (`l`); three and a half twelves (`i`) |
 | standa á sporði e-m | stand on tail to (`l`); be a match for (`i`) |
 | ór vǫndu at ráða | out-of a-hard (matter) to find-a-way (`l`); hard to find a way out of (`i`) |
+| Skarpheðinsnautr | Skarpheðinn's-Gift (`l`); Skarpheðinn's Gift (`i`) |
+| Þorvaldr kroppinskeggi | Þorvaldr Curl-Beard |
+| Virkisbúð | as in the Norse; "fortified booth" in the note |
+| Vatnsfirðingabúð | the-Vatnsfirðingar's-booth (`l`); the booth of the people of Vatnsfjǫrðr (`i`) |
+| hrøkkva undan | shrink away (`l`); fall back (`i`) |
+| heróp | war-shout (`l`); war cry (`i`) |
+| kveisunagli | boil-core (`l`); core of the boil (`i`) |
+| blóðrefill | blood-point (`l`); point of the sword (`i`) |
+| lítilmenni | small-man (`l`); man of no great account (`i`) |
+| sverðskriði | sword-cutler |
 
 Place names stand in the Norse nominative in `l` and `i` (Vǫllr, Rangárvellir, Laxárdalr, Hvítá, Vík).
 

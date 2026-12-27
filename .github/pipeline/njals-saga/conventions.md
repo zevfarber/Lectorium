@@ -776,6 +776,12 @@ Record: `../text-sources.json`.
 | blóðrefill | blood-point (`l`); point of the sword (`i`) |
 | lítilmenni | small-man (`l`); man of no great account (`i`) |
 | sverðskriði | sword-cutler |
+| Raufarfell, Hreppar | as in the Norse; explained in the note |
+| haustþing / várþing | autumn-thing / spring-thing (`l`); autumn / spring assembly (`i`) |
+| leggja ógildan | lay un-paid-for (`l`); let lie with no wergild due (`i`) |
+| fern manngjǫld | four-fold man-payments (`l`); fourfold wergild (`i`) |
+| gǫrr útan | made out(-of the land) (`l`); sentenced to go abroad (`i`) |
+| eiga útkvæmt | have out-coming (`l`); be allowed to come back (`i`) |
 
 Place names stand in the Norse nominative in `l` and `i` (Vǫllr, Rangárvellir, Laxárdalr, Hvítá, Vík).
 

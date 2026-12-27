@@ -7577,3 +7577,9 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Tight in print but written open, as in the rest of the archive: امير المؤمنين, احمد الدنف, آخر النهار, فقالوا له; شهرزاد is written as one word. Gaps inside a word were closed.
 - The running heads, catchwords and signature marks are not transcribed. Dalila the Crafty goes on; Night 707 is still open at P2049L23.
 - Nothing waits on the owner.
+
+## Night 702 (P2034L05–P2036L03, published 2026-12-27, unattended)
+- Drafted by the run itself in one slice, not by several helpers: the night has only 44 lines. Reviewed once by a helper, who translated the Arabic before reading the draft. The page images were not consulted.
+- Misprints corrected (emend.json, 4 entries): P2034L21 اغساره (اعساره), P2034L22 رائجة (رائحة), P2035L21 منذز مان (منذ زمان).
+- Settled from Dozy's Supplement (vol. 1), which cites these lines: P2035L02 الدسترة, a hand-saw (Persian), though it is an odd tool for emptying vats, and the note says so; P2035L21 البعيد, 'the far one', for 'you' in a curse; P2034L19 بطال, out of work. The vowels of dastara are ours.
+- Nothing waits on the owner.

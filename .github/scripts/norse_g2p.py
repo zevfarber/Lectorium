@@ -43,7 +43,8 @@ LEXICON = {"samfarir": "ˈsamfarɪr", "rómferðar": "ˈromfɛrðar", "hoffólki
            "helmingarfélag": "ˈhɛlmɪŋgarfelag", "málafylgjumaðr": "ˈmaːlafʏlgjʊmaðr", "kálfafells": "ˈkaːlvafɛls",
            "vápnfœrr": "ˈvaːpnfœr",
            "blóðfossinn": "ˈbloðfɔsɪn", "vágfǫllin": "ˈvaːgfɔlɪn", "raufarfells": "ˈrouvarfɛls",
-           "raufarfelli": "ˈrouvarfɛlɪ", "sigfússsonar": "ˈsɪgfussɔnar"}
+           "raufarfelli": "ˈrouvarfɛlɪ", "sigfússsonar": "ˈsɪgfussɔnar",
+           "sáttarfundarins": "ˈsaːtarfʊndarɪns", "sáttarfundinum": "ˈsaːtarfʊndɪnʊm"}
 
 
 def ipa(word):

@@ -799,6 +799,26 @@ Record: `../text-sources.json`.
 | e-m verðr sárkeypt við e-n | become sorely-bought with (`l`); find someone a costly man to deal with (`i`) |
 | vígsmál (eiga … eptir e-n) | the-killing-case after (`l`); the suit for the killing of (`i`) |
 | at sínum þriðjungi | at his-own third (`l`); his own third of the payment (`i`) |
+| Bjǫrn hvíti | Bjǫrn the White |
+| Þórsmǫrk, Gásasandr | as in the Norse; explained in the note |
+| sáttarfundr | the-settlement-meeting (`l`); the meeting (`i`) |
+| segja á ósátt sína | say on one's displeasure (`l`); say outright that one will be angry (`i`) |
+| segja fyrir (terms) | say before (`l`); lay down (`i`) |
+| suðrganga | south-going (`l`); pilgrimage to Rome (`i`) |
+| taka við handsǫlum á (fé) | take with hand-pledges on (`l`); take over by a handshake (`i`) |
+| eigna e-m | assign to (`l`); make over to (`i`) |
+| upp tekit (of property) | taken up (`l`); seized (`i`) |
+| sǫkudólgr | suit-enemy (`l`); enemy (`i`) |
+| inna af hendi | perform from hand (`l`); carry out, carry through (`i`) |
+| taka e-n af baki | take off (the-horse's) back (`l`); help down from his horse (`i`) |
+| gefin til fjár | given for money (`l`); married to him for his money (`i`) |
+| sjálfhœlinn | self-praising (`l`); given to praising oneself (`i`) |
+| skyggn / frár | sharp-sighted / swift (`l`); keen-sighted / fast (`i`) |
+| fokit í ǫll skjól | drifted into all shelters (`l`); the snow has drifted into every shelter (`i`) |
+| hversdagsmaðr | everyday-man (`l`); everyday man (`i`) |
+| Trǫll hafi þitt hól | Trolls have your boasting (`l`); May the trolls have your boasting (`i`) |
+| mæla e-m tál | talk delusion to (`l`); talk someone into a delusion (`i`) |
+| á fára manna viti | on few men's knowledge (`l`); only a few people knew (`i`) |
 
 Place names stand in the Norse nominative in `l` and `i` (Vǫllr, Rangárvellir, Laxárdalr, Hvítá, Vík).
 

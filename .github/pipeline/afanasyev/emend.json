@@ -1,160 +1,1115 @@
 [
- {"id": "kolobok", "print": "бабушчши", "read": "бабушки", "page": "60", "note": "The hare's song: the print has a garbled «бабушчши», a misprint for «бабушки» (the same line in every later stanza), corrected here."},
- {"id": "kolobok", "print": "раэокъ", "read": "разокъ", "page": "61", "note": "The print has «раэокъ», with э for з, a misprint for «разокъ» (as two sentences earlier), corrected here."},
- {"id": "terem-mukhi", "print": "кто, кто кто", "read": "кто, кто, кто", "page": "92", "note": "The fox's question: the print drops the comma («кто, кто кто въ»), present in every other repetition, corrected here."},
- {"id": "terem-mukhi", "print": "кто; кто", "read": "кто, кто", "page": "92", "note": "The hare's question: the print has a semicolon («кто; кто»), a misprint for the comma of every other repetition, corrected here."},
- {"id": "terem-mukhi", "print": "комаръ-нискунъ", "read": "комаръ-пискунъ", "page": "92", "note": "The print has «нискунъ», with н for п, a misprint for «пискунъ» (as everywhere else in the variant), corrected here."},
- {"id": "terem-mukhi", "print": "медвѣвь", "read": "медвѣдь", "page": "93", "note": "The print has «медвѣвь», with в for д, a misprint for «медвѣдь», corrected here."},
- {"id": "repka", "print": "бабка за дѣдка. дѣдко", "read": "бабка за дѣдка, дѣдко", "page": "106", "note": "In the granddaughter's round the print has a full stop after «дѣдка» where every other round has a comma (the next word is lower-case), a misprint for the comma, corrected here."},
- {"id": "kurochka", "print": "нестро", "read": "пестро", "page": "87", "note": "In the old couple's retelling the print has «нестро», with н for п, a misprint for «пестро» (as in the narration four lines earlier), corrected here."},
- {"id": "kurochka", "print": "удавилась Идетъ", "read": "удавилась. Идетъ", "page": "87", "note": "The print has no full stop after «удавилась» (the footnote marker stands there) before the capital of «Идетъ»; the stop is supplied here."},
- {"id": "kurochka", "print": "въ задворенкѣ.", "read": "въ задворенкѣ,", "page": "88", "note": "In the second round of the song the print has a full stop after «задворенкѣ» where the first and third rounds have a comma (the sentence runs on into «Была курочка-рябушечка»), a misprint for the comma, corrected here."},
- {"id": "kurochka", "print": "побуту́сились. тынъ", "read": "побуту́сились, тынъ", "page": "88", "note": "In the second round of the song the print has a full stop after «побуту́сились» before lower-case «тынъ», where the first round has a comma, a misprint for the comma, corrected here."},
- {"id": "morozko-a", "print": "нагдядѣлась", "read": "наглядѣлась", "page": "125", "note": "The stepmother's «я вдоволь на тебя нагдядѣлась»: the print has «нагдядѣлась», with д for л, a misprint for «наглядѣлась», corrected here."},
- {"id": "vasilisa-prekrasnaya-a", "print": "бѣлей", "read": "бѣлой", "page": "135", "note": "The first rider: the print has «самъ бѣлей», a misprint for «бѣлой» (as «самъ красной», «самъ черной», and «конь подъ нимъ бѣлой» in the same sentence), corrected here."},
- {"id": "vasilisa-prekrasnaya-a", "print": "занерлось", "read": "заперлось", "page": "136", "note": "The print has «занерлось», with н for п (the letter is heavily inked but has its bar in the middle), a misprint for «заперлось», corrected here."},
- {"id": "vasilisa-prekrasnaya-b", "print": "котоый", "read": "который", "page": "138", "note": "The print has «кото-ый», broken over the line with the р dropped, a misprint for «который», corrected here."},
- {"id": "vasilisa-prekrasnaya-b", "print": "себѣ. ужь", "read": "себѣ, ужь", "page": "138", "note": "The print has a full stop after «думаетъ себѣ» before lower-case «ужь», a misprint for a comma (the sentence runs on), corrected here."},
- {"id": "vasilisa-prekrasnaya-b", "print": "черена", "read": "черепа", "page": "139", "note": "The print has «черена», with н for п, a misprint for «черепа» (as in the sentence before), corrected here."},
- {"id": "vasilisa-prekrasnaya-b", "print": "окиомъ", "read": "окномъ", "page": "140", "note": "The print has «окиомъ», with и for н, a misprint for «окномъ», corrected here."},
- {"id": "kot-petukh-i-lisa", "print": "пѣень", "read": "пѣснь", "page": "29", "note": "Variant б: the print has «ту-же пѣень», with е for с, a misprint for «пѣснь» (the same song again), corrected here."},
- {"id": "kot-petukh-i-lisa", "print": "стотри", "read": "смотри", "page": "30", "note": "Variant б: the print has «стотри», with т for м, a misprint for «смотри» (as the day before: «смотри же»), corrected here."},
- {"id": "lisichka-sestrichka-d", "print": "гэрю", "read": "горю", "page": "21", "note": "Variant ж: the print has «гэрю», with э (a turned sort) for о, a misprint for «горю» (пособи горю), corrected here."},
- {"id": "lisichka-sestrichka-c", "print": "хозяйзкимъ", "read": "хозяйскимъ", "page": "16", "note": "Variant г: the print has «хозяйзкимъ» (broken across the line, хозяй-зкимъ), with з for с, a misprint for «хозяйскимъ» (as a few lines later), corrected here."},
- {"id": "lisichka-sestrichka-c", "print": "са нее", "read": "за нее", "page": "16", "note": "Variant г: the print has «са нее», with с for з, a misprint for «за нее» (got a gosling for it), corrected here."},
- {"id": "sestritsa-alenushka", "print": "биралъ", "read": "бралъ", "page": "142", "note": "Variant а: the print has «не биралъ корму», with a stray и, a misprint for «не бралъ» (would not take its fodder), corrected here."},
- {"id": "lisa-placheya", "print": "онять", "read": "опять", "page": "37", "note": "The print has «онять», with н for п, a misprint for «опять» (climbed up again), corrected here."},
- {"id": "lisa-placheya", "print": "ухватилн", "read": "ухватили", "page": "38", "note": "The print has «ухватилн», with н for и, a misprint for «ухватили», corrected here."},
- {"id": "koza", "print": "ка тя людъ", "read": "на тя людъ", "page": "55", "note": "The print has «пошлю ка тя людъ», with к for н, a misprint for «пошлю на тя людъ» (I'll send the people on you), corrected here."},
- {"id": "koza", "print": "Нѣть", "read": "Нѣтъ", "page": "56", "note": "The print has «Нѣть» (soft sign) in the refrain after the axe round, a misprint for «Нѣтъ», as everywhere else, corrected here."},
- {"id": "odnobokoy-baran", "print": "шко јетотъ баравъ", "read": "што јетотъ баранъ", "page": "64", "note": "The print has «шко јетотъ баравъ», two misprints (к for т in «што», в for н in «баранъ») for «што јетотъ баранъ», corrected here."},
- {"id": "orel-i-vorona", "print": "носадить", "read": "посадить", "page": "91", "note": "The last word: the print has «носадить», with н for п (the letter is heavily inked but has its bar in the middle), a misprint for «посадить», corrected here."},
- {"id": "belaya-utochka", "print": "пе хотѣла", "read": "не хотѣла", "page": "146", "note": "The print has «пе хотѣла», a misprint for «не хотѣла», corrected here."},
- {"id": "belaya-utochka", "print": "Я вѣдьму", "read": "А вѣдьму", "page": "148", "note": "The print has «Я вѣдьму», a misprint for «А вѣдьму», corrected here."},
- {"id": "kuritsa-i-petukh", "print": "далъ", "read": "дамъ", "page": "85", "note": "The print has «далъ», a misprint for «дамъ» ‘I will give’, corrected here (the lime tree and the cow both say «въ тѣ-поръ дамъ …»)."},
- {"id": "yorsh-shchetinnikov-a", "print": "въ тотъ", "read": "въ томъ", "page": "94", "note": "The print has «въ тотъ», a misprint for «въ томъ», corrected here (the formula «въ томъ свидѣтели» is right everywhere else)."},
- {"id": "yorsh-shchetinnikov-a", "print": "дошечди", "read": "дошедчи", "page": "96", "note": "The print has «дошечди», a misprint for «дошедчи», corrected here (the word is right on p. 95)."},
- {"id": "dokuchnye-skazki", "print": "d.", "read": "b.", "page": "116", "note": "The print has «d.», a misprint for «b.», corrected here (the table of contents lists the three tales as a, b, c)."},
- {"id": "chudesnye-koni", "print": "требя", "read": "треба", "page": "153", "note": "The print has «требя», a misprint for «треба» ‘(what) is needed’, corrected here (the word is right everywhere else in the tale)."},
- {"id": "chudesnye-koni", "print": "И акъ", "read": "И якъ", "page": "154", "note": "The print has «И акъ», a misprint for «И якъ» ‘and when’, corrected here (the same sentence has «якъ» for the other two horses)."},
- {"id": "morskoy-tsar-i-vasilisa-premudraya-a-1", "print": "испужался.", "read": "испужался?", "page": "97", "note": "The eagle’s third question: the print has «испужался.» with a full stop, where the same question has a question mark both times before, a misprint for «испужался?», corrected here."},
- {"id": "morskoy-tsar-i-vasilisa-premudraya-a-2", "print": "раепростился", "read": "распростился", "page": "98", "note": "The print has «раепростился», with е for с, a misprint for «распростился», corrected here."},
- {"id": "morskoy-tsar-i-vasilisa-premudraya-a-2", "print": "ронишь?«", "read": "ронишь?»", "page": "99", "note": "The print has «ронишь?«», the closing quotation mark turned the wrong way, a misprint for «?»», corrected here."},
- {"id": "morskoy-tsar-i-vasilisa-premudraya-a-2", "print": "распроеи", "read": "распроси", "page": "100", "note": "The print has «распроеи», with е for с, a misprint for «распроси», corrected here."},
- {"id": "morskoy-tsar-i-vasilisa-premudraya-a-2", "print": "Висилиса", "read": "Василиса", "page": "102", "note": "The print has «Висилиса», with и for а, a misprint for «Василиса» (as a few lines before), corrected here."},
- {"id": "morskoy-tsar-i-vasilisa-premudraya-a-2", "print": "Висилису", "read": "Василису", "page": "102", "note": "The print has «Висилису», with и for а, a misprint for «Василису», corrected here."},
- {"id": "morskoy-tsar-i-vasilisa-premudraya-a-3", "print": "Пускай попариться", "read": "Пускай попарится", "page": "103", "note": "The print has «Пускай попариться», the infinitive with ь, a misprint for the third person «попарится» (as «Пускай прійдетъ!» twice before), corrected here."},
- {"id": "morskoy-tsar-i-vasilisa-premudraya-b-1", "print": "стоѝтъ», мѣдный городъ", "read": "стоѝтъ мѣдный городъ", "page": "107", "note": "The print has «стоѝтъ», мѣдный городъ», with a closing quotation mark and a comma in the middle of the speech, a misprint for «стоѝтъ мѣдный городъ» (as «стоѝтъ золотой городъ» on p. 108), corrected here."},
- {"id": "morskoy-tsar-i-vasilisa-premudraya-b-1", "print": "съ серебреными, ключиками", "read": "съ серебреными ключиками", "page": "108", "note": "The print has «съ серебреными, ключиками», with a comma between adjective and noun, a misprint for «съ серебреными ключиками» (as a few lines below), corrected here."},
- {"id": "morskoy-tsar-i-vasilisa-premudraya-b-2", "print": "съ свою избу", "read": "въ свою избу", "page": "109", "note": "The print has «съ свою избу», with съ for въ, a misprint for «въ свою избу», corrected here."},
- {"id": "malchik-s-palchik", "print": "отонру", "read": "отопру", "page": "89", "note": "The print has «отонру», with н for п, a misprint for «отопру», corrected here."},
- {"id": "khitraya-nauka-1", "print": "оставатѣся", "read": "оставаться", "page": "91", "note": "The print has «оставатѣся», with ѣ for ь, a misprint for «оставаться» (as on p. 92), corrected here."},
- {"id": "khitraya-nauka-1", "print": "повыше, всѣхъ", "read": "повыше всѣхъ", "page": "91", "note": "The print has «повыше, всѣхъ», with a comma inside the phrase, a misprint for «повыше всѣхъ» (as in the next sentence but one), corrected here."},
- {"id": "khitraya-nauka-2", "print": "внрямь", "read": "впрямь", "page": "93", "note": "The print has «внрямь», with н for п, a misprint for «впрямь», corrected here."},
- {"id": "khitraya-nauka-2", "print": "дочка сказываетъ", "read": "дочка, сказываетъ", "page": "95", "note": "The print has «дочка сказываетъ», without the comma that closes the address, a misprint for «дочка, сказываетъ» (as «Ну, дочка, говоритъ» on p. 94), corrected here."},
- {"id": "khitraya-nauka-2", "print": "Где-же", "read": "Гдѣ-же", "page": "95", "note": "The print has «Где-же», with е for ѣ, a misprint for «Гдѣ-же» (as on p. 94), corrected here."},
- {"id": "khitraya-nauka-2", "print": "серно", "read": "зерно", "page": "95", "note": "The print has «серно», with с for з, a misprint for «зерно» (as «зернами» just before), corrected here."},
-{"id": "morskoy-tsar-i-vasilisa-premudraya-c-2", "print": "свѣтъ мы мой милый", "read": "свѣтъ ты мой милый", "page": "116", "note": "The print has «свѣтъ мы мой милый», with мы for ты, a misprint for «свѣтъ ты мой милый» (as on p. 115), corrected here."},
- {"id": "utka-s-zolotymi-yaytsami-b", "print": "нродалъ", "read": "продалъ", "page": "238", "note": "The print has «нродалъ», with н for п, a misprint for «продалъ» (as «продалъ» a few lines below), corrected here."},
- {"id": "utka-s-zolotymi-yaytsami-b", "print": "накунилъ", "read": "накупилъ", "page": "238", "note": "The print has «накунилъ», with н for п, a misprint for «накупилъ» (as «накупилъ» a few lines below), corrected here."},
- {"id": "beznogoy-i-slepoy-bogatyri-2", "print": "ни отъ роду", "read": "не отъ роду", "page": "171", "note": "The print has «ни отъ роду», with и for е, a misprint for «не отъ роду», corrected here."},
- {"id": "beznogoy-i-slepoy-bogatyri-3", "print": "шапка сѣлъ", "read": "шапка, сѣлъ", "page": "173", "note": "The print has «шапка сѣлъ», without the comma that closes the name, a misprint for «шапка, сѣлъ» (as everywhere else in the tale), corrected here."},
- {"id": "tsarevich-i-ego-sluga-2", "print": "змѣиней", "read": "змѣиной", "page": "183", "note": "The print has «змѣиней», with е for о, a misprint for «змѣиной» (as «змѣиную» a few lines below), corrected here."},
- {"id": "okamenyeloe-tsarstvo", "print": "Записана въ", "read": "(Записана въ", "page": "197", "note": "The print has «Записана въ», without the opening bracket, a misprint for «(Записана въ» (the closing bracket is printed), corrected here."},
- {"id": "chudesny-yashchik", "print": "возьми вонъ ту карету; какъ только сядешь — зашшурся. «Нашъ", "read": "«возьми вонъ ту карету; какъ только сядешь — зашшурся.» Нашъ", "page": "198", "note": "The print has «возьми вонъ ту карету; какъ только сядешь — зашшурся. «Нашъ», with the quotation mark that should open the master’s words set after them, a misprint for ««возьми вонъ ту карету; какъ только сядешь — зашшурся.» Нашъ», corrected here."},
- {"id": "soldat-izbavlyaet-tsarevnu-2", "print": "до̀ смерти ни убилъ", "read": "до̀ смерти не убилъ", "page": "209", "note": "The print has «до̀ смерти ни убилъ», a misprint for «до̀ смерти не убилъ» (чуть было … не ‘all but’), corrected here."},
- {"id": "narodnye-anekdoty-2", "print": "ты насъ.»", "read": "ты насъ.", "page": "11", "note": "The print has «ты насъ.»», with a closing quotation mark that nothing opened, a misprint for «ты насъ.», corrected here."},
- {"id": "narodnye-anekdoty-4", "print": "кажется. дорого", "read": "кажется, дорого", "page": "17", "note": "The print has «кажется. дорого», a misprint for «кажется, дорого», corrected here."},
- {"id": "shut-2", "print": "епускай, братъ", "read": "спускай, братъ", "page": "39", "note": "The print has «епускай, братъ», a misprint for «спускай, братъ», corrected here."},
- {"id": "batrak-2", "print": "замѣето", "read": "замѣсто", "page": "46", "note": "The print has «замѣето», a misprint for «замѣсто», corrected here."},
- {"id": "pro-fomu-berennikova", "print": "надписи Ѳома Беренникова", "read": "надписи Ѳомы Беренникова", "page": "49", "note": "The print has «надписи Ѳома Беренникова», a misprint for «надписи Ѳомы Беренникова», corrected here."},
- {"id": "pro-fomu-berennikova", "print": "значится. «воюетъ", "read": "значится: «воюетъ", "page": "50", "note": "The print has «значится. «воюетъ», a misprint for «значится: «воюетъ», corrected here."},
- {"id": "pro-fomu-berennikova", "print": "яа̀ лошадь", "read": "на̀ лошадь", "page": "51", "note": "The print has «яа̀ лошадь», a misprint for «на̀ лошадь», corrected here."},
- {"id": "zlaya-zhena-2", "print": "Аннипъ", "read": "Антипъ", "page": "62", "note": "The print has «Аннипъ», a misprint for «Антипъ», corrected here."},
- {"id": "tri-kopeechki", "print": "кунца", "read": "купца", "page": "156", "note": "The print has «кунца», a misprint for «купца», corrected here."},
- {"id": "roga", "print": "нодхватили", "read": "подхватили", "page": "176", "note": "The print has «нодхватили», a misprint for «подхватили», corrected here."},
- {"id": "roga", "print": "коверъ-самолёгъ", "read": "коверъ-самолётъ", "page": "177", "note": "The print has «коверъ-самолёгъ», a misprint for «коверъ-самолётъ», corrected here."},
- {"id": "masenzhny-dzyadok-1", "print": "дзнунай", "read": "дзиунай", "page": "186", "note": "The print has «дзнунай», a misprint for «дзиунай», corrected here."},
- {"id": "kupecheskaya-doch-i-sluzhanka-1", "print": "эавяла́", "read": "завяла́", "page": "193", "note": "The print has «эавяла́», a misprint for «завяла́», corrected here."},
- {"id": "skripach-v-adu", "print": "цѣнами", "read": "цѣпами", "page": "218", "note": "The print has «цѣнами», a misprint for «цѣпами», corrected here."},
- {"id": "skripach-v-adu", "print": "занѣли", "read": "запѣли", "page": "219", "note": "The print has «занѣли», a misprint for «запѣли», corrected here."},
- {"id": "sosvatannye-deti", "print": "лежитѣ", "read": "лежитъ", "page": "223", "note": "The print has «лежитѣ», a misprint for «лежитъ», corrected here."},
- {"id": "doka-na-doku", "print": "крѣнко", "read": "крѣпко", "page": "227", "note": "The print has «крѣнко», a misprint for «крѣпко», corrected here."},
- {"id": "dve-doli", "print": "деньгя", "read": "деньги", "page": "229", "note": "The print has «деньгя», a misprint for «деньги», corrected here."},
- {"id": "durak-i-bereza", "print": "нріѣхали", "read": "пріѣхали", "page": "231", "note": "The print has «нріѣхали», a misprint for «пріѣхали», corrected here."},
- {"id": "finist-yasny-sokol-2", "print": "брилльяптовые", "read": "брилльянтовые", "page": "7", "note": "The print has «брилльяптовые», a misprint for «брилльянтовые», corrected here."},
- {"id": "marya-morevna-1", "print": "до отвалу выспаться, да тогда въ догонь ѣхать — и то поспѣемъ!»", "read": "до отвалу выспаться, да тогда въ догонь ѣхать — и то поспѣемъ!", "page": "103", "note": "The print has «до отвалу выспаться, да тогда въ догонь ѣхать — и то поспѣемъ!»», with a closing quotation mark that nothing opened (the horse’s speech begins with a dash), a misprint for «до отвалу выспаться, да тогда въ догонь ѣхать — и то поспѣемъ!», corrected here."},
- {"id": "marya-morevna-1", "print": "бочку - скрѣпилъ", "read": "бочку — скрѣпилъ", "page": "104", "note": "The print has «бочку - скрѣпилъ», with a short stroke like a hyphen for the dash, a misprint for «бочку — скрѣпилъ», corrected here."},
- {"id": "marya-morevna-2", "print": "быть тебѣ опять изрублену.", "read": "быть тебѣ опять изрублену.»", "page": "108", "note": "The print has «быть тебѣ опять изрублену.», without the mark that closes the speech, a misprint for «быть тебѣ опять изрублену.»», corrected here."},
- {"id": "baba-yaga-v1-a", "print": "нрипасти", "read": "припасти", "page": "31", "note": "The print has «нрипасти», a misprint for «припасти», corrected here."},
- {"id": "baba-yaga-v1-b", "print": "нерейдетъ", "read": "перейдетъ", "page": "33", "note": "The print has «нерейдетъ», a misprint for «перейдетъ», corrected here."},
- {"id": "baba-yaga-v1-b", "print": "нлемянушка", "read": "племянушка", "page": "33", "note": "The print has «нлемянушка», a misprint for «племянушка», corrected here."},
- {"id": "koshchey-bezsmertnoy-v2-1", "print": "въ зяйцѣ", "read": "въ зайцѣ", "page": "249", "note": "The print has «въ зяйцѣ», a misprint for «въ зайцѣ», corrected here."},
- {"id": "koshchey-bezsmertnoy-v2-2", "print": "не тронь Иванъ-царевичъ", "read": "не тронь, Иванъ-царевичъ", "page": "249", "note": "The print has «не тронь Иванъ-царевичъ», without the comma that opens the address, a misprint for «не тронь, Иванъ-царевичъ», corrected here."},
- {"id": "likho-odnoglazoe", "print": "я кузнецъ.", "read": "я кузнецъ.»", "page": "60", "note": "The print has «я кузнецъ.», without the mark that closes the speech, a misprint for «я кузнецъ.»», corrected here."},
- {"id": "likho-odnoglazoe", "print": "говорятъ зайдемъ", "read": "говорятъ, зайдемъ", "page": "60", "note": "The print has «говорятъ зайдемъ», without the comma at the line end, a misprint for «говорятъ, зайдемъ», corrected here."},
- {"id": "likho-odnoglazoe", "print": "«Вотъ говоритъ", "read": "«Вотъ, говоритъ", "page": "61", "note": "The print has ««Вотъ говоритъ», without the comma, a misprint for ««Вотъ, говоритъ», corrected here."},
- {"id": "poydi-tuda-ne-znayu-kuda-a-1", "print": "золотой казной»", "read": "золотой казной.»", "page": "28", "note": "The print has «золотой казной»», without the full stop, a misprint for «золотой казной.»», corrected here."},
- {"id": "poydi-tuda-ne-znayu-kuda-a-1", "print": "поготь", "read": "ноготь", "page": "28", "note": "The print has «поготь», a misprint for «ноготь», corrected here."},
- {"id": "poydi-tuda-ne-znayu-kuda-a-1", "print": "не хочешь ли Саура", "read": "не хочешь ли, Саура", "page": "29", "note": "The print has «не хочешь ли Саура», without the comma that opens the address, a misprint for «не хочешь ли, Саура», corrected here."},
- {"id": "poydi-tuda-ne-znayu-kuda-a-2", "print": "понасть", "read": "попасть", "page": "30", "note": "The print has «понасть», a misprint for «попасть», corrected here."},
- {"id": "poydi-tuda-ne-znayu-kuda-a-2", "print": "Тарабаповъ", "read": "Тарабановъ", "page": "30", "note": "The print has «Тарабаповъ», a misprint for «Тарабановъ», corrected here."},
- {"id": "poydi-tuda-ne-znayu-kuda-b-1", "print": "нечего не умѣетъ", "read": "ничего не умѣетъ", "page": "32", "note": "The print has «нечего не умѣетъ», a misprint for «ничего не умѣетъ», corrected here."},
- {"id": "poydi-tuda-ne-znayu-kuda-b-2", "print": "подавай обѣдъ.", "read": "подавай обѣдъ.»", "page": "38", "note": "The print has «подавай обѣдъ.», without the mark that closes the speech, a misprint for «подавай обѣдъ.»», corrected here."},
- {"id": "poydi-tuda-ne-znayu-kuda-b-2", "print": "вымолвялъ", "read": "вымолвилъ", "page": "38", "note": "The print has «вымолвялъ», a misprint for «вымолвилъ», corrected here."},
- {"id": "zolotaya-rybka", "print": "хочетъ быть воеводихой. «Хорошо", "read": "хочетъ быть воеводихой.» «Хорошо", "page": "162", "note": "The print has «хочетъ быть воеводихой. «Хорошо», without the mark that closes the speech, a misprint for «хочетъ быть воеводихой.» «Хорошо», corrected here."},
- {"id": "tri-tsarstva-v1", "print": "она тебя вынесетъ.»", "read": "она тебя вынесетъ.", "page": "46", "note": "The print has «она тебя вынесетъ.»», with a closing quotation mark where none was opened (the speech begins with a dash), a misprint for «она тебя вынесетъ.», corrected here."},
- {"id": "sivko-burko-2", "print": "ширянку", "read": "ширинку", "page": "257", "note": "The print has «ширянку», a misprint for «ширинку», corrected here."},
- {"id": "kosoruchka-1", "print": "одѣвайся. — Вотъ", "read": "одѣвайся.» — Вотъ", "page": "55", "note": "The print has «одѣвайся. — Вотъ», without the mark that closes the speech, a misprint for «одѣвайся.» — Вотъ», corrected here."},
- {"id": "telpushok", "print": "па лапату", "read": "на лапату", "page": "41", "note": "The print has «па лапату», a misprint for «на лапату», corrected here."},
- {"id": "norka-zver-2", "print": "акъ на томъ", "read": "якъ на томъ", "page": "52", "note": "The print has «акъ на томъ», a misprint for «якъ на томъ», corrected here."},
- {"id": "ivan-durak", "print": "къ кучу", "read": "въ кучу", "page": "190", "note": "The print has «къ кучу», a misprint for «въ кучу», corrected here."},
- {"id": "burya-bogatyr-ivan-koroviy-syn-2", "print": "носвистомъ", "read": "посвистомъ", "page": "13", "note": "The print has «носвистомъ», a misprint for «посвистомъ», corrected here."},
- {"id": "burya-bogatyr-ivan-koroviy-syn-2", "print": "но сѣнной", "read": "по сѣнной", "page": "14", "note": "The print has «но сѣнной», a misprint for «по сѣнной», corrected here."},
- {"id": "burya-bogatyr-ivan-koroviy-syn-3", "print": "Буря-богатырь говорятъ", "read": "Буря-богатырь говоритъ", "page": "20", "note": "The print has «Буря-богатырь говорятъ», a misprint for «Буря-богатырь говоритъ», corrected here."},
- {"id": "burya-bogatyr-ivan-koroviy-syn-4", "print": "своей дочеря:", "read": "своей дочери:", "page": "22", "note": "The print has «своей дочеря:», a misprint for «своей дочери:», corrected here."},
- {"id": "burya-bogatyr-ivan-koroviy-syn-4", "print": "дѣвицей и говорятъ", "read": "дѣвицей и говоритъ", "page": "23", "note": "The print has «дѣвицей и говорятъ», a misprint for «дѣвицей и говоритъ», corrected here."},
- {"id": "tsar-devitsa-v8-2", "print": "припускали, коней", "read": "припускали коней", "page": "154", "note": "The print has «припускали, коней», with a misprinted comma, for «припускали коней», corrected here."},
- {"id": "koshchey-bezsmertnoy-v8-1", "print": "стоищь", "read": "стоишь", "page": "71", "note": "The print has «стоищь», a misprint for «стоишь», corrected here."},
- {"id": "letuchiy-korabl-1", "print": "кугь", "read": "куль", "page": "140", "note": "The print has «кугь», a misprint for «куль», corrected here."},
- {"id": "letuchiy-korabl-1", "print": "невѣдомо. Здоровъ", "read": "невѣдомо. «Здоровъ", "page": "139", "note": "The print has «невѣдомо. Здоровъ», without the mark that opens the speech, a misprint for «невѣдомо. «Здоровъ», corrected here."},
- {"id": "letuchiy-korabl-2", "print": "не сдѣлаетъ!»", "read": "не сдѣлаетъ!", "page": "142", "note": "The print has «не сдѣлаетъ!»», with a closing quotation mark that nothing opened, a misprint for «не сдѣлаетъ!», corrected here."},
- {"id": "molozhavye-yabloki-i-zhivaya-voda-a", "print": "Захарьевна. Ягишна", "read": "Захарьевна.» Ягишна", "page": "42", "note": "The print has «Захарьевна. Ягишна», without the mark that closes the speech, a misprint for «Захарьевна.» Ягишна», corrected here."},
- {"id": "molozhavye-yabloki-i-zhivaya-voda-a", "print": "нодъ", "read": "подъ", "page": "43", "note": "The print has «нодъ», a misprint for «подъ», corrected here."},
- {"id": "molozhavye-yabloki-i-zhivaya-voda-a", "print": "стыдио", "read": "стыдно", "page": "44", "note": "The print has «стыдио», a misprint for «стыдно», corrected here."},
- {"id": "molozhavye-yabloki-i-zhivaya-voda-a", "print": "нриставилъ", "read": "приставилъ", "page": "45", "note": "The print has «нриставилъ», a misprint for «приставилъ», corrected here."},
- {"id": "zhar-ptitsa-i-sery-volk-1", "print": "гогорилъ", "read": "говорилъ", "page": "123", "note": "The print has «гогорилъ», a misprint for «говорилъ», corrected here."},
- {"id": "zhar-ptitsa-i-sery-volk-1", "print": "блавословеніе", "read": "благословеніе", "page": "123", "note": "The print has «блавословеніе», a misprint for «благословеніе», corrected here."},
- {"id": "zhar-ptitsa-i-sery-volk-2", "print": "нечали", "read": "печали", "page": "125", "note": "The print has «нечали», a misprint for «печали», corrected here."},
- {"id": "zhar-ptitsa-i-sery-volk-2", "print": "новели", "read": "повели", "page": "126", "note": "The print has «новели», a misprint for «повели», corrected here."},
- {"id": "zhar-ptitsa-i-sery-volk-2", "print": "коия", "read": "коня", "page": "126", "note": "The print has «коия», a misprint for «коня», corrected here."},
- {"id": "zhar-ptitsa-i-sery-volk-2", "print": "дурно сдѣлалъ.»", "read": "дурно сдѣлалъ.", "page": "127", "note": "The print has «дурно сдѣлалъ.»», with a closing quotation mark that nothing opened, a misprint for «дурно сдѣлалъ.», corrected here."},
- {"id": "zhar-ptitsa-i-sery-volk-4", "print": "живой воды.»", "read": "живой воды.", "page": "133", "note": "The print has «живой воды.»», with a closing quotation mark that nothing opened, a misprint for «живой воды.», corrected here."},
- {"id": "zhar-ptitsa-i-sery-volk-4", "print": "вею", "read": "всю", "page": "134", "note": "The print has «вею», a misprint for «всю», corrected here."},
- {"id": "molozhavye-yabloki-i-zhivaya-voda-b-2", "print": "Туть", "read": "Тутъ", "page": "50", "note": "The print has «Туть», a misprint for «Тутъ», corrected here."},
- {"id": "molozhavye-yabloki-i-zhivaya-voda-c-1", "print": "гогатырскія", "read": "богатырскія", "page": "54", "note": "The print has «гогатырскія», a misprint for «богатырскія», corrected here."},
- {"id": "molozhavye-yabloki-i-zhivaya-voda-c-1", "print": "носятъ.»", "read": "носятъ.", "page": "53", "note": "The print has «носятъ.»», with a closing quotation mark that nothing opened, a misprint for «носятъ.», corrected here."},
- {"id": "molozhavye-yabloki-i-zhivaya-voda-c-2", "print": "въ погребъ.»", "read": "въ погребъ.", "page": "56", "note": "The print has «въ погребъ.»», with a closing quotation mark that nothing opened, a misprint for «въ погребъ.», corrected here."},
- {"id": "molozhavye-yabloki-i-zhivaya-voda-c-2", "print": "онустите", "read": "опустите", "page": "57", "note": "The print has «онустите», a misprint for «опустите», corrected here."},
- {"id": "molozhavye-yabloki-i-zhivaya-voda-c-2", "print": "змѣя, убилъ", "read": "змѣя убилъ", "page": "58", "note": "The print has «змѣя, убилъ», a misprint for «змѣя убилъ», corrected here."},
- {"id": "molozhavye-yabloki-i-zhivaya-voda-d", "print": "копь", "read": "конь", "page": "64", "note": "The print has «копь», a misprint for «конь», corrected here."},
- {"id": "nesmeyana-tsarevna", "print": "няшелъ", "read": "нашелъ", "page": "285", "note": "The print has «няшелъ», a misprint for «нашелъ», corrected here."},
- {"id": "tsarevna-lyagushka-v7", "print": "до тогда-бъ", "read": "да тогда-бъ", "page": "173", "note": "The print has «до тогда-бъ», a misprint for «да тогда-бъ», corrected here."},
- {"id": "finist-yasny-sokol-v7-1", "print": "красная дѣвица?»", "read": "красная дѣвица?", "page": "4", "note": "The print has «красная дѣвица?»», with a closing quotation mark that nothing opened, a misprint for «красная дѣвица?», corrected here."},
- {"id": "finist-yasny-sokol-v7-2", "print": "матушкойо золотимся", "read": "матушкой озолотимся", "page": "5", "note": "The print has «матушкойо золотимся», a misprint for «матушкой озолотимся», corrected here."},
- {"id": "po-koleno-nogi-v-zolote-a", "print": "съ бочкѣ", "read": "въ бочкѣ", "page": "338", "note": "The print has «съ бочкѣ», with съ for въ, a misprint for «въ бочкѣ», corrected here."},
- {"id": "po-koleno-nogi-v-zolote-b-1", "print": "другаго брюха. Вотъ", "read": "другаго брюха.» Вотъ", "page": "342", "note": "The print has «другаго брюха. Вотъ», without the mark that closes the speech, a misprint for «другаго брюха.» Вотъ», corrected here."},
- {"id": "po-koleno-nogi-v-zolote-c", "print": "мѣсяцъ. Выскочила", "read": "мѣсяцъ.» Выскочила", "page": "345", "note": "The print has «мѣсяцъ. Выскочила», without the mark that closes the speech, a misprint for «мѣсяцъ.» Выскочила», corrected here."},
- {"id": "po-koleno-nogi-v-zolote-c", "print": "ощенилася.» Марья", "read": "ощенилася. Марья", "page": "346", "note": "The print has «ощенилася.» Марья», with a closing quotation mark that nothing opened, a misprint for «ощенилася. Марья», corrected here."},
- {"id": "po-koleno-nogi-v-zolote-c", "print": "утонемъ!»", "read": "утонемъ!", "page": "346", "note": "The print has «утонемъ!»», with a closing quotation mark that nothing opened, a misprint for «утонемъ!», corrected here."},
- {"id": "po-koleno-nogi-v-zolote-d-2", "print": "проенулась", "read": "проснулась", "page": "353", "note": "The print has «проенулась», with е for с, a misprint for «проснулась», corrected here."},
- {"id": "po-koleno-nogi-v-zolote-d-2", "print": "царскія!» На", "read": "царскія! На", "page": "353", "note": "The print has «царскія!» На», with a closing quotation mark that nothing opened, a misprint for «царскія! На», corrected here."},
- {"id": "tsar-morskoy-i-vasilisa-premudraya-v6-a-2", "print": "плечъ долей", "read": "плечъ долой", "page": "208", "note": "The print has «долей», with е for о, a misprint for «долой», corrected here."},
- {"id": "tsar-morskoy-i-vasilisa-premudraya-v6-a-2", "print": "докладомъ «Спасибо", "read": "докладомъ. «Спасибо", "page": "210", "note": "The print has «докладомъ «Спасибо», without the full stop, a misprint for «докладомъ. «Спасибо», corrected here."},
- {"id": "tsar-morskoy-i-vasilisa-premudraya-v6-a-2", "print": "Стучатся, въ двери", "read": "Стучатся въ двери", "page": "211", "note": "The print has «Стучатся, въ двери», with a misprinted comma, for «Стучатся въ двери», corrected here."},
- {"id": "tsar-morskoy-i-vasilisa-premudraya-v6-a-3", "print": "уткою, Прискакалъ", "read": "уткою. Прискакалъ", "page": "212", "note": "The print has «уткою, Прискакалъ», with a comma, a misprint for «уткою. Прискакалъ», corrected here."},
- {"id": "tsar-morskoy-i-vasilisa-premudraya-v6-c-4", "print": "передомъ, Вошелъ", "read": "передомъ. Вошелъ", "page": "225", "note": "The print has «передомъ, Вошелъ», with a comma, a misprint for «передомъ. Вошелъ», corrected here."},
- {"id": "tsar-morskoy-i-vasilisa-premudraya-v6-c-4", "print": "хорошо будетъ!»", "read": "хорошо будетъ!", "page": "226", "note": "The print has «хорошо будетъ!»», with a closing quotation mark that nothing opened, a misprint for «хорошо будетъ!», corrected here."},
- {"id": "tsar-morskoy-i-vasilisa-premudraya-v6-c-4", "print": "ночь. вырубить", "read": "ночь вырубить", "page": "227", "note": "The print has «ночь. вырубить», with a full stop that has no place there, a misprint for «ночь вырубить», corrected here."},
- {"id": "volshebnoe-koltso-1", "print": "рублевъ, Мартынка", "read": "рублевъ. Мартынка", "page": "263", "note": "The print has «рублевъ, Мартынка», with a comma, a misprint for «рублевъ. Мартынка», corrected here."}
+ {
+  "id": "kolobok",
+  "print": "бабушчши",
+  "read": "бабушки",
+  "page": "60",
+  "note": "The hare's song: the print has a garbled «бабушчши», a misprint for «бабушки» (the same line in every later stanza), corrected here."
+ },
+ {
+  "id": "kolobok",
+  "print": "раэокъ",
+  "read": "разокъ",
+  "page": "61",
+  "note": "The print has «раэокъ», with э for з, a misprint for «разокъ» (as two sentences earlier), corrected here."
+ },
+ {
+  "id": "terem-mukhi",
+  "print": "кто, кто кто",
+  "read": "кто, кто, кто",
+  "page": "92",
+  "note": "The fox's question: the print drops the comma («кто, кто кто въ»), present in every other repetition, corrected here."
+ },
+ {
+  "id": "terem-mukhi",
+  "print": "кто; кто",
+  "read": "кто, кто",
+  "page": "92",
+  "note": "The hare's question: the print has a semicolon («кто; кто»), a misprint for the comma of every other repetition, corrected here."
+ },
+ {
+  "id": "terem-mukhi",
+  "print": "комаръ-нискунъ",
+  "read": "комаръ-пискунъ",
+  "page": "92",
+  "note": "The print has «нискунъ», with н for п, a misprint for «пискунъ» (as everywhere else in the variant), corrected here."
+ },
+ {
+  "id": "terem-mukhi",
+  "print": "медвѣвь",
+  "read": "медвѣдь",
+  "page": "93",
+  "note": "The print has «медвѣвь», with в for д, a misprint for «медвѣдь», corrected here."
+ },
+ {
+  "id": "repka",
+  "print": "бабка за дѣдка. дѣдко",
+  "read": "бабка за дѣдка, дѣдко",
+  "page": "106",
+  "note": "In the granddaughter's round the print has a full stop after «дѣдка» where every other round has a comma (the next word is lower-case), a misprint for the comma, corrected here."
+ },
+ {
+  "id": "kurochka",
+  "print": "нестро",
+  "read": "пестро",
+  "page": "87",
+  "note": "In the old couple's retelling the print has «нестро», with н for п, a misprint for «пестро» (as in the narration four lines earlier), corrected here."
+ },
+ {
+  "id": "kurochka",
+  "print": "удавилась Идетъ",
+  "read": "удавилась. Идетъ",
+  "page": "87",
+  "note": "The print has no full stop after «удавилась» (the footnote marker stands there) before the capital of «Идетъ»; the stop is supplied here."
+ },
+ {
+  "id": "kurochka",
+  "print": "въ задворенкѣ.",
+  "read": "въ задворенкѣ,",
+  "page": "88",
+  "note": "In the second round of the song the print has a full stop after «задворенкѣ» where the first and third rounds have a comma (the sentence runs on into «Была курочка-рябушечка»), a misprint for the comma, corrected here."
+ },
+ {
+  "id": "kurochka",
+  "print": "побуту́сились. тынъ",
+  "read": "побуту́сились, тынъ",
+  "page": "88",
+  "note": "In the second round of the song the print has a full stop after «побуту́сились» before lower-case «тынъ», where the first round has a comma, a misprint for the comma, corrected here."
+ },
+ {
+  "id": "morozko-a",
+  "print": "нагдядѣлась",
+  "read": "наглядѣлась",
+  "page": "125",
+  "note": "The stepmother's «я вдоволь на тебя нагдядѣлась»: the print has «нагдядѣлась», with д for л, a misprint for «наглядѣлась», corrected here."
+ },
+ {
+  "id": "vasilisa-prekrasnaya-a",
+  "print": "бѣлей",
+  "read": "бѣлой",
+  "page": "135",
+  "note": "The first rider: the print has «самъ бѣлей», a misprint for «бѣлой» (as «самъ красной», «самъ черной», and «конь подъ нимъ бѣлой» in the same sentence), corrected here."
+ },
+ {
+  "id": "vasilisa-prekrasnaya-a",
+  "print": "занерлось",
+  "read": "заперлось",
+  "page": "136",
+  "note": "The print has «занерлось», with н for п (the letter is heavily inked but has its bar in the middle), a misprint for «заперлось», corrected here."
+ },
+ {
+  "id": "vasilisa-prekrasnaya-b",
+  "print": "котоый",
+  "read": "который",
+  "page": "138",
+  "note": "The print has «кото-ый», broken over the line with the р dropped, a misprint for «который», corrected here."
+ },
+ {
+  "id": "vasilisa-prekrasnaya-b",
+  "print": "себѣ. ужь",
+  "read": "себѣ, ужь",
+  "page": "138",
+  "note": "The print has a full stop after «думаетъ себѣ» before lower-case «ужь», a misprint for a comma (the sentence runs on), corrected here."
+ },
+ {
+  "id": "vasilisa-prekrasnaya-b",
+  "print": "черена",
+  "read": "черепа",
+  "page": "139",
+  "note": "The print has «черена», with н for п, a misprint for «черепа» (as in the sentence before), corrected here."
+ },
+ {
+  "id": "vasilisa-prekrasnaya-b",
+  "print": "окиомъ",
+  "read": "окномъ",
+  "page": "140",
+  "note": "The print has «окиомъ», with и for н, a misprint for «окномъ», corrected here."
+ },
+ {
+  "id": "kot-petukh-i-lisa",
+  "print": "пѣень",
+  "read": "пѣснь",
+  "page": "29",
+  "note": "Variant б: the print has «ту-же пѣень», with е for с, a misprint for «пѣснь» (the same song again), corrected here."
+ },
+ {
+  "id": "kot-petukh-i-lisa",
+  "print": "стотри",
+  "read": "смотри",
+  "page": "30",
+  "note": "Variant б: the print has «стотри», with т for м, a misprint for «смотри» (as the day before: «смотри же»), corrected here."
+ },
+ {
+  "id": "lisichka-sestrichka-d",
+  "print": "гэрю",
+  "read": "горю",
+  "page": "21",
+  "note": "Variant ж: the print has «гэрю», with э (a turned sort) for о, a misprint for «горю» (пособи горю), corrected here."
+ },
+ {
+  "id": "lisichka-sestrichka-c",
+  "print": "хозяйзкимъ",
+  "read": "хозяйскимъ",
+  "page": "16",
+  "note": "Variant г: the print has «хозяйзкимъ» (broken across the line, хозяй-зкимъ), with з for с, a misprint for «хозяйскимъ» (as a few lines later), corrected here."
+ },
+ {
+  "id": "lisichka-sestrichka-c",
+  "print": "са нее",
+  "read": "за нее",
+  "page": "16",
+  "note": "Variant г: the print has «са нее», with с for з, a misprint for «за нее» (got a gosling for it), corrected here."
+ },
+ {
+  "id": "sestritsa-alenushka",
+  "print": "биралъ",
+  "read": "бралъ",
+  "page": "142",
+  "note": "Variant а: the print has «не биралъ корму», with a stray и, a misprint for «не бралъ» (would not take its fodder), corrected here."
+ },
+ {
+  "id": "lisa-placheya",
+  "print": "онять",
+  "read": "опять",
+  "page": "37",
+  "note": "The print has «онять», with н for п, a misprint for «опять» (climbed up again), corrected here."
+ },
+ {
+  "id": "lisa-placheya",
+  "print": "ухватилн",
+  "read": "ухватили",
+  "page": "38",
+  "note": "The print has «ухватилн», with н for и, a misprint for «ухватили», corrected here."
+ },
+ {
+  "id": "koza",
+  "print": "ка тя людъ",
+  "read": "на тя людъ",
+  "page": "55",
+  "note": "The print has «пошлю ка тя людъ», with к for н, a misprint for «пошлю на тя людъ» (I'll send the people on you), corrected here."
+ },
+ {
+  "id": "koza",
+  "print": "Нѣть",
+  "read": "Нѣтъ",
+  "page": "56",
+  "note": "The print has «Нѣть» (soft sign) in the refrain after the axe round, a misprint for «Нѣтъ», as everywhere else, corrected here."
+ },
+ {
+  "id": "odnobokoy-baran",
+  "print": "шко јетотъ баравъ",
+  "read": "што јетотъ баранъ",
+  "page": "64",
+  "note": "The print has «шко јетотъ баравъ», two misprints (к for т in «што», в for н in «баранъ») for «што јетотъ баранъ», corrected here."
+ },
+ {
+  "id": "orel-i-vorona",
+  "print": "носадить",
+  "read": "посадить",
+  "page": "91",
+  "note": "The last word: the print has «носадить», with н for п (the letter is heavily inked but has its bar in the middle), a misprint for «посадить», corrected here."
+ },
+ {
+  "id": "belaya-utochka",
+  "print": "пе хотѣла",
+  "read": "не хотѣла",
+  "page": "146",
+  "note": "The print has «пе хотѣла», a misprint for «не хотѣла», corrected here."
+ },
+ {
+  "id": "belaya-utochka",
+  "print": "Я вѣдьму",
+  "read": "А вѣдьму",
+  "page": "148",
+  "note": "The print has «Я вѣдьму», a misprint for «А вѣдьму», corrected here."
+ },
+ {
+  "id": "kuritsa-i-petukh",
+  "print": "далъ",
+  "read": "дамъ",
+  "page": "85",
+  "note": "The print has «далъ», a misprint for «дамъ» ‘I will give’, corrected here (the lime tree and the cow both say «въ тѣ-поръ дамъ …»)."
+ },
+ {
+  "id": "yorsh-shchetinnikov-a",
+  "print": "въ тотъ",
+  "read": "въ томъ",
+  "page": "94",
+  "note": "The print has «въ тотъ», a misprint for «въ томъ», corrected here (the formula «въ томъ свидѣтели» is right everywhere else)."
+ },
+ {
+  "id": "yorsh-shchetinnikov-a",
+  "print": "дошечди",
+  "read": "дошедчи",
+  "page": "96",
+  "note": "The print has «дошечди», a misprint for «дошедчи», corrected here (the word is right on p. 95)."
+ },
+ {
+  "id": "dokuchnye-skazki",
+  "print": "d.",
+  "read": "b.",
+  "page": "116",
+  "note": "The print has «d.», a misprint for «b.», corrected here (the table of contents lists the three tales as a, b, c)."
+ },
+ {
+  "id": "chudesnye-koni",
+  "print": "требя",
+  "read": "треба",
+  "page": "153",
+  "note": "The print has «требя», a misprint for «треба» ‘(what) is needed’, corrected here (the word is right everywhere else in the tale)."
+ },
+ {
+  "id": "chudesnye-koni",
+  "print": "И акъ",
+  "read": "И якъ",
+  "page": "154",
+  "note": "The print has «И акъ», a misprint for «И якъ» ‘and when’, corrected here (the same sentence has «якъ» for the other two horses)."
+ },
+ {
+  "id": "morskoy-tsar-i-vasilisa-premudraya-a-1",
+  "print": "испужался.",
+  "read": "испужался?",
+  "page": "97",
+  "note": "The eagle’s third question: the print has «испужался.» with a full stop, where the same question has a question mark both times before, a misprint for «испужался?», corrected here."
+ },
+ {
+  "id": "morskoy-tsar-i-vasilisa-premudraya-a-2",
+  "print": "раепростился",
+  "read": "распростился",
+  "page": "98",
+  "note": "The print has «раепростился», with е for с, a misprint for «распростился», corrected here."
+ },
+ {
+  "id": "morskoy-tsar-i-vasilisa-premudraya-a-2",
+  "print": "ронишь?«",
+  "read": "ронишь?»",
+  "page": "99",
+  "note": "The print has «ронишь?«», the closing quotation mark turned the wrong way, a misprint for «?»», corrected here."
+ },
+ {
+  "id": "morskoy-tsar-i-vasilisa-premudraya-a-2",
+  "print": "распроеи",
+  "read": "распроси",
+  "page": "100",
+  "note": "The print has «распроеи», with е for с, a misprint for «распроси», corrected here."
+ },
+ {
+  "id": "morskoy-tsar-i-vasilisa-premudraya-a-2",
+  "print": "Висилиса",
+  "read": "Василиса",
+  "page": "102",
+  "note": "The print has «Висилиса», with и for а, a misprint for «Василиса» (as a few lines before), corrected here."
+ },
+ {
+  "id": "morskoy-tsar-i-vasilisa-premudraya-a-2",
+  "print": "Висилису",
+  "read": "Василису",
+  "page": "102",
+  "note": "The print has «Висилису», with и for а, a misprint for «Василису», corrected here."
+ },
+ {
+  "id": "morskoy-tsar-i-vasilisa-premudraya-a-3",
+  "print": "Пускай попариться",
+  "read": "Пускай попарится",
+  "page": "103",
+  "note": "The print has «Пускай попариться», the infinitive with ь, a misprint for the third person «попарится» (as «Пускай прійдетъ!» twice before), corrected here."
+ },
+ {
+  "id": "morskoy-tsar-i-vasilisa-premudraya-b-1",
+  "print": "стоѝтъ», мѣдный городъ",
+  "read": "стоѝтъ мѣдный городъ",
+  "page": "107",
+  "note": "The print has «стоѝтъ», мѣдный городъ», with a closing quotation mark and a comma in the middle of the speech, a misprint for «стоѝтъ мѣдный городъ» (as «стоѝтъ золотой городъ» on p. 108), corrected here."
+ },
+ {
+  "id": "morskoy-tsar-i-vasilisa-premudraya-b-1",
+  "print": "съ серебреными, ключиками",
+  "read": "съ серебреными ключиками",
+  "page": "108",
+  "note": "The print has «съ серебреными, ключиками», with a comma between adjective and noun, a misprint for «съ серебреными ключиками» (as a few lines below), corrected here."
+ },
+ {
+  "id": "morskoy-tsar-i-vasilisa-premudraya-b-2",
+  "print": "съ свою избу",
+  "read": "въ свою избу",
+  "page": "109",
+  "note": "The print has «съ свою избу», with съ for въ, a misprint for «въ свою избу», corrected here."
+ },
+ {
+  "id": "malchik-s-palchik",
+  "print": "отонру",
+  "read": "отопру",
+  "page": "89",
+  "note": "The print has «отонру», with н for п, a misprint for «отопру», corrected here."
+ },
+ {
+  "id": "khitraya-nauka-1",
+  "print": "оставатѣся",
+  "read": "оставаться",
+  "page": "91",
+  "note": "The print has «оставатѣся», with ѣ for ь, a misprint for «оставаться» (as on p. 92), corrected here."
+ },
+ {
+  "id": "khitraya-nauka-1",
+  "print": "повыше, всѣхъ",
+  "read": "повыше всѣхъ",
+  "page": "91",
+  "note": "The print has «повыше, всѣхъ», with a comma inside the phrase, a misprint for «повыше всѣхъ» (as in the next sentence but one), corrected here."
+ },
+ {
+  "id": "khitraya-nauka-2",
+  "print": "внрямь",
+  "read": "впрямь",
+  "page": "93",
+  "note": "The print has «внрямь», with н for п, a misprint for «впрямь», corrected here."
+ },
+ {
+  "id": "khitraya-nauka-2",
+  "print": "дочка сказываетъ",
+  "read": "дочка, сказываетъ",
+  "page": "95",
+  "note": "The print has «дочка сказываетъ», without the comma that closes the address, a misprint for «дочка, сказываетъ» (as «Ну, дочка, говоритъ» on p. 94), corrected here."
+ },
+ {
+  "id": "khitraya-nauka-2",
+  "print": "Где-же",
+  "read": "Гдѣ-же",
+  "page": "95",
+  "note": "The print has «Где-же», with е for ѣ, a misprint for «Гдѣ-же» (as on p. 94), corrected here."
+ },
+ {
+  "id": "khitraya-nauka-2",
+  "print": "серно",
+  "read": "зерно",
+  "page": "95",
+  "note": "The print has «серно», with с for з, a misprint for «зерно» (as «зернами» just before), corrected here."
+ },
+ {
+  "id": "morskoy-tsar-i-vasilisa-premudraya-c-2",
+  "print": "свѣтъ мы мой милый",
+  "read": "свѣтъ ты мой милый",
+  "page": "116",
+  "note": "The print has «свѣтъ мы мой милый», with мы for ты, a misprint for «свѣтъ ты мой милый» (as on p. 115), corrected here."
+ },
+ {
+  "id": "utka-s-zolotymi-yaytsami-b",
+  "print": "нродалъ",
+  "read": "продалъ",
+  "page": "238",
+  "note": "The print has «нродалъ», with н for п, a misprint for «продалъ» (as «продалъ» a few lines below), corrected here."
+ },
+ {
+  "id": "utka-s-zolotymi-yaytsami-b",
+  "print": "накунилъ",
+  "read": "накупилъ",
+  "page": "238",
+  "note": "The print has «накунилъ», with н for п, a misprint for «накупилъ» (as «накупилъ» a few lines below), corrected here."
+ },
+ {
+  "id": "beznogoy-i-slepoy-bogatyri-2",
+  "print": "ни отъ роду",
+  "read": "не отъ роду",
+  "page": "171",
+  "note": "The print has «ни отъ роду», with и for е, a misprint for «не отъ роду», corrected here."
+ },
+ {
+  "id": "beznogoy-i-slepoy-bogatyri-3",
+  "print": "шапка сѣлъ",
+  "read": "шапка, сѣлъ",
+  "page": "173",
+  "note": "The print has «шапка сѣлъ», without the comma that closes the name, a misprint for «шапка, сѣлъ» (as everywhere else in the tale), corrected here."
+ },
+ {
+  "id": "tsarevich-i-ego-sluga-2",
+  "print": "змѣиней",
+  "read": "змѣиной",
+  "page": "183",
+  "note": "The print has «змѣиней», with е for о, a misprint for «змѣиной» (as «змѣиную» a few lines below), corrected here."
+ },
+ {
+  "id": "okamenyeloe-tsarstvo",
+  "print": "Записана въ",
+  "read": "(Записана въ",
+  "page": "197",
+  "note": "The print has «Записана въ», without the opening bracket, a misprint for «(Записана въ» (the closing bracket is printed), corrected here."
+ },
+ {
+  "id": "chudesny-yashchik",
+  "print": "возьми вонъ ту карету; какъ только сядешь — зашшурся. «Нашъ",
+  "read": "«возьми вонъ ту карету; какъ только сядешь — зашшурся.» Нашъ",
+  "page": "198",
+  "note": "The print has «возьми вонъ ту карету; какъ только сядешь — зашшурся. «Нашъ», with the quotation mark that should open the master’s words set after them, a misprint for ««возьми вонъ ту карету; какъ только сядешь — зашшурся.» Нашъ», corrected here."
+ },
+ {
+  "id": "soldat-izbavlyaet-tsarevnu-2",
+  "print": "до̀ смерти ни убилъ",
+  "read": "до̀ смерти не убилъ",
+  "page": "209",
+  "note": "The print has «до̀ смерти ни убилъ», a misprint for «до̀ смерти не убилъ» (чуть было … не ‘all but’), corrected here."
+ },
+ {
+  "id": "narodnye-anekdoty-2",
+  "print": "ты насъ.»",
+  "read": "ты насъ.",
+  "page": "11",
+  "note": "The print has «ты насъ.»», with a closing quotation mark that nothing opened, a misprint for «ты насъ.», corrected here."
+ },
+ {
+  "id": "narodnye-anekdoty-4",
+  "print": "кажется. дорого",
+  "read": "кажется, дорого",
+  "page": "17",
+  "note": "The print has «кажется. дорого», a misprint for «кажется, дорого», corrected here."
+ },
+ {
+  "id": "shut-2",
+  "print": "епускай, братъ",
+  "read": "спускай, братъ",
+  "page": "39",
+  "note": "The print has «епускай, братъ», a misprint for «спускай, братъ», corrected here."
+ },
+ {
+  "id": "batrak-2",
+  "print": "замѣето",
+  "read": "замѣсто",
+  "page": "46",
+  "note": "The print has «замѣето», a misprint for «замѣсто», corrected here."
+ },
+ {
+  "id": "pro-fomu-berennikova",
+  "print": "надписи Ѳома Беренникова",
+  "read": "надписи Ѳомы Беренникова",
+  "page": "49",
+  "note": "The print has «надписи Ѳома Беренникова», a misprint for «надписи Ѳомы Беренникова», corrected here."
+ },
+ {
+  "id": "pro-fomu-berennikova",
+  "print": "значится. «воюетъ",
+  "read": "значится: «воюетъ",
+  "page": "50",
+  "note": "The print has «значится. «воюетъ», a misprint for «значится: «воюетъ», corrected here."
+ },
+ {
+  "id": "pro-fomu-berennikova",
+  "print": "яа̀ лошадь",
+  "read": "на̀ лошадь",
+  "page": "51",
+  "note": "The print has «яа̀ лошадь», a misprint for «на̀ лошадь», corrected here."
+ },
+ {
+  "id": "zlaya-zhena-2",
+  "print": "Аннипъ",
+  "read": "Антипъ",
+  "page": "62",
+  "note": "The print has «Аннипъ», a misprint for «Антипъ», corrected here."
+ },
+ {
+  "id": "tri-kopeechki",
+  "print": "кунца",
+  "read": "купца",
+  "page": "156",
+  "note": "The print has «кунца», a misprint for «купца», corrected here."
+ },
+ {
+  "id": "roga",
+  "print": "нодхватили",
+  "read": "подхватили",
+  "page": "176",
+  "note": "The print has «нодхватили», a misprint for «подхватили», corrected here."
+ },
+ {
+  "id": "roga",
+  "print": "коверъ-самолёгъ",
+  "read": "коверъ-самолётъ",
+  "page": "177",
+  "note": "The print has «коверъ-самолёгъ», a misprint for «коверъ-самолётъ», corrected here."
+ },
+ {
+  "id": "masenzhny-dzyadok-1",
+  "print": "дзнунай",
+  "read": "дзиунай",
+  "page": "186",
+  "note": "The print has «дзнунай», a misprint for «дзиунай», corrected here."
+ },
+ {
+  "id": "kupecheskaya-doch-i-sluzhanka-1",
+  "print": "эавяла́",
+  "read": "завяла́",
+  "page": "193",
+  "note": "The print has «эавяла́», a misprint for «завяла́», corrected here."
+ },
+ {
+  "id": "skripach-v-adu",
+  "print": "цѣнами",
+  "read": "цѣпами",
+  "page": "218",
+  "note": "The print has «цѣнами», a misprint for «цѣпами», corrected here."
+ },
+ {
+  "id": "skripach-v-adu",
+  "print": "занѣли",
+  "read": "запѣли",
+  "page": "219",
+  "note": "The print has «занѣли», a misprint for «запѣли», corrected here."
+ },
+ {
+  "id": "sosvatannye-deti",
+  "print": "лежитѣ",
+  "read": "лежитъ",
+  "page": "223",
+  "note": "The print has «лежитѣ», a misprint for «лежитъ», corrected here."
+ },
+ {
+  "id": "doka-na-doku",
+  "print": "крѣнко",
+  "read": "крѣпко",
+  "page": "227",
+  "note": "The print has «крѣнко», a misprint for «крѣпко», corrected here."
+ },
+ {
+  "id": "dve-doli",
+  "print": "деньгя",
+  "read": "деньги",
+  "page": "229",
+  "note": "The print has «деньгя», a misprint for «деньги», corrected here."
+ },
+ {
+  "id": "durak-i-bereza",
+  "print": "нріѣхали",
+  "read": "пріѣхали",
+  "page": "231",
+  "note": "The print has «нріѣхали», a misprint for «пріѣхали», corrected here."
+ },
+ {
+  "id": "finist-yasny-sokol-2",
+  "print": "брилльяптовые",
+  "read": "брилльянтовые",
+  "page": "7",
+  "note": "The print has «брилльяптовые», a misprint for «брилльянтовые», corrected here."
+ },
+ {
+  "id": "marya-morevna-1",
+  "print": "до отвалу выспаться, да тогда въ догонь ѣхать — и то поспѣемъ!»",
+  "read": "до отвалу выспаться, да тогда въ догонь ѣхать — и то поспѣемъ!",
+  "page": "103",
+  "note": "The print has «до отвалу выспаться, да тогда въ догонь ѣхать — и то поспѣемъ!»», with a closing quotation mark that nothing opened (the horse’s speech begins with a dash), a misprint for «до отвалу выспаться, да тогда въ догонь ѣхать — и то поспѣемъ!», corrected here."
+ },
+ {
+  "id": "marya-morevna-1",
+  "print": "бочку - скрѣпилъ",
+  "read": "бочку — скрѣпилъ",
+  "page": "104",
+  "note": "The print has «бочку - скрѣпилъ», with a short stroke like a hyphen for the dash, a misprint for «бочку — скрѣпилъ», corrected here."
+ },
+ {
+  "id": "marya-morevna-2",
+  "print": "быть тебѣ опять изрублену.",
+  "read": "быть тебѣ опять изрублену.»",
+  "page": "108",
+  "note": "The print has «быть тебѣ опять изрублену.», without the mark that closes the speech, a misprint for «быть тебѣ опять изрублену.»», corrected here."
+ },
+ {
+  "id": "baba-yaga-v1-a",
+  "print": "нрипасти",
+  "read": "припасти",
+  "page": "31",
+  "note": "The print has «нрипасти», a misprint for «припасти», corrected here."
+ },
+ {
+  "id": "baba-yaga-v1-b",
+  "print": "нерейдетъ",
+  "read": "перейдетъ",
+  "page": "33",
+  "note": "The print has «нерейдетъ», a misprint for «перейдетъ», corrected here."
+ },
+ {
+  "id": "baba-yaga-v1-b",
+  "print": "нлемянушка",
+  "read": "племянушка",
+  "page": "33",
+  "note": "The print has «нлемянушка», a misprint for «племянушка», corrected here."
+ },
+ {
+  "id": "koshchey-bezsmertnoy-v2-1",
+  "print": "въ зяйцѣ",
+  "read": "въ зайцѣ",
+  "page": "249",
+  "note": "The print has «въ зяйцѣ», a misprint for «въ зайцѣ», corrected here."
+ },
+ {
+  "id": "koshchey-bezsmertnoy-v2-2",
+  "print": "не тронь Иванъ-царевичъ",
+  "read": "не тронь, Иванъ-царевичъ",
+  "page": "249",
+  "note": "The print has «не тронь Иванъ-царевичъ», without the comma that opens the address, a misprint for «не тронь, Иванъ-царевичъ», corrected here."
+ },
+ {
+  "id": "likho-odnoglazoe",
+  "print": "я кузнецъ.",
+  "read": "я кузнецъ.»",
+  "page": "60",
+  "note": "The print has «я кузнецъ.», without the mark that closes the speech, a misprint for «я кузнецъ.»», corrected here."
+ },
+ {
+  "id": "likho-odnoglazoe",
+  "print": "говорятъ зайдемъ",
+  "read": "говорятъ, зайдемъ",
+  "page": "60",
+  "note": "The print has «говорятъ зайдемъ», without the comma at the line end, a misprint for «говорятъ, зайдемъ», corrected here."
+ },
+ {
+  "id": "likho-odnoglazoe",
+  "print": "«Вотъ говоритъ",
+  "read": "«Вотъ, говоритъ",
+  "page": "61",
+  "note": "The print has ««Вотъ говоритъ», without the comma, a misprint for ««Вотъ, говоритъ», corrected here."
+ },
+ {
+  "id": "poydi-tuda-ne-znayu-kuda-a-1",
+  "print": "золотой казной»",
+  "read": "золотой казной.»",
+  "page": "28",
+  "note": "The print has «золотой казной»», without the full stop, a misprint for «золотой казной.»», corrected here."
+ },
+ {
+  "id": "poydi-tuda-ne-znayu-kuda-a-1",
+  "print": "поготь",
+  "read": "ноготь",
+  "page": "28",
+  "note": "The print has «поготь», a misprint for «ноготь», corrected here."
+ },
+ {
+  "id": "poydi-tuda-ne-znayu-kuda-a-1",
+  "print": "не хочешь ли Саура",
+  "read": "не хочешь ли, Саура",
+  "page": "29",
+  "note": "The print has «не хочешь ли Саура», without the comma that opens the address, a misprint for «не хочешь ли, Саура», corrected here."
+ },
+ {
+  "id": "poydi-tuda-ne-znayu-kuda-a-2",
+  "print": "понасть",
+  "read": "попасть",
+  "page": "30",
+  "note": "The print has «понасть», a misprint for «попасть», corrected here."
+ },
+ {
+  "id": "poydi-tuda-ne-znayu-kuda-a-2",
+  "print": "Тарабаповъ",
+  "read": "Тарабановъ",
+  "page": "30",
+  "note": "The print has «Тарабаповъ», a misprint for «Тарабановъ», corrected here."
+ },
+ {
+  "id": "poydi-tuda-ne-znayu-kuda-b-1",
+  "print": "нечего не умѣетъ",
+  "read": "ничего не умѣетъ",
+  "page": "32",
+  "note": "The print has «нечего не умѣетъ», a misprint for «ничего не умѣетъ», corrected here."
+ },
+ {
+  "id": "poydi-tuda-ne-znayu-kuda-b-2",
+  "print": "подавай обѣдъ.",
+  "read": "подавай обѣдъ.»",
+  "page": "38",
+  "note": "The print has «подавай обѣдъ.», without the mark that closes the speech, a misprint for «подавай обѣдъ.»», corrected here."
+ },
+ {
+  "id": "poydi-tuda-ne-znayu-kuda-b-2",
+  "print": "вымолвялъ",
+  "read": "вымолвилъ",
+  "page": "38",
+  "note": "The print has «вымолвялъ», a misprint for «вымолвилъ», corrected here."
+ },
+ {
+  "id": "zolotaya-rybka",
+  "print": "хочетъ быть воеводихой. «Хорошо",
+  "read": "хочетъ быть воеводихой.» «Хорошо",
+  "page": "162",
+  "note": "The print has «хочетъ быть воеводихой. «Хорошо», without the mark that closes the speech, a misprint for «хочетъ быть воеводихой.» «Хорошо», corrected here."
+ },
+ {
+  "id": "tri-tsarstva-v1",
+  "print": "она тебя вынесетъ.»",
+  "read": "она тебя вынесетъ.",
+  "page": "46",
+  "note": "The print has «она тебя вынесетъ.»», with a closing quotation mark where none was opened (the speech begins with a dash), a misprint for «она тебя вынесетъ.», corrected here."
+ },
+ {
+  "id": "sivko-burko-2",
+  "print": "ширянку",
+  "read": "ширинку",
+  "page": "257",
+  "note": "The print has «ширянку», a misprint for «ширинку», corrected here."
+ },
+ {
+  "id": "kosoruchka-1",
+  "print": "одѣвайся. — Вотъ",
+  "read": "одѣвайся.» — Вотъ",
+  "page": "55",
+  "note": "The print has «одѣвайся. — Вотъ», without the mark that closes the speech, a misprint for «одѣвайся.» — Вотъ», corrected here."
+ },
+ {
+  "id": "telpushok",
+  "print": "па лапату",
+  "read": "на лапату",
+  "page": "41",
+  "note": "The print has «па лапату», a misprint for «на лапату», corrected here."
+ },
+ {
+  "id": "norka-zver-2",
+  "print": "акъ на томъ",
+  "read": "якъ на томъ",
+  "page": "52",
+  "note": "The print has «акъ на томъ», a misprint for «якъ на томъ», corrected here."
+ },
+ {
+  "id": "ivan-durak",
+  "print": "къ кучу",
+  "read": "въ кучу",
+  "page": "190",
+  "note": "The print has «къ кучу», a misprint for «въ кучу», corrected here."
+ },
+ {
+  "id": "burya-bogatyr-ivan-koroviy-syn-2",
+  "print": "носвистомъ",
+  "read": "посвистомъ",
+  "page": "13",
+  "note": "The print has «носвистомъ», a misprint for «посвистомъ», corrected here."
+ },
+ {
+  "id": "burya-bogatyr-ivan-koroviy-syn-2",
+  "print": "но сѣнной",
+  "read": "по сѣнной",
+  "page": "14",
+  "note": "The print has «но сѣнной», a misprint for «по сѣнной», corrected here."
+ },
+ {
+  "id": "burya-bogatyr-ivan-koroviy-syn-3",
+  "print": "Буря-богатырь говорятъ",
+  "read": "Буря-богатырь говоритъ",
+  "page": "20",
+  "note": "The print has «Буря-богатырь говорятъ», a misprint for «Буря-богатырь говоритъ», corrected here."
+ },
+ {
+  "id": "burya-bogatyr-ivan-koroviy-syn-4",
+  "print": "своей дочеря:",
+  "read": "своей дочери:",
+  "page": "22",
+  "note": "The print has «своей дочеря:», a misprint for «своей дочери:», corrected here."
+ },
+ {
+  "id": "burya-bogatyr-ivan-koroviy-syn-4",
+  "print": "дѣвицей и говорятъ",
+  "read": "дѣвицей и говоритъ",
+  "page": "23",
+  "note": "The print has «дѣвицей и говорятъ», a misprint for «дѣвицей и говоритъ», corrected here."
+ },
+ {
+  "id": "tsar-devitsa-v8-2",
+  "print": "припускали, коней",
+  "read": "припускали коней",
+  "page": "154",
+  "note": "The print has «припускали, коней», with a misprinted comma, for «припускали коней», corrected here."
+ },
+ {
+  "id": "koshchey-bezsmertnoy-v8-1",
+  "print": "стоищь",
+  "read": "стоишь",
+  "page": "71",
+  "note": "The print has «стоищь», a misprint for «стоишь», corrected here."
+ },
+ {
+  "id": "letuchiy-korabl-1",
+  "print": "кугь",
+  "read": "куль",
+  "page": "140",
+  "note": "The print has «кугь», a misprint for «куль», corrected here."
+ },
+ {
+  "id": "letuchiy-korabl-1",
+  "print": "невѣдомо. Здоровъ",
+  "read": "невѣдомо. «Здоровъ",
+  "page": "139",
+  "note": "The print has «невѣдомо. Здоровъ», without the mark that opens the speech, a misprint for «невѣдомо. «Здоровъ», corrected here."
+ },
+ {
+  "id": "letuchiy-korabl-2",
+  "print": "не сдѣлаетъ!»",
+  "read": "не сдѣлаетъ!",
+  "page": "142",
+  "note": "The print has «не сдѣлаетъ!»», with a closing quotation mark that nothing opened, a misprint for «не сдѣлаетъ!», corrected here."
+ },
+ {
+  "id": "molozhavye-yabloki-i-zhivaya-voda-a",
+  "print": "Захарьевна. Ягишна",
+  "read": "Захарьевна.» Ягишна",
+  "page": "42",
+  "note": "The print has «Захарьевна. Ягишна», without the mark that closes the speech, a misprint for «Захарьевна.» Ягишна», corrected here."
+ },
+ {
+  "id": "molozhavye-yabloki-i-zhivaya-voda-a",
+  "print": "нодъ",
+  "read": "подъ",
+  "page": "43",
+  "note": "The print has «нодъ», a misprint for «подъ», corrected here."
+ },
+ {
+  "id": "molozhavye-yabloki-i-zhivaya-voda-a",
+  "print": "стыдио",
+  "read": "стыдно",
+  "page": "44",
+  "note": "The print has «стыдио», a misprint for «стыдно», corrected here."
+ },
+ {
+  "id": "molozhavye-yabloki-i-zhivaya-voda-a",
+  "print": "нриставилъ",
+  "read": "приставилъ",
+  "page": "45",
+  "note": "The print has «нриставилъ», a misprint for «приставилъ», corrected here."
+ },
+ {
+  "id": "zhar-ptitsa-i-sery-volk-1",
+  "print": "гогорилъ",
+  "read": "говорилъ",
+  "page": "123",
+  "note": "The print has «гогорилъ», a misprint for «говорилъ», corrected here."
+ },
+ {
+  "id": "zhar-ptitsa-i-sery-volk-1",
+  "print": "блавословеніе",
+  "read": "благословеніе",
+  "page": "123",
+  "note": "The print has «блавословеніе», a misprint for «благословеніе», corrected here."
+ },
+ {
+  "id": "zhar-ptitsa-i-sery-volk-2",
+  "print": "нечали",
+  "read": "печали",
+  "page": "125",
+  "note": "The print has «нечали», a misprint for «печали», corrected here."
+ },
+ {
+  "id": "zhar-ptitsa-i-sery-volk-2",
+  "print": "новели",
+  "read": "повели",
+  "page": "126",
+  "note": "The print has «новели», a misprint for «повели», corrected here."
+ },
+ {
+  "id": "zhar-ptitsa-i-sery-volk-2",
+  "print": "коия",
+  "read": "коня",
+  "page": "126",
+  "note": "The print has «коия», a misprint for «коня», corrected here."
+ },
+ {
+  "id": "zhar-ptitsa-i-sery-volk-2",
+  "print": "дурно сдѣлалъ.»",
+  "read": "дурно сдѣлалъ.",
+  "page": "127",
+  "note": "The print has «дурно сдѣлалъ.»», with a closing quotation mark that nothing opened, a misprint for «дурно сдѣлалъ.», corrected here."
+ },
+ {
+  "id": "zhar-ptitsa-i-sery-volk-4",
+  "print": "живой воды.»",
+  "read": "живой воды.",
+  "page": "133",
+  "note": "The print has «живой воды.»», with a closing quotation mark that nothing opened, a misprint for «живой воды.», corrected here."
+ },
+ {
+  "id": "zhar-ptitsa-i-sery-volk-4",
+  "print": "вею",
+  "read": "всю",
+  "page": "134",
+  "note": "The print has «вею», a misprint for «всю», corrected here."
+ },
+ {
+  "id": "molozhavye-yabloki-i-zhivaya-voda-b-2",
+  "print": "Туть",
+  "read": "Тутъ",
+  "page": "50",
+  "note": "The print has «Туть», a misprint for «Тутъ», corrected here."
+ },
+ {
+  "id": "molozhavye-yabloki-i-zhivaya-voda-c-1",
+  "print": "гогатырскія",
+  "read": "богатырскія",
+  "page": "54",
+  "note": "The print has «гогатырскія», a misprint for «богатырскія», corrected here."
+ },
+ {
+  "id": "molozhavye-yabloki-i-zhivaya-voda-c-1",
+  "print": "носятъ.»",
+  "read": "носятъ.",
+  "page": "53",
+  "note": "The print has «носятъ.»», with a closing quotation mark that nothing opened, a misprint for «носятъ.», corrected here."
+ },
+ {
+  "id": "molozhavye-yabloki-i-zhivaya-voda-c-2",
+  "print": "въ погребъ.»",
+  "read": "въ погребъ.",
+  "page": "56",
+  "note": "The print has «въ погребъ.»», with a closing quotation mark that nothing opened, a misprint for «въ погребъ.», corrected here."
+ },
+ {
+  "id": "molozhavye-yabloki-i-zhivaya-voda-c-2",
+  "print": "онустите",
+  "read": "опустите",
+  "page": "57",
+  "note": "The print has «онустите», a misprint for «опустите», corrected here."
+ },
+ {
+  "id": "molozhavye-yabloki-i-zhivaya-voda-c-2",
+  "print": "змѣя, убилъ",
+  "read": "змѣя убилъ",
+  "page": "58",
+  "note": "The print has «змѣя, убилъ», a misprint for «змѣя убилъ», corrected here."
+ },
+ {
+  "id": "molozhavye-yabloki-i-zhivaya-voda-d",
+  "print": "копь",
+  "read": "конь",
+  "page": "64",
+  "note": "The print has «копь», a misprint for «конь», corrected here."
+ },
+ {
+  "id": "nesmeyana-tsarevna",
+  "print": "няшелъ",
+  "read": "нашелъ",
+  "page": "285",
+  "note": "The print has «няшелъ», a misprint for «нашелъ», corrected here."
+ },
+ {
+  "id": "tsarevna-lyagushka-v7",
+  "print": "до тогда-бъ",
+  "read": "да тогда-бъ",
+  "page": "173",
+  "note": "The print has «до тогда-бъ», a misprint for «да тогда-бъ», corrected here."
+ },
+ {
+  "id": "finist-yasny-sokol-v7-1",
+  "print": "красная дѣвица?»",
+  "read": "красная дѣвица?",
+  "page": "4",
+  "note": "The print has «красная дѣвица?»», with a closing quotation mark that nothing opened, a misprint for «красная дѣвица?», corrected here."
+ },
+ {
+  "id": "finist-yasny-sokol-v7-2",
+  "print": "матушкойо золотимся",
+  "read": "матушкой озолотимся",
+  "page": "5",
+  "note": "The print has «матушкойо золотимся», a misprint for «матушкой озолотимся», corrected here."
+ },
+ {
+  "id": "po-koleno-nogi-v-zolote-a",
+  "print": "съ бочкѣ",
+  "read": "въ бочкѣ",
+  "page": "338",
+  "note": "The print has «съ бочкѣ», with съ for въ, a misprint for «въ бочкѣ», corrected here."
+ },
+ {
+  "id": "po-koleno-nogi-v-zolote-b-1",
+  "print": "другаго брюха. Вотъ",
+  "read": "другаго брюха.» Вотъ",
+  "page": "342",
+  "note": "The print has «другаго брюха. Вотъ», without the mark that closes the speech, a misprint for «другаго брюха.» Вотъ», corrected here."
+ },
+ {
+  "id": "po-koleno-nogi-v-zolote-c",
+  "print": "мѣсяцъ. Выскочила",
+  "read": "мѣсяцъ.» Выскочила",
+  "page": "345",
+  "note": "The print has «мѣсяцъ. Выскочила», without the mark that closes the speech, a misprint for «мѣсяцъ.» Выскочила», corrected here."
+ },
+ {
+  "id": "po-koleno-nogi-v-zolote-c",
+  "print": "ощенилася.» Марья",
+  "read": "ощенилася. Марья",
+  "page": "346",
+  "note": "The print has «ощенилася.» Марья», with a closing quotation mark that nothing opened, a misprint for «ощенилася. Марья», corrected here."
+ },
+ {
+  "id": "po-koleno-nogi-v-zolote-c",
+  "print": "утонемъ!»",
+  "read": "утонемъ!",
+  "page": "346",
+  "note": "The print has «утонемъ!»», with a closing quotation mark that nothing opened, a misprint for «утонемъ!», corrected here."
+ },
+ {
+  "id": "po-koleno-nogi-v-zolote-d-2",
+  "print": "проенулась",
+  "read": "проснулась",
+  "page": "353",
+  "note": "The print has «проенулась», with е for с, a misprint for «проснулась», corrected here."
+ },
+ {
+  "id": "po-koleno-nogi-v-zolote-d-2",
+  "print": "царскія!» На",
+  "read": "царскія! На",
+  "page": "353",
+  "note": "The print has «царскія!» На», with a closing quotation mark that nothing opened, a misprint for «царскія! На», corrected here."
+ },
+ {
+  "id": "tsar-morskoy-i-vasilisa-premudraya-v6-a-2",
+  "print": "плечъ долей",
+  "read": "плечъ долой",
+  "page": "208",
+  "note": "The print has «долей», with е for о, a misprint for «долой», corrected here."
+ },
+ {
+  "id": "tsar-morskoy-i-vasilisa-premudraya-v6-a-2",
+  "print": "докладомъ «Спасибо",
+  "read": "докладомъ. «Спасибо",
+  "page": "210",
+  "note": "The print has «докладомъ «Спасибо», without the full stop, a misprint for «докладомъ. «Спасибо», corrected here."
+ },
+ {
+  "id": "tsar-morskoy-i-vasilisa-premudraya-v6-a-2",
+  "print": "Стучатся, въ двери",
+  "read": "Стучатся въ двери",
+  "page": "211",
+  "note": "The print has «Стучатся, въ двери», with a misprinted comma, for «Стучатся въ двери», corrected here."
+ },
+ {
+  "id": "tsar-morskoy-i-vasilisa-premudraya-v6-a-3",
+  "print": "уткою, Прискакалъ",
+  "read": "уткою. Прискакалъ",
+  "page": "212",
+  "note": "The print has «уткою, Прискакалъ», with a comma, a misprint for «уткою. Прискакалъ», corrected here."
+ },
+ {
+  "id": "tsar-morskoy-i-vasilisa-premudraya-v6-c-4",
+  "print": "передомъ, Вошелъ",
+  "read": "передомъ. Вошелъ",
+  "page": "225",
+  "note": "The print has «передомъ, Вошелъ», with a comma, a misprint for «передомъ. Вошелъ», corrected here."
+ },
+ {
+  "id": "tsar-morskoy-i-vasilisa-premudraya-v6-c-4",
+  "print": "хорошо будетъ!»",
+  "read": "хорошо будетъ!",
+  "page": "226",
+  "note": "The print has «хорошо будетъ!»», with a closing quotation mark that nothing opened, a misprint for «хорошо будетъ!», corrected here."
+ },
+ {
+  "id": "tsar-morskoy-i-vasilisa-premudraya-v6-c-4",
+  "print": "ночь. вырубить",
+  "read": "ночь вырубить",
+  "page": "227",
+  "note": "The print has «ночь. вырубить», with a full stop that has no place there, a misprint for «ночь вырубить», corrected here."
+ },
+ {
+  "id": "volshebnoe-koltso-1",
+  "print": "рублевъ, Мартынка",
+  "read": "рублевъ. Мартынка",
+  "page": "263",
+  "note": "The print has «рублевъ, Мартынка», with a comma, a misprint for «рублевъ. Мартынка», corrected here."
+ },
+ {
+  "id": "svinoy-chekhol-b",
+  "print": "Спедобалась",
+  "read": "Сподобалась",
+  "page": "148",
+  "note": "е for о; Ukrainian сподобатися ‘to please’, as Afanasyev’s own footnote on the word glosses it (Полюбилась, понравилась)."
+ }
 ]

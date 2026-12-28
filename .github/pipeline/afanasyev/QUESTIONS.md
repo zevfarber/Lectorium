@@ -1046,5 +1046,6 @@
 
 ## 2026-12-28 · svinoy-chekhol-b (Part VI no. 28, second telling, in Ukrainian): established
 - «рядкомъ зъ попивною» (p. 149): the second reader and an enlargement take the thin slanted stroke after «рядкомъ» for a speck, not a comma. Given without a comma; the sense wants none.
+- «Спедобалась» (p. 148): a clear е on the enlargement; corrected to «Сподобалась» through emend.json. Afanasyev’s note hangs on this word; its headword in the source file is the next one, «царенкови».
 - «кожушокъ.» (p. 148) looks like a colon, but its upper point is much smaller than the lower and a capital follows; given as a full stop. «колцё, що» (p. 149) has a stray point after its comma, taken for a speck.
 - sivko-burko-1, -2 and kosoruchka-1, -2 are still passed over (entry of 2026-12-26; Zev was notified on 2026-12-28).

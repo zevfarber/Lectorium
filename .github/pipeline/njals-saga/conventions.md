@@ -819,6 +819,20 @@ Record: `../text-sources.json`.
 | Trǫll hafi þitt hól | Trolls have your boasting (`l`); May the trolls have your boasting (`i`) |
 | mæla e-m tál | talk delusion to (`l`); talk someone into a delusion (`i`) |
 | á fára manna viti | on few men's knowledge (`l`); only a few people knew (`i`) |
+| Eyjólfr nef | Eyjólfr Nose |
+| þrœnzkr | Trondish (`l`); from Þrándheimr (`i`) |
+| halda kyrru fyrir | hold quiet before (`l`); keep quiet (`i`) |
+| þverr í (vera) | be crosswise in (`l`); be against (`i`) |
+| í hverjum aurum | in what goods (`l`); what kind of payment (`i`) |
+| saman róa (a bargain) | row together (`l`); row the two sides together (`i`) |
+| koma í kast við | come into a throwing with (`l`); come to grips with (`i`) |
+| hafa stóryrði frammi | have big-words forward (`l`); talk big (`i`) |
+| einn síns liðs | alone of his troop (`l`); on his own (`i`) |
+| einmani | a lone-man (`l`); very much alone (`i`, with mjǫk) |
+| e-m gengr gott til | good goes to someone to (`l`); mean well by (`i`) |
+| mun í fara | a difference go in (it) (`l`); make a difference (`i`) |
+| dróttinssviki | a lord's-betrayer (`l`); a traitor to one's lord (`i`) |
+| Meðalland, Landbrot | as in the Norse; explained in the note |
 
 Place names stand in the Norse nominative in `l` and `i` (Vǫllr, Rangárvellir, Laxárdalr, Hvítá, Vík).
 

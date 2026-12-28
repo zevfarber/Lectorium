@@ -876,6 +876,24 @@ Record: `../text-sources.json`.
 | miklu heldr maðr fyrir sér | by-much rather a-man for himself (`l`); much more of a man (`i`) |
 | sitja at e-m | sit at (`l`); lie in wait for (`i`) |
 | ætlaz fyrir | intend before (`l`); have in mind to do (`i`) |
+| Dáviðr hvíti | Dáviðr the White |
+| Þorsteinn Síðu-Hallsson / Hallsson | Þorsteinn Síðu-Hallr's-son / Hallr's-son (`l`); Þorsteinn, son of Hallr of Síða / son of Hallr (`i`) |
+| Óláfr kváran | Óláfr Kváran (Irish; “shoe” in the note; not translated) |
+| Úlfr hreða | Úlfr hreða (`l`); Úlfr Hreða (`i`); perhaps “strife”, not translated |
+| Brjánn, Kormlǫð, Sigtryggr, Kerþjálfaðr, Kylfir, Dungaðr, Margaðr, Taðkr (Tann), Svanlaug | as in the Norse; Irish names in the note |
+| Írland | Ireland |
+| Friðarey, Kantaraborg | as in the Norse; explained in the note |
+| hundvillir | altogether-astray (`l`); lose one's bearings completely (`i`) |
+| áfall / grunnfǫll | on-fall / ground-falls (`l`); great wave / breakers over shallows (`i`) |
+| mannbjǫrg | man-saving (`l`); the men were saved (`i`) |
+| ganga á vald e-s | go into the power of (`l`); put oneself in someone's power (`i`) |
+| at líku | in any case |
+| vinum horfinn | by-friends surrounded (`l`); have plenty of friends about one (`i`) |
+| taka sættum | take settlements (`l`); accept a settlement (`i`) |
+| ósjálfrátt / sjálfrátt | un-self-ruled / self-ruled (`l`); not depend / depend on one's own will (`i`) |
+| setjaz í stein | set oneself in stone (`l`); enter a monastery (`i`) |
+| ganga suðr | go south (`l`); go on a pilgrimage to Rome (`i`) |
+| gefa upp sǫk | give up an offence (`l`); forgive (`i`) |
 
 Place names stand in the Norse nominative in `l` and `i` (Vǫllr, Rangárvellir, Laxárdalr, Hvítá, Vík).
 

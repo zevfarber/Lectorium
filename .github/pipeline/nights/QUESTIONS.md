@@ -7614,3 +7614,14 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Not certain: P2046L02 مصلب, the vowels of maṣlab are ours (said in the note); P2047L19 من غيرك, min ghayrika or man ghayruka (said in the note); P2047L17 نفض طوقه, 'shook out his collar', taken from the context as refusing the charge.
 - Nothing in the night falls under §0a. No advisory.
 - Nothing waits on the owner.
+
+## PDF 2072–2079 (pp. 2050–2057, vol. 3 pp. 441–448, archived 2026-12-28, unattended)
+- **Two readings, one helper per page for each, neither seeing the other.** A program found 18 differences. A third helper settled them on enlarged crops, checked about 45 other doubtful places (flagged by the readers or by comparison with the Google Vision draft), and read all eight pages once more against the page bands. Only our own scan was used, not the Toronto copy.
+- **A line that no reader saw:** P2057 opens with two verse lines, but the line detector took the first (كتبت اليك) for a second running header and cut it from every crop and band, so both readers gave only the other one. It was found by looking at the whole page, then read twice from the image without sight of each other; the letters and marks agreed. The gate cannot see such a loss: when `nights_ocr.py` prints `header 2` for a page, look at the top of the full page.
+- P2057L01 اِلَيْكَ: the kasra stands under the end of the ت of كَتَبْتُ, which already has its damma; given to the alif.
+- **Not certain, please weigh:** P2055L13 شىء (low: a spur under the tail may be the remains of dots); P2055L18 وشفة (the first letter has the closed head of a و; رشفة, 'a sip', is meant); P2055L07 the first شيأٰ (a small upright over the hamza, perhaps a wrong piece of type); P2051L09 رأٰها (the small upright is faint); P2050L06 وَمَجَاهِلٌ (one thick fatha; the first reader saw a shadda); P2054L14 على (a speck below); P2052L06 البطاقة (the second dot of the ق is faint); P2056L16 الخليفة (broken ف).
+- P2051L05–L07: the right margin is faded; فقال لها, الاعظم and وهذه are partly read from what is left of the letters.
+- Misprints kept as printed: P2050L08 نِغْم (نِعْم, a clear dot over the ع); P2052L02 عمرّ (the shadda stands over the ر; عمّر is meant); P2054L19 ضار (صار). 'انعم بك' closes P2053 and opens P2054, printed twice, and P2054L05–L06 repeats the words after the night break.
+- Word spacing in this print is uneven; clearly joined groups are kept (ياحسن, يادنف, يامقدم, ياشومان, ماكان, لايحسن, ياعمي, ماجئت, مافعلت, ماقبضت, لاتلوم, لايستغني), and الّا is written apart from the next word.
+- P2055L19 سبب has a stray upright stroke above it, taken as a spacer and not written.
+- The running heads and catchwords are not transcribed. Nothing waits on the owner.

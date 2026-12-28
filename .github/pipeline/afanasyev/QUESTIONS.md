@@ -1049,3 +1049,10 @@
 - «Спедобалась» (p. 148): a clear е on the enlargement; corrected to «Сподобалась» through emend.json. Afanasyev’s note hangs on this word; its headword in the source file is the next one, «царенкови».
 - «кожушокъ.» (p. 148) looks like a colon, but its upper point is much smaller than the lower and a capital follows; given as a full stop. «колцё, що» (p. 149) has a stray point after its comma, taken for a speck.
 - sivko-burko-1, -2 and kosoruchka-1, -2 are still passed over (entry of 2026-12-26; Zev was notified on 2026-12-28).
+
+## 2026-12-28 · svinoy-chekhol-b published
+- The three villages she invents carry the names of what he struck her with (кухоль, рушныкъ, гребенець). Decided meanwhile: “Jugton”, “Towelton”, “Combton” in the running English, the Ukrainian names in the literal line; the stresses of the names in the glossary are our own.
+- «шпичка» (66): Hrinchenko has only a sharpened stick; taken as serving for a fork, and marked in the note as our reading.
+- The binding of the couple’s hands with a towel (75) and the bell at «Достойно» (35) rest on general knowledge.
+- The glossary entries of «въ» (‘had’, with the genitive), «до» (‘to go with’) and «по» (‘in the middle’) are full and lack these senses; the notes cover them.
+- The tale is read by the Russian voice, as the other Ukrainian tales (see no. 41, still open).

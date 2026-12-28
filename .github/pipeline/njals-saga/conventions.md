@@ -860,6 +860,22 @@ Record: `../text-sources.json`.
 | dœgr / þrjú dœgr | half-day / three half-days (`l`); a day and a half (`i`) |
 | taka lítt á | take little on (`l`); say little about (`i`) |
 | Skál, Skaptá, Kringlumýrr | as in the Norse; explained in the note |
+| Sandr (chapter 152, part 099; perhaps Mýrdalssandr, not Lómagnúpssandr) | Sandr (`l`); the Sand (`i`) |
+| melr / melbakki (part 099) | the-lyme-grass / a-lyme-grass-bank (`l`); lyme grass / a bank where lyme grass grew (`i`); in part 057 a gravel bank |
+| Ásólfsskáli | as in the Norse; explained in the note |
+| Kolbeinn svarti | Kolbeinn the Black |
+| orkneyskr maðr | an-Orkney man (`l`); a man from Orkney (`i`) |
+| aldavinr | an-old-friend (`l`); an old and true friend (`i`) |
+| kerling (to a wife) | old-woman (`l`); old woman (`i`) |
+| gefaz e-m (vel) | prove to (`l`); turn out (well) for (`i`) |
+| vinna á e-m | do injury on (`l`); wound (`i`) |
+| bú algǫrt | a-farm fully-made (`l`); a fully stocked farm (`i`) |
+| búferli | moving-goods (`l`); goods and livestock (`i`) |
+| halda hendi yfir e-m | hold hand over (`l`); hold one's hand over (`i`) |
+| sáttr alsáttum | settled with-full-settlements (`l`); fully reconciled (`i`); the form of alsáttum is uncertain |
+| miklu heldr maðr fyrir sér | by-much rather a-man for himself (`l`); much more of a man (`i`) |
+| sitja at e-m | sit at (`l`); lie in wait for (`i`) |
+| ætlaz fyrir | intend before (`l`); have in mind to do (`i`) |
 
 Place names stand in the Norse nominative in `l` and `i` (Vǫllr, Rangárvellir, Laxárdalr, Hvítá, Vík).
 

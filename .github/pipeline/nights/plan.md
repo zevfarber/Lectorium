@@ -938,6 +938,7 @@ repository is the state, never this table. Run it rather than trusting what is w
 | Night 705 | P2043L01–P2045L20 | published 2026-12-27 (unattended), 52 sense units (no verse), drafted by the run itself + 1 review by a helper; +80 glossary entries, 20 extended; two misprints corrected. Aḥmad al-Danaf, Ḥasan Shūmān, and Zaynab the Swindler with her Mother, continued |
 | Night 706 | P2045L21–P2048L02 | published 2026-12-28 (unattended), 45 sense units (no verse), drafted by the run itself + 1 review by a helper; +66 glossary entries, 30 extended; three misprints corrected. Aḥmad al-Danaf, Ḥasan Shūmān, and Zaynab the Swindler with her Mother, continued |
 | Night 707 | P2048L03–P2051L19 | published 2026-12-28 (unattended), 64 sense units (1 of verse), drafted by the run itself + 1 review by a helper; +116 glossary entries, 25 extended; four misprints corrected. Aḥmad al-Danaf, Ḥasan Shūmān, and Zaynab the Swindler with her Mother, continued |
+| Night 708 | P2051L20–P2054L02 | published 2026-12-28 (unattended), 49 sense units (no verse), drafted by the run itself + 1 review by a helper; +66 glossary entries, 51 extended; one misprint corrected. Aḥmad al-Danaf, Ḥasan Shūmān, and Zaynab the Swindler with her Mother, continued; ʿAlī al-Zaybaq enters the story |
 
 A night runs 84–224 archived lines (about 5½ printed pages), so eight transcribed pages yield
 roughly one and a half nights. Eight units are waiting as of 2026-09-18, so the next several

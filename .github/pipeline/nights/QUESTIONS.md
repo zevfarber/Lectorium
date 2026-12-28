@@ -7633,3 +7633,13 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - P2048L08 and P2050L12 حسن is an object without the alif of the tanwīn; pointed حَسَنً, as in earlier nights.
 - Nothing in the night falls under §0a. No advisory.
 - Nothing waits on the owner.
+
+## Night 708 (P2051L20–P2054L02, published 2026-12-28, unattended)
+- Drafted by the run itself in one slice of 51 lines, not by several helpers. Reviewed once by a helper, who translated the Arabic before reading the draft; its points were applied (none was a wrong vowel or ending). The page images were not consulted.
+- Misprint corrected (emend.json, 1 entry): P2053L21 اروج (اروح). P2052L02 عمرّ has its shadda one letter late; it is pointed عَمِّرْ, and the note says so (no emend entry, the letters are the same).
+- Not certain, and said so in the notes: P2052L15 اسكن, askin, 'lodge (her)', rather than uskinu, 'I will lodge'; P2052L17 وتسلمت, taken as Dalīla and not her daughter; P2053L14 وصار, kept, though وسار may be meant.
+- P2053L07 علي and P2053L03 صلاح are accusatives without the alif of the tanwīn; pointed عَلِيًّ and صَلَاحً, as with حَسَنً in earlier nights.
+- 'انعم بك' at the turn of P2053 and P2054 is printed twice on purpose: Night 709 repeats it twice as well.
+- The tale of ʿAlī al-Zaybaq begins at P2053L02 with no heading of its own, so the part label keeps the old tale name.
+- Nothing in the night falls under §0a. No advisory.
+- Nothing waits on the owner.

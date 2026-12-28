@@ -101,7 +101,7 @@
 | njals-saga-095 | Kári and Þorgeirr Ride East | chapter 146, pp. 379–384 | published |
 | njals-saga-096 | Kári Comes to Bjǫrn in Mǫrk | chapters 147–148, pp. 384–388 | published |
 | njals-saga-097 | Flosi Buys a Ship | chapter 149, pp. 388–391 | published |
-| njals-saga-098 |  | chapters 150–151, pp. 391–396 | todo |
+| njals-saga-098 | Kári and Bjǫrn Ride East | chapters 150–151, pp. 391–396 | established |
 | njals-saga-099 |  | chapter 152, pp. 396–399 | todo |
 | njals-saga-100 |  | chapters 153–154, pp. 399–404 | todo |
 | njals-saga-101 |  | chapters 155–156, pp. 404–408 | todo |

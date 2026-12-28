@@ -1037,3 +1037,9 @@
 - «покойную» (p. 146) has a small mark high over its first о; both readers took it for a speck (it stands higher than the printed accents, and the stress would be wrong).
 - «взялся́» in the footnote of p. 144 has an acute, where the printer’s other accents here are graves. Kept as printed.
 - sivko-burko-1, -2 and kosoruchka-1, -2 are still passed over (entry of 2026-12-26; Zev was notified on 2026-12-28).
+
+## 2026-12-28 · svinoy-chekhol-a published
+- «перекрестила себѣ глаза» (13): not found as a set phrase. Decided meanwhile: “made the sign of the cross over her eyes”, taken as a blessing for the road and marked in the note as our reading.
+- «соловейскимъ посвистомъ» (39): соловейскій and its stress (given as солове́йский) were not found in a dictionary; to be looked at before the voice reads the tale. The link with Nightingale the Robber is marked as our reading.
+- «на» in the sense ‘like’ (похожа на мать): its glossary entry is full; the entry of «похожа» gives it.
+- svinoy-chekhol-b is in Ukrainian: its `source` line must say so (conventions, no. 41).

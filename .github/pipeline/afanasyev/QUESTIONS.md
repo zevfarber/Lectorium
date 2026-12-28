@@ -1043,3 +1043,8 @@
 - «соловейскимъ посвистомъ» (39): соловейскій and its stress (given as солове́йский) were not found in a dictionary; to be looked at before the voice reads the tale. The link with Nightingale the Robber is marked as our reading.
 - «на» in the sense ‘like’ (похожа на мать): its glossary entry is full; the entry of «похожа» gives it.
 - svinoy-chekhol-b is in Ukrainian: its `source` line must say so (conventions, no. 41).
+
+## 2026-12-28 · svinoy-chekhol-b (Part VI no. 28, second telling, in Ukrainian): established
+- «рядкомъ зъ попивною» (p. 149): the second reader and an enlargement take the thin slanted stroke after «рядкомъ» for a speck, not a comma. Given without a comma; the sense wants none.
+- «кожушокъ.» (p. 148) looks like a colon, but its upper point is much smaller than the lower and a capital follows; given as a full stop. «колцё, що» (p. 149) has a stray point after its comma, taken for a speck.
+- sivko-burko-1, -2 and kosoruchka-1, -2 are still passed over (entry of 2026-12-26; Zev was notified on 2026-12-28).

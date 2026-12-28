@@ -833,6 +833,33 @@ Record: `../text-sources.json`.
 | mun í fara | a difference go in (it) (`l`); make a difference (`i`) |
 | dróttinssviki | a lord's-betrayer (`l`); a traitor to one's lord (`i`) |
 | Meðalland, Landbrot | as in the Norse; explained in the note |
+| þingmannasveit | district-of-thing-men (`l`); the district where someone's thingmen live (`i`) |
+| koma sér útan | get oneself out-of (the-land) (`l`); take ship abroad (`i`) |
+| hættufǫr | danger-journey (`l`); dangerous journey (`i`) |
+| fjárskipti | property-division (`l`); dividing the property (`i`) |
+| garpr / afreksmaðr | bold-man / man-of-deeds (`l`); bold fighter / man of deeds (`i`) |
+| vápnaskipti | weapon-exchange (`l`); when weapons meet (`i`) |
+| almannavegr | the common-way (`l`); the common road (`i`) |
+| hafa í sínu orði hvárt | have in its-own word each (`l`); say one thing in one breath and another in the next (`i`) |
+| þeir Kári (chapters 150–151) | they, Kári (and Bjǫrn), (`l`); Kári and Bjǫrn (`i`) |
+| hlífiskjǫldr | protecting-shield (`l`); a shield in front of (`i`) |
+| óskeinisamr | un-scathing (`l`); harmless (`i`) |
+| smáþarmar | the-small-guts (`l`); the soft part of the belly (`i`) |
+| slœma til e-s | swing at (someone with a weapon) |
+| fúna fyrir e-m | rot before (`l`); rot on someone's account (`i`) |
+| Síðumenn | (the-)Síða-men (`l`); the people of Síða (`i`) |
+| ginna sem þursa | dupe as giants (`l`); dupe as if they were giants (`i`) |
+| hjátœkr | beside-grasping (`l`); missing one's grip (`i`) |
+| miðkvísl | the-middle-branch (`l`); the middle arm (`i`) |
+| hamarskúti | rock-overhang (`l`); jutting rock (`i`) |
+| skœðar tungur | harmful tongues (`l`); spiteful tongues (`i`) |
+| klyfjahestr | pack-horse (`l`); packhorse (`i`) |
+| hǫllum fœti (of one striking) | with-sloping foot (`l`); without a firm footing (`i`) |
+| gefa e-m grið (one man) | give truce (`l`); give someone his life (`i`) |
+| herhlaup | war-run (`l`); an armed force raised from the district (`i`) |
+| dœgr / þrjú dœgr | half-day / three half-days (`l`); a day and a half (`i`) |
+| taka lítt á | take little on (`l`); say little about (`i`) |
+| Skál, Skaptá, Kringlumýrr | as in the Norse; explained in the note |
 
 Place names stand in the Norse nominative in `l` and `i` (Vǫllr, Rangárvellir, Laxárdalr, Hvítá, Vík).
 

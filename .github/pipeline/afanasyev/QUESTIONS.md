@@ -1032,3 +1032,8 @@
 - «Экой!» (p. 203) stands alone, with no noun. Decided meanwhile: “What a one you are!”, said to the father and marked in the note as our reading.
 - «въ поднебесьи» (p. 202) keeps -ьи in the modern line, as in the tales published before (здоровьи, раздумьи); the note gives today’s поднебесье.
 - sivko-burko-1, -2 and kosoruchka-1, -2 are still passed over (entry of 2026-12-26). A notification asking Zev about them was sent on 2026-12-28; no need to send it again.
+
+## 2026-12-28 · svinoy-chekhol-a (Part VI no. 28, first telling): established
+- «покойную» (p. 146) has a small mark high over its first о; both readers took it for a speck (it stands higher than the printed accents, and the stress would be wrong).
+- «взялся́» in the footnote of p. 144 has an acute, where the printer’s other accents here are graves. Kept as printed.
+- sivko-burko-1, -2 and kosoruchka-1, -2 are still passed over (entry of 2026-12-26; Zev was notified on 2026-12-28).

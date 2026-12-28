@@ -1027,3 +1027,8 @@
 - «распрашивать: откуда» (p. 201): a thin straight stroke touches the lower dot; one reader took the mark for a semicolon. Given as a colon, which the sense also wants; the semicolons on these pages have a thick curved tail.
 - «выкупить» (p. 198): a thin flat stroke over the ы is taken for a speck; «вы̀купить» is possible.
 - sivko-burko-1, -2 and kosoruchka-1, -2 are still passed over (entry of 2026-12-26).
+
+## 2026-12-28 · ptichiy-yazyk-c (Part VI no. 46, third telling)
+- «Экой!» (p. 203) stands alone, with no noun. Decided meanwhile: “What a one you are!”, said to the father and marked in the note as our reading.
+- «въ поднебесьи» (p. 202) keeps -ьи in the modern line, as in the tales published before (здоровьи, раздумьи); the note gives today’s поднебесье.
+- sivko-burko-1, -2 and kosoruchka-1, -2 are still passed over (entry of 2026-12-26).

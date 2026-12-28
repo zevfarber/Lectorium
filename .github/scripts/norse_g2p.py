@@ -44,7 +44,7 @@ LEXICON = {"hættufǫr": "ˈhɛtʊfɔr", "þorfinnssynir": "ˈθɔrfɪnsʏnɪr",
            "vápnfœrr": "ˈvaːpnfœr",
            "blóðfossinn": "ˈbloðfɔsɪn", "vágfǫllin": "ˈvaːgfɔlɪn", "raufarfells": "ˈrouvarfɛls",
            "raufarfelli": "ˈrouvarfɛlɪ", "sigfússsonar": "ˈsɪgfussɔnar",
-           "sáttarfundarins": "ˈsaːtarfʊndarɪns", "sáttarfundinum": "ˈsaːtarfʊndɪnʊm",
+           "harðfengir": "ˈharðfɛŋgɪr", "sáttarfundarins": "ˈsaːtarfʊndarɪns", "sáttarfundinum": "ˈsaːtarfʊndɪnʊm",
            "áfǫll": "ˈaːfɔl"}
 
 

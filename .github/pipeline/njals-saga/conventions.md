@@ -894,6 +894,31 @@ Record: `../text-sources.json`.
 | setjaz í stein | set oneself in stone (`l`); enter a monastery (`i`) |
 | ganga suðr | go south (`l`); go on a pilgrimage to Rome (`i`) |
 | gefa upp sǫk | give up an offence (`l`); forgive (`i`) |
+| jarlsbœr | the-jarl's-farm (`l`); the jarl's house (`i`) |
+| Dyflinn, Mǫn, Katanes, Þrasvík | as in the Norse; explained in the note |
+| Óspakr, Bróðir, Skeggi | as in the Norse |
+| bar þat saman ok | bore that together and (`l`); it so happened that (`i`) |
+| halla til (a story) | lean to (one side) (`l`); give a slant (`i`) |
+| herðimaðr | a-hard-man (`l`); a hard man (`i`) |
+| sjáz ekki fyrir | look not ahead-for-oneself (`l`); take no thought for one's own safety (`i`) |
+| gera á kost | make on (it) a-condition (`l`); set one's terms (`i`) |
+| mæla til | speak for (it) (`l`); demand, ask (`i`) |
+| konungdómr | kingship |
+| pálmsunnudagr / pálmdróttinsdagr | Palm-Sunday / Palm-Lord's-day (`l`); Palm Sunday (`i`) |
+| harðfengr | hard-fighting (`l`); a fierce fighter (`i`) |
+| skeraz undan | cut-oneself away-from (it) (`l`); draw back, not agree (`i`) |
+| messudjákn | a-mass-deacon (`l`); mass-deacon (`i`) |
+| guðníðingr | a-God-shame-man (`l`); traitor to God (`i`) |
+| heiðnar vættir | heathen beings (`l`); heathen spirits (`i`) |
+| gnýr / undr | din / wonder |
+| varpa / verpa ǫndunni | throw the-breath (`l`); sigh (`i`) |
+| vera fyrir e-u | be for (`l`); forebode, stand for (`i`) |
+| draga undan | draw away-from (it) (`l`); put off (`i`) |
+| heimsbrestr | a-world's-crash (`l`); the crash of the world (`i`) |
+| þekja (a sound / ships) | cover (`l`); block / cover (`i`) |
+| taka þat ráðs (at) | take that of-counsel (`l`); decide to (`i`) |
+| fela sik e-m á hendi | entrust oneself to someone in hand (`l`); put oneself in someone's hands (`i`) |
+| taka skírn | take baptism (`l`); be baptized (`i`) |
 
 Place names stand in the Norse nominative in `l` and `i` (Vǫllr, Rangárvellir, Laxárdalr, Hvítá, Vík).
 

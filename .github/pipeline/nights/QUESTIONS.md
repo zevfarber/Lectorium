@@ -7606,3 +7606,11 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - P2044L16 and P2045L01 ماعرف are read ʿarrafa, 'showed'. P2045L18 رأٰها is taken of the fritters, though it could be Baghdad.
 - The old woman is hung up by her hair; nothing in the night falls under §0a. No advisory.
 - Nothing waits on the owner.
+
+## Night 706 (P2045L21–P2048L02, published 2026-12-28, unattended)
+- Drafted by the run itself in one slice of 50 lines, not by several helpers. Reviewed once by a helper, who read the Arabic before the draft; its six points were applied (none was a wrong vowel or ending). The page images were not consulted.
+- Misprints corrected (emend.json, 4 entries): P2046L04 قدا جارك (قد اجارك, wrongly divided), P2046L19 بالعشل (بالعسل), P2046L20 قكّها (فكّها).
+- P2046L18 and P2047L01 بليلة is read balīla, the dish of boiled wheat, as the Bedouin's mishearing of the name Dalīla; the note says so.
+- Not certain: P2046L02 مصلب, the vowels of maṣlab are ours (said in the note); P2047L19 من غيرك, min ghayrika or man ghayruka (said in the note); P2047L17 نفض طوقه, 'shook out his collar', taken from the context as refusing the charge.
+- Nothing in the night falls under §0a. No advisory.
+- Nothing waits on the owner.

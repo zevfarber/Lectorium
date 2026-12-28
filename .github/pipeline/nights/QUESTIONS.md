@@ -7625,3 +7625,11 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Word spacing in this print is uneven; clearly joined groups are kept (ياحسن, يادنف, يامقدم, ياشومان, ماكان, لايحسن, ياعمي, ماجئت, مافعلت, ماقبضت, لاتلوم, لايستغني), and الّا is written apart from the next word.
 - P2055L19 سبب has a stray upright stroke above it, taken as a spacer and not written.
 - The running heads and catchwords are not transcribed. Nothing waits on the owner.
+
+## Night 707 (P2048L03–P2051L19, published 2026-12-28, unattended)
+- Drafted by the run itself in one slice of 84 lines, not by several helpers. Reviewed once by a helper, who read the Arabic before the draft; its points were applied (none was a wrong vowel or ending). The page images were not consulted.
+- Misprints corrected (emend.json, 5 entries): P2048L19 الدنيار (الدينار), P2049L13 اجمد (احمد), P2049L18 جبرخا طري (جبر خاطري, wrongly divided), P2050L08 نِغْم (نِعْم).
+- Not certain: P2050L16 وقال, the speaker is not named, Shūmān or still Aḥmad (said in the note); P2051L07 عملتها, ʿamiltuhā or ʿamilathā (said in the note); P2051L12 فلقبت, luqqibat or luqqibti (said in the note); P2048L17 مقصوصي, the side-lock, from general knowledge of the word, not looked up.
+- P2048L08 and P2050L12 حسن is an object without the alif of the tanwīn; pointed حَسَنً, as in earlier nights.
+- Nothing in the night falls under §0a. No advisory.
+- Nothing waits on the owner.

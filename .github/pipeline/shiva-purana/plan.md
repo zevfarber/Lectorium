@@ -225,7 +225,7 @@
 | shiva-purana-219 |  |  | published |
 | shiva-purana-220 |  |  | published |
 | shiva-purana-221 |  |  | published |
-| shiva-purana-222 |  |  | todo |
+| shiva-purana-222 |  |  | established |
 | shiva-purana-223 |  |  | todo |
 | shiva-purana-224 |  |  | todo |
 | shiva-purana-225 |  |  | todo |

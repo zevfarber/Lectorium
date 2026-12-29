@@ -934,6 +934,23 @@ Place names stand in the Norse nominative in `l` and `i` (Vǫllr, Rangárvellir,
 | taka heim | take home (`l`); get home (`i`) |
 | búa um (a body) | make about (`l`); lay out (`i`) |
 | Brjánsorrosta | Brjánn's-battle (`l`); Brjánn's battle (`i`) |
+| fǫstudagrinn langi | the-Friday long (`l`); Good Friday (`i`) |
+| Dǫrruðr / vef Darraþar | as in the Norse; the web of Dǫrruðr; Darraðarljóð explained in the notes |
+| vefr (on the loom) | web (`l`); web, a web on a loom (`i`) |
+| klé, pl. kljár | loom-weights (`l`); loom weights (`i`) |
+| vipta, veptr / garn (on the loom) | weft / warp |
+| skeið (loom) / hræll | beater / weaver's-pin (`l`), weaver's pin (`i`) |
+| rifr / skapt (loom) | beam / heddle-rod (`l`), heddle rod (`i`) |
+| yllir (loom) | yllir (not translated; the note explains) |
+| Hjǫrþrimol, Svipol, Sanngríþr, Gǫndol (verse) | Hjǫrþrimul, Svipul, Sanngríðr, Gǫndul (`l`, `i`) |
+| Bríann (verse) | Bríann (`l`); Brjánn (`i`) |
+| messuhǫkull | the-mass-chasuble (`l`); chasuble (`i`) |
+| Færeyjar | the-Faroes (`l`); the Faroes (`i`) |
+| Brandr Gneistason | Brandr, Gneisti's-son (`l`); Brandr, son of Gneisti (`i`) |
+| Herfinnr | as in the Norse; explained in the note |
+| undir leiti | under a-rise (`l`); behind a hill (`i`) |
+| halda velli | hold the-field (`l`); hold the field (`i`) |
+| segja til e-s (news) | say of (`l`); tell about (`i`); elsewhere "inform on" |
 
 ## Do not give away
 "Brennu-" in the title and the saga's name tell the reader there is a burning. Say no more about who, when or why in any `about` or early note.

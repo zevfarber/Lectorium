@@ -1056,3 +1056,8 @@
 - The binding of the couple’s hands with a towel (75) and the bell at «Достойно» (35) rest on general knowledge.
 - The glossary entries of «въ» (‘had’, with the genitive), «до» (‘to go with’) and «по» (‘in the middle’) are full and lack these senses; the notes cover them.
 - The tale is read by the Russian voice, as the other Ukrainian tales (see no. 41, still open).
+
+## 2026-12-29 · buryonushka (Part VI no. 55): established
+- «скакухой» (p. 276): the second к is clogged and one reader took it for н («сканухой»); an enlargement shows the kicked-out leg of a к, and Afanasyev’s note («Лягушкой») agrees.
+- «Обытъ» in the footnote of p. 276 stands for «Опытъ» (the Academy’s regional dictionary); kept as printed, since footnotes are not emended.
+- sivko-burko-1, -2 and kosoruchka-1, -2 are still passed over (entry of 2026-12-26; Zev was notified on 2026-12-28).

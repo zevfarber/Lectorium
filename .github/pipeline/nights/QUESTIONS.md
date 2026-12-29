@@ -7701,3 +7701,11 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - P2067L03: the archive has شيُ. Read as شيء, under the settled rule that the edition sets the hamza over the ي, and listed as a transcription slip without looking at the page; no note to the reader.
 - Not certain, said in the notes: P2066L19 قٰتله, read qātiluhu, 'his killer'; P2066L17 المصرية, taken as 'the people of Cairo'; P2067L05 ماء وردية, a dish or drink with rose-water.
 - Nothing falls under §0a. No advisory. Nothing waits on the owner.
+
+## Night 714 (P2069L06–P2072L19, published 2026-12-29, unattended)
+- Drafted by the run itself in one slice of 81 lines, not by several helpers. Reviewed once by a helper, who read the Arabic before the draft; its points were applied. The page images were not consulted.
+- Misprints corrected (emend.json, 6 entries), all judged certain: P2069L07 لدايلة (لدليلة), P2069L18 له (لها, spoken to Dalīla), P2070L06 الي (الى; a low-confidence reading in the transcription, where the bowl is broken), P2070L16 وبافتيان (ويافتيان), P2070L17 كيسل (كيسا), P2071L16 شهر (شر).
+- Not certain, and said so in the notes: P2069L15 هاتنابها, divided as hāti nābahā, 'bring her share' (hātinā bihā, 'bring us them', is possible); P2069L16 حب المسك, 'grains of musk' or a musk-scented seed; P2069L11 سياق الله عليه, taken as an appeal in God's name, as in Night 260.
+- Not certain, not in the notes: P2070L21 ليساهيه, pointed yusāhiyahu, 'catch him off his guard'; P2071L13 تفوح, pointed tufawwiḥu, 'you spread (the smell)'.
+- ʿAlī disguises himself as a pregnant woman and pretends to miscarry; all are adults and nothing falls under §0a. No advisory.
+- Nothing waits on the owner.

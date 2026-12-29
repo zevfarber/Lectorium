@@ -951,6 +951,28 @@ Place names stand in the Norse nominative in `l` and `i` (Vǫllr, Rangárvellir,
 | undir leiti | under a-rise (`l`); behind a hill (`i`) |
 | halda velli | hold the-field (`l`); hold the field (`i`) |
 | segja til e-s (news) | say of (`l`); tell about (`i`); elsewhere "inform on" |
+| Rómaborg | Rómaborg (`l`); Rome (`i`) |
+| Dofri | Dofri (`l`); Dover (`i`) |
+| Norðmandí | Normandy |
+| Beruvík, Hvítsborg, Ingólfshǫfði | as in the Norse; explained in the note |
+| Melkólfr jarl | Melkólfr jarl (`l`); Jarl Melkólfr (`i`); not said to be the king of the Scots of part 045 |
+| Eiríkr jarl | Eiríkr jarl (`l`); Jarl Eiríkr (`i`) |
+| Hildigunnr (Flosi's niece) | Hildigunnr; the same woman as Hildiguðr, not Hildigunnr læknir |
+| alskipat (skip) | fully-manned (`l`); with a full crew (`i`) |
+| leynivágr | a-hidden-creek (`l`); hidden creek (`i`) |
+| í gadda slegit | into spikes struck (`l`); as good as settled (`i`) |
+| hæðiyrði / hermðaryrði | mocking-words / anger-words (`l`); mocking words / word of anger (`i`) |
+| hefja upp (suðrgǫngu) | lift up (`l`); begin (`i`) |
+| lausn (from the pope) | release (`l`); absolution (`i`) |
+| en eystri / en vestri leið | the eastern / the western way (`l`); road (`i`) |
+| byrðingr | cargo-ship (`l`); cargo ship (`i`) |
+| síðbúinn | late-ready (`l`); late in getting ready (`i`) |
+| hríð veðrs | a-spell of-weather (`l`); snowstorm (`i`) |
+| þegnskapr (of Flosi) | free-man's-honour (`l`); honour (`i`) |
+| sættaz heilum sáttum | with-whole settlements (`l`); make a full and sincere peace (`i`) |
+| ævilok | life's-end (`l`); how someone's life ended (`i`) |
+| skálaviðr | hall-timber (`l`); timber for a hall (`i`) |
+| Brennu-Njáll | Burning-Njáll (`l`); Njáll of the Burning (`i`) |
 
 ## Do not give away
 "Brennu-" in the title and the saga's name tell the reader there is a burning. Say no more about who, when or why in any `about` or early note.

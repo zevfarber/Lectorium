@@ -7694,3 +7694,10 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Not certain, not in the notes: P2065L16 تبنج, pointed tubannija, 'so that you drug the dogs'; it could also be 'so that the dogs are drugged'. P2065L12 الكرار, pointed al-karār, 'larder'.
 - P2064L10: ʿAlī's excuse is a wet dream, for which he had to wash; translated as it stands. Nothing falls under §0a. No advisory.
 - Nothing waits on the owner.
+
+## Night 713 (P2066L07–P2069L05, published 2026-12-29, unattended)
+- Drafted by the run itself in one slice of 64 lines, not by several helpers. Reviewed once by a helper, who read the Arabic before the draft; its points were applied. The page images were not consulted.
+- Misprints corrected (emend.json), all judged certain: P2067L01 عنذي (عندي), P2067L19 وظلع (وطلع), P2068L12 مبنحة (مبنجة), P2068L17 المضري (المصري), P2069L05 الباح (المباح).
+- P2067L03: the archive has شيُ. Read as شيء, under the settled rule that the edition sets the hamza over the ي, and listed as a transcription slip without looking at the page; no note to the reader.
+- Not certain, said in the notes: P2066L19 قٰتله, read qātiluhu, 'his killer'; P2066L17 المصرية, taken as 'the people of Cairo'; P2067L05 ماء وردية, a dish or drink with rose-water.
+- Nothing falls under §0a. No advisory. Nothing waits on the owner.

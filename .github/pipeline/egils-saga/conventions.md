@@ -187,6 +187,11 @@ Egill's verses are the heart of the book. Give them time: prose order, kennings,
 | Dragvandill (sword) | Dragvandill (not translated) |
 | Hugenn (= Huginn, in verse) | Huginn (note: one of Odin’s ravens) |
 | Áli (in verse) | Áli (note: a sea-king) |
+| Eiríkr alspakr | Eiríkr All-Wise |
+| Þorsteinn Eiríksson, Þóruson | as in the Norse (note: Þóra's son) |
+| Óslóarfjǫrðr, Raumaríki, Upplǫnd, Dofrafjall | as in the Norse nominative (notes: inner Oslo Fjord, Romerike, Dovrefjell) |
+| Þórðr á Aurland | Þórðr of Aurland |
+| Lundúnir | London |
 
 Place names stand in the Norse nominative in `l` and `i` (Firðafylki, Gaular, Mœrr, Norðmœrr, Sunnmœrr, Raumsdalr, Naumudalr, Þrándheimr, Vík).
 
@@ -488,3 +493,10 @@ Place names stand in the Norse nominative in `l` and `i` (Firðafylki, Gaular, M
 | standa mǫrk | stand a mark | weigh a mark |
 | verja varningi | lay out cargo | sell one’s cargo |
 | hjalma klettr | the cliff of-helmets | the head; explained in the note |
+| flutningsmaðr | pleading-man | one who pleads his case |
+| vitja arfs, veita tilkall | see-to, make a claim | claim, lay claim to |
+| kasta á konungseign | throw king's-ownership on | declare the king's property |
+| kasta steini um megn sér | throw a stone over one's strength | throw a stone too heavy for one |
+| ná lǫgum | get law | get justice |
+| landsréttr | land's-right | justice (note: the law of the land) |
+| hugboð | mind-bidding | a feeling |

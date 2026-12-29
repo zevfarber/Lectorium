@@ -183,6 +183,10 @@ Egill's verses are the heart of the book. Give them time: prose order, kennings,
 | Atleyjar-Bárðr | Bárðr of Atley |
 | Bárøþr (in verse) | Bárøþr (the older form of Bárðr) |
 | Hǫ́arr | Hǫ́arr (note: Óðinn) |
+| Grímr loðinkinni | Grímr Hairy-Cheek |
+| Dragvandill (sword) | Dragvandill (not translated) |
+| Hugenn (= Huginn, in verse) | Huginn (note: one of Odin’s ravens) |
+| Áli (in verse) | Áli (note: a sea-king) |
 
 Place names stand in the Norse nominative in `l` and `i` (Firðafylki, Gaular, Mœrr, Norðmœrr, Sunnmœrr, Raumsdalr, Naumudalr, Þrándheimr, Vík).
 
@@ -474,3 +478,13 @@ Place names stand in the Norse nominative in `l` and `i` (Firðafylki, Gaular, M
 | ǫlselja | ale-woman | the woman who served the ale |
 | flimtun | mockery | mockery |
 | stofa, forstofa | main-room, entrance-room | main room, entrance room |
+| konungsgarðr | the king’s-yard | the king’s residence |
+| drengskapr | drengr-ship | the honourable thing |
+| ofreflismaðr | overpowering-man | one too strong for him |
+| gera til saka | do to charges | do wrong, give cause for complaint |
+| leggja kapp á | lay zeal on | put zeal into |
+| reka réttar | pursue of-right | seek one’s right (by revenge) |
+| reiðskjóti | mount | horse |
+| standa mǫrk | stand a mark | weigh a mark |
+| verja varningi | lay out cargo | sell one’s cargo |
+| hjalma klettr | the cliff of-helmets | the head; explained in the note |

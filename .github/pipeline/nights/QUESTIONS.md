@@ -7670,3 +7670,12 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - P2058L02: the headman is bound for Aleppo, but the caravan goes to Baghdad; left as printed, with a note.
 - The headman falls in love with ʿAlī, who is a grown man and chief of a band; nothing sexual happens. Kept whole. In Baghdad a boy refuses what he suspects is an indecent offer; also kept. Nothing falls under §0a. No advisory.
 - Nothing waits on the owner.
+
+## Night 711 (P2060L11–P2063L13, published 2026-12-29, unattended)
+- Drafted by the run itself in one slice of 71 lines, not by several helpers. Reviewed once by a helper, who read the Arabic before the draft; its points were applied, except an optional one about felt caps. The page images were not consulted.
+- Misprints corrected (emend.json, 2 entries): P2060L21 اجلسوة (اجلسوه) and P2062L21 علي (على), both certain.
+- Not certain, and said so in the notes: P2062L03–L04 وتسمع وتسطح, 'listened to them and left them flat', a guess; P2062L02 حسبت حسابه, 'you are afraid of him'; P2061L12 واللبد, felt caps or other felt gear; P2061L13 بيضة beside خودة, two words for a helmet; P2062L13, a saying quoted as a religious tradition, source not checked.
+- Not certain, not in the notes: P2063L11 يحصل, pointed yuḥaṣṣil, 'reach'; P2062L16 واصافيك, pointed as a subjunctive.
+- P2061L07 يؤون is kept (Classical yaʾīnu); P2061L15 علي is an accusative without its alif, pointed عَلِيًّ as before.
+- Zaynab leads ʿAlī on and he tries to kiss her; both are adults and nothing falls under §0a. No advisory.
+- Nothing waits on the owner.

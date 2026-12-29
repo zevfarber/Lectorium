@@ -1111,3 +1111,11 @@
 - Stresses not looked up in a dictionary: осторо́жка, чужеда́льный, хорта́ (gen. of хортъ), съ одного́ разма́ху.
 - The glossary entries of «будетъ» (‘as much as’) and «за̀» (‘past’, of time) are full; the notes of units 2 and 10 cover these uses.
 - sivko-burko-1, -2 and kosoruchka-1, -2 are still passed over (entry of 2026-12-26; Zev was notified on 2026-12-28).
+
+## 2026-12-29 · ivan-bykovich-3 (Part VII no. 3): established and published
+- «головой ни поплатился» (p. 33) is a clear и; corrected to «не», as in ivan-bykovich-1 and soldat-izbavlyaet-tsarevnu-2. It could be a habit of spelling and not a slip; the sense is the same.
+- «помочь» ‘help’ has an accent («по̀мочь») only once of three times (pp. 31, 33); kept so. For the voice, when audio is resumed: all three are по́мочь, the noun, not помо́чь.
+- Stress not marked in the print and not looked up: на́ смерть.
+- «змѣиной матери» (footnote, p. 32) is given as “the serpent mother”; “the serpents’ mother” is as possible.
+- The glossary entry of «за̀» is still full; the note of unit 7 covers «за̀ полночь».
+- sivko-burko-1, -2 and kosoruchka-1, -2 are still passed over (entry of 2026-12-26; Zev was notified on 2026-12-28).

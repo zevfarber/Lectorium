@@ -1086,3 +1086,9 @@
 - «Какъ вы это сдѣлали.» (p. 202) is a question printed with a full stop, and «Хотите, ребята: я вамъ» (footnote, p. 201) has a colon: both clear in the print and kept.
 - «ѣствы» (p. 202, second time) has a mark like a grave high over its в: taken for a speck.
 - sivko-burko-1, -2 and kosoruchka-1, -2 are still passed over (entry of 2026-12-26; Zev was notified on 2026-12-28).
+
+## 2026-12-29 · sol published
+- «такъ де» (34) stands inside Ivan’s own speech. Decided meanwhile: де is the teller’s ‘says he’, marked in the note as our reading.
+- «прибило его» (52): the beam or Ivan; the note gives both.
+- вино (73) is rendered “vodka”, as in earlier tales; хмѣль is “the drink” in the running English and “the hop” in the literal line.
+- Stresses not looked up in a dictionary: ва́чеги, пове́трие (‘fair wind’), е́ства, про́сыпу, пока́зу (or по́казу), у́даль.

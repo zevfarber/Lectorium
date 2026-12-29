@@ -1101,3 +1101,13 @@
 - «государь батюшка» (42) is “Sovereign lord and father”; Sivka-Burka has “My lord father”. Left as they are.
 - The glossary entry of «по» is full and lacks «по десятому году» ‘in their tenth year’; the note of unit 20 covers it.
 - sivko-burko-1, -2 and kosoruchka-1, -2 are still passed over (entry of 2026-12-26; Zev was notified on 2026-12-28).
+
+## 2026-12-29 · ivan-bykovich-2 (Part VII no. 3): established and published
+- «взялъ туловище — разсѣкъ» (pp. 29, 30): the print has a mark as short as a hyphen, with a space on each side, both times. Taken as a dash.
+- «Чудо-юдо коня» (p. 30): only a dot is left of the hyphen; «сложилъ» (p. 30) has lost its line-end hyphen.
+- «Ну, что не видалъ ли» (p. 29) and «Что, братъ не видалъ ли» (p. 30) lack a comma in the print; kept, and said in the notes.
+- «ударились» (units 20, 24) is read as ‘struck each other’; ‘clashed’ is as good.
+- The new shared override «поровнялись» → поравнялись also fits roga (unit 26), whose published page keeps «поровнялись» in the modern line until it is next built.
+- Stresses not looked up in a dictionary: осторо́жка, чужеда́льный, хорта́ (gen. of хортъ), съ одного́ разма́ху.
+- The glossary entries of «будетъ» (‘as much as’) and «за̀» (‘past’, of time) are full; the notes of units 2 and 10 cover these uses.
+- sivko-burko-1, -2 and kosoruchka-1, -2 are still passed over (entry of 2026-12-26; Zev was notified on 2026-12-28).

@@ -7652,3 +7652,11 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - P2054L11: the water-carrier's jugs are two here, three in Night 708; left as printed, with a note.
 - Nothing in the night falls under §0a. No advisory.
 - Nothing waits on the owner.
+
+## PDF 2080–2087 (pp. 2058–2065, vol. 3 pp. 449–456, archived 2026-12-29, unattended)
+- **Two readings, one helper per page for each, neither seeing the other.** A program found 13 differences. A third helper settled them on the images, checked about 20 places the readers had called doubtful, and looked for missing lines (none). Only our own scan was used, not the Toronto copy.
+- **The line crops cut off marks that stand high above a line.** Both readers missed three small uprights over a hamza for this reason: P2060L07 فأٰخذ, P2061L12 وأٰخر, P2062L03 رأٰها. The third helper found them on the bands. A program then listed every small upright stroke on the eight full pages, and the run looked at each: no others were missed. Earlier batches may have lost such marks the same way; they have not been checked.
+- **Not certain, please weigh:** P2060L01 واعطى (low: a small lump under the ى may be two dots run together, واعطي); P2058L20 شىء; P2059L06 الى; P2059L19 فراى; P2061L12 دليلة (a thin tick near the د, not taken as the dot of ذ); P2060L16 اقبل (both readers saw a hamza; taken as an alif broken near the top); P2061L05 the last word علي, badly faded; P2061L06 اقرّبك, faded, and the shadda stands nearer the ب.
+- Misprint kept as printed: P2064L17 زينت (زينب), clear dots above. P2064L21 فؤداك is printed so (فؤادك is meant).
+- The final ى with a small stroke inside its bowl is written plain ى, and الّا with the shadda on the ل, as in the earlier archives.
+- The running head takes two lines on P2064 and P2065; neither is transcribed. Nothing waits on the owner.

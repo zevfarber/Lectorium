@@ -1074,3 +1074,9 @@
 - «обвить человѣка.» (p. 225) is a question printed with a full stop, and «стогъ-та» (p. 225) has -та: both clear in the print and kept.
 - «морѐ» (p. 227) has its accent on the last letter; the same words stand without an accent a few lines below. Kept as printed.
 - sivko-burko-1, -2 and kosoruchka-1, -2 are still passed over (entry of 2026-12-26; Zev was notified on 2026-12-28).
+
+## 2026-12-29 · baba-yaga-v7 published
+- «дѣла пытаете» (48): the first «дѣла» is read as a genitive singular (an accusative plural is possible); the note says so.
+- Stresses not looked up in a dictionary: оброта́ть / обро́ть, сосва́таться, смета́ть, мо́лодо-зе́лено.
+- «незваные-непрошенные» and «отрубленыя» have today’s spelling in the modern line (непрошеные, отрубленные).
+- lisa-i-petukh, unit 10 (published earlier): its modern line has «жен» for жён. The shared override now exists, but that tale was not rebuilt; to be done with the next correction there.

@@ -921,6 +921,19 @@ Record: `../text-sources.json`.
 | taka skírn | take baptism (`l`); be baptized (`i`) |
 
 Place names stand in the Norse nominative in `l` and `i` (Vǫllr, Rangárvellir, Laxárdalr, Hvítá, Vík).
+| Hrafn enn rauði, Ámundi hvíti | Hrafn the Red; Ámundi the White (not Ámundi the Blind) |
+| Erlingr af Straumey | Erlingr from Straumey (`l`); Erlingr of Straumey (`i`) |
+| Hárekr | as in the Norse |
+| fylkingararmr | the-host's-arm (`l`); wing (`i`) |
+| skjaldborg | shield-fort (`l`); wall of shields (`i`) |
+| merki | banner (`l`); standard (`i`) |
+| pálmadagr | Palm-day (`l`); Palm Sunday (`i`) |
+| frétt (of sorcery) | oracle (`l`); answer (`i`) |
+| pálstafr | throwing-spear (`l`); throwing spear (`i`) |
+| karl ok kýll | old-man and bag (`l`); the old beggar and his bag (`i`) |
+| taka heim | take home (`l`); get home (`i`) |
+| búa um (a body) | make about (`l`); lay out (`i`) |
+| Brjánsorrosta | Brjánn's-battle (`l`); Brjánn's battle (`i`) |
 
 ## Do not give away
 "Brennu-" in the title and the saga's name tell the reader there is a burning. Say no more about who, when or why in any `about` or early note.

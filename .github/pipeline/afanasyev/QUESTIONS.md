@@ -1092,3 +1092,12 @@
 - «прибило его» (52): the beam or Ivan; the note gives both.
 - вино (73) is rendered “vodka”, as in earlier tales; хмѣль is “the drink” in the running English and “the hop” in the literal line.
 - Stresses not looked up in a dictionary: ва́чеги, пове́трие (‘fair wind’), е́ства, про́сыпу, пока́зу (or по́казу), у́даль.
+
+## 2026-12-29 · ivan-bykovich-1 (Part VII no. 3): established and published
+- «ни одно чудо-юдо живетъ» (p. 28): corrected to «не одно», as the sense needs (the reply says «они злодѣи», plural).
+- «палку и бей» (p. 27): a heavy stroke over «и», higher and flatter than the printed graves; both readers took it for a speck.
+- Footnote on pp. 25–26: «король, видитъ» and «въ одинъ день, въ одинъ часъ» have worn commas that look like full stops; a slanting stroke after «не утерпѣла и» is taken for a speck; the misplaced comma in «собрался, онъ опять» and the missing closing quotation mark after «срублю.» are kept.
+- «забеременить» and «недалёко» keep their printed form in the modern line; the first is explained in its note.
+- «государь батюшка» (42) is “Sovereign lord and father”; Sivka-Burka has “My lord father”. Left as they are.
+- The glossary entry of «по» is full and lacks «по десятому году» ‘in their tenth year’; the note of unit 20 covers it.
+- sivko-burko-1, -2 and kosoruchka-1, -2 are still passed over (entry of 2026-12-26; Zev was notified on 2026-12-28).

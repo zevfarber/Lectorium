@@ -7719,3 +7719,11 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - P2079L12 and P2081L09 المنقد: a clear د both times, and ومناقد at P2077L21; the Vision draft had المنقل at P2081L09.
 - **For the publishing run, Night 716:** P2079L21–P2080L04, ʿAlī in the shape of an ass assaults the water-carrier's wife, a grown woman. Nothing is left out of the archive.
 - Running heads and catchwords are not transcribed. Nothing waits on the owner.
+
+## Night 715 (P2072L20–P2077L05, published 2026-12-29, unattended)
+- Drafted by the run itself in one slice of 100 lines, not by several helpers. Reviewed once by a helper, who read the Arabic before the draft; its points were applied. The run looked at the page image only for the top of pp. 2076 and 2077.
+- Misprints corrected (emend.json, 5 entries), all judged certain: P2073L13 فرأي (فرأى), P2073L14 قاتى (فاتى), P2075L12 يالكيس (بالكيس), P2076L18 واوالداه (واولداه), P2077L04 حوأيجها (حوايجها; the page does print the hamza on the alif).
+- Not certain, and said so in the notes: P2076L05 and L19 قممة, read qimama, 'cooked whole', a guess from the sense; P2073L12 ثلثي شطارته, 'his cunning' taken as Zurayq's; P2075L08 عقب الباب, the foot of the door-post; P2075L14, the speaker taken as Shūmān; P2077L04 عذرة, ʿAdhra, as in earlier nights.
+- P2076L23 خطبنا هالعلي is kept with the print's word division, explained in the note.
+- Zurayq's small son is drugged and hidden, and a cooked lamb is shown as his body; he is given back unharmed. Nothing falls under §0a. No advisory.
+- Nothing waits on the owner.

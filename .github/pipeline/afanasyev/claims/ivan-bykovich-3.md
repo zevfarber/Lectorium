@@ -1,1 +1,1 @@
-2026-12-29 · Run 3 · establishing
+2026-12-29 · Run 3 · drafting

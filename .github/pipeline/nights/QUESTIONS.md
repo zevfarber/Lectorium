@@ -7687,3 +7687,10 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Misprints and odd forms kept as printed: P2066L19 قٰتله (a small upright over the ق, one ت; قتلته is meant); P2067L03 شيُ (a damma where a hamza is meant); P2068L10 المحتاله; P2068L12 مبنحة (مبنجة); P2068L17 المضري (المصري); P2069L05 الباح (المباح); P2069L07 لدايلة (لدليلة); P2070L05 تعد مينا (تعدمينا); P2070L10 يكادان (يكاد ان); P2070L16 وبافتيان (ويافتيان); P2071L02 فلا بدلي (فلا بد لي); P2071L06 وملأ هما (وملأهما); P2071L16 شهر هذا النهار (شر); P2073L14 قاتى (فاتى).
 - The small stroke inside the bowl of a final ى was written by the readers of the first four pages and removed from both readings by a program before they were compared, as in the earlier archives.
 - Running heads (two lines on some pages), catchwords and the signature mark on P2066 are not transcribed. Nothing waits on the owner.
+
+## Night 712 (P2063L14–P2066L06, published 2026-12-29, unattended)
+- Drafted by the run itself in one slice of 59 lines, not by several helpers. Reviewed once by a helper, who read the Arabic before the draft; its points were applied. The page images were not consulted.
+- Misprints corrected (emend.json, 4 entries), all judged certain: P2064L17 زينت (زينب), P2064L21 فؤداك (فؤادك), P2064L22 رأيتي (رايتي, 'my banner'), P2065L02 وغلي (وغلى).
+- Not certain, not in the notes: P2065L16 تبنج, pointed tubannija, 'so that you drug the dogs'; it could also be 'so that the dogs are drugged'. P2065L12 الكرار, pointed al-karār, 'larder'.
+- P2064L10: ʿAlī's excuse is a wet dream, for which he had to wash; translated as it stands. Nothing falls under §0a. No advisory.
+- Nothing waits on the owner.

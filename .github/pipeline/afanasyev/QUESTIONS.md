@@ -1068,3 +1068,9 @@
 - «и той не дали» (27): “gave her none” or “did not let her”; the note gives both.
 - «(в)ставай», «(в)стаетъ» leave a stray “(” in `say` and `tr`, as in shut-2 and volshebnoe-koltso-1. The build was not changed.
 - The glossary entry of «приговаривать» gives one stress and then corrects it (“correct stress: пригова́ривать”); left as it is, to be tidied.
+
+## 2026-12-29 · baba-yaga-v7 (Part VII no. 30): established
+- «что такое?» (p. 226): a thin mark stands high over the ч. Both readers took it for a scratch; a displaced accent («что̀») is possible.
+- «обвить человѣка.» (p. 225) is a question printed with a full stop, and «стогъ-та» (p. 225) has -та: both clear in the print and kept.
+- «морѐ» (p. 227) has its accent on the last letter; the same words stand without an accent a few lines below. Kept as printed.
+- sivko-burko-1, -2 and kosoruchka-1, -2 are still passed over (entry of 2026-12-26; Zev was notified on 2026-12-28).

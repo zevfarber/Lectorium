@@ -7643,3 +7643,12 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - The tale of ʿAlī al-Zaybaq begins at P2053L02 with no heading of its own, so the part label keeps the old tale name.
 - Nothing in the night falls under §0a. No advisory.
 - Nothing waits on the owner.
+
+## Night 709 (P2054L03–P2056L10, published 2026-12-29, unattended)
+- Drafted by the run itself in one slice of 52 lines, not by several helpers. Reviewed once by a helper, who read the Arabic before the draft; all its points were applied (one false sentence in a note, one plural vowel, three small wordings). The page images were not consulted.
+- Misprints corrected (emend.json, 2 entries): P2054L19 ضار (صار), certain; P2055L18 وشفة (رشفة, 'a sip'), less certain: وَشَفَّهُ, 'and drained it', with ة for ه, is conceivable but weaker.
+- Not certain, and said so in the notes: P2054L17 بالشربة, 'by the drink', taken as those who sell water in the street; P2055L11 بالطوقي, read as al-ṭawāqī, 'skull-caps', with a small alif, letters unchanged; P2055L21 العيلة, 'want', though 'family' may be meant.
+- P2055L19 حيّ is pointed ḥayyā, with a small alif for the missing long vowel. P2055L07 شيأٰ keeps its small upright as printed.
+- P2054L11: the water-carrier's jugs are two here, three in Night 708; left as printed, with a note.
+- Nothing in the night falls under §0a. No advisory.
+- Nothing waits on the owner.

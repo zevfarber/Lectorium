@@ -780,8 +780,11 @@
    "group": "The Saga",
    "file": "egils-saga-038.json",
    "establish": true,
-   "status": "todo",
-   "after": "en er á leið vetrinn fluttuz þeir suðr til Englands ok fóru á fund Egils."
+   "status": "established",
+   "after": "en er á leið vetrinn fluttuz þeir suðr til Englands ok fóru á fund Egils.",
+   "name": "The claim before King Hákon",
+   "closing": "konungr segir, at svá skyldi vera.",
+   "sha256": "7084418f3f037ed2ffd3a906cb3958eec543dbd720ad4f38502f30e1b43acaec"
   },
   {
    "id": "egils-saga-039",
@@ -797,7 +800,8 @@
    "group": "The Saga",
    "file": "egils-saga-039.json",
    "establish": true,
-   "status": "todo"
+   "status": "todo",
+   "after": "konungr segir, at svá skyldi vera."
   },
   {
    "id": "egils-saga-040",

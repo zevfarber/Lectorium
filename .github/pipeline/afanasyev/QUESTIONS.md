@@ -1061,3 +1061,10 @@
 - «скакухой» (p. 276): the second к is clogged and one reader took it for н («сканухой»); an enlargement shows the kicked-out leg of a к, and Afanasyev’s note («Лягушкой») agrees.
 - «Обытъ» in the footnote of p. 276 stands for «Опытъ» (the Academy’s regional dictionary); kept as printed, since footnotes are not emended.
 - sivko-burko-1, -2 and kosoruchka-1, -2 are still passed over (entry of 2026-12-26; Zev was notified on 2026-12-28).
+
+## 2026-12-29 · buryonushka published
+- Stresses not looked up in a dictionary: ча́паться (by analogy with ца́паться), о́хти (or охти́), безъ разбу́ду, младёный, and, with less doubt, ро́бить, пово́лить, смо́род, скаку́ха.
+- «разрядилась»: elsewhere ‘dressed up’; here taken as “took off her finery”, from the course of the tale, and marked in the note as our reading.
+- «и той не дали» (27): “gave her none” or “did not let her”; the note gives both.
+- «(в)ставай», «(в)стаетъ» leave a stray “(” in `say` and `tr`, as in shut-2 and volshebnoe-koltso-1. The build was not changed.
+- The glossary entry of «приговаривать» gives one stress and then corrects it (“correct stress: пригова́ривать”); left as it is, to be tidied.

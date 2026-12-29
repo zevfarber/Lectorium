@@ -998,6 +998,6 @@ Halle copy, files from archive.org alf-lila-w-lila-calactta2-alwan01; details in
 | 3 (1840) | 1634–2294 | 3–663 | 1612–2272 | PDF 1632–1633, half-title |
 | 4 (1842) | 2297–3026 | 3–732 (732 = colophon) | 2275–3004 | PDF 2295–2296, half-title |
 
-- Printed = PDF − 22 still holds. Last PDF page done: 2087. Next batch: PDF 2088–2095 (archive pp. 2066–2073). 937 pages left, about 118 transcribing runs of eight pages.
+- Printed = PDF − 22 still holds. Last PDF page done: 2095. Next batch: PDF 2096–2103 (archive pp. 2074–2081). 929 pages left, about 117 transcribing runs of eight pages.
 - Eleven pages missing from volume 2 are in `source/calcutta2-vol2-supplement.pdf`, still to be transcribed and
   joined (`QUESTIONS.md`, 2026-12-24).

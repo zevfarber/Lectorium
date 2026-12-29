@@ -7660,3 +7660,13 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Misprint kept as printed: P2064L17 زينت (زينب), clear dots above. P2064L21 فؤداك is printed so (فؤادك is meant).
 - The final ى with a small stroke inside its bowl is written plain ى, and الّا with the shadda on the ل, as in the earlier archives.
 - The running head takes two lines on P2064 and P2065; neither is transcribed. Nothing waits on the owner.
+
+## Night 710 (P2056L11–P2060L10, published 2026-12-29, unattended)
+- Drafted by the run itself in one slice of 89 lines, not by several helpers. Reviewed once by a helper, who read the Arabic before the draft; its points were applied, one of them reworded. The page images were not consulted.
+- Misprint corrected (emend.json, 1 entry): P2059L14 علي رمح (على, 'on a lance'), certain.
+- Not certain, and said so in the notes: P2058L12 يخادعه, 'kept deceiving him', taken of the headman, though ʿAlī may be meant; P2058L13 مغارة, 'a cave', where مفازة, 'a waste', may have been meant (kept as printed); P2057L18 مقدمه, 'its headman' or 'his headman'.
+- P2058L23 شريط بولاد and لولبه, 'ribbon of steel' and 'its screw': taken as a springy blade; the note says 'seems'.
+- P2060L01 واعطى was a low-confidence reading in the transcription; the sense here ('and he gave') supports it.
+- P2058L02: the headman is bound for Aleppo, but the caravan goes to Baghdad; left as printed, with a note.
+- The headman falls in love with ʿAlī, who is a grown man and chief of a band; nothing sexual happens. Kept whole. In Baghdad a boy refuses what he suspects is an indecent offer; also kept. Nothing falls under §0a. No advisory.
+- Nothing waits on the owner.

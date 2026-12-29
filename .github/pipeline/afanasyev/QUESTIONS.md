@@ -1080,3 +1080,9 @@
 - Stresses not looked up in a dictionary: оброта́ть / обро́ть, сосва́таться, смета́ть, мо́лодо-зе́лено.
 - «незваные-непрошенные» and «отрубленыя» have today’s spelling in the modern line (непрошеные, отрубленные).
 - lisa-i-petukh, unit 10 (published earlier): its modern line has «жен» for жён. The shared override now exists, but that tale was not rebuilt; to be done with the next correction there.
+
+## 2026-12-29 · sol (Part VII no. 23): established
+- «покажъ!» (p. 202): a clear ъ where покажь is usual; the same spelling stands in tales published before. Kept as printed.
+- «Какъ вы это сдѣлали.» (p. 202) is a question printed with a full stop, and «Хотите, ребята: я вамъ» (footnote, p. 201) has a colon: both clear in the print and kept.
+- «ѣствы» (p. 202, second time) has a mark like a grave high over its в: taken for a speck.
+- sivko-burko-1, -2 and kosoruchka-1, -2 are still passed over (entry of 2026-12-26; Zev was notified on 2026-12-28).

@@ -107,4 +107,4 @@
 | njals-saga-101 | Kári at the jarl’s Yule feast | chapters 155–156, pp. 404–408 | published |
 | njals-saga-102 | The Battle of Clontarf | chapter 157 (part 1 of 2), pp. 408–412 | published |
 | njals-saga-103 | The Song of the Web | chapter 157 (part 2 of 2), pp. 412–419 | published |
-| njals-saga-104 |  | chapters 158–159, pp. 419–422 | todo |
+| njals-saga-104 | The End of the Saga | chapters 158–159, pp. 419–422 | established |

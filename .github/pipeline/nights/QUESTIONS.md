@@ -7709,3 +7709,13 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Not certain, not in the notes: P2070L21 ليساهيه, pointed yusāhiyahu, 'catch him off his guard'; P2071L13 تفوح, pointed tufawwiḥu, 'you spread (the smell)'.
 - ʿAlī disguises himself as a pregnant woman and pretends to miscarry; all are adults and nothing falls under §0a. No advisory.
 - Nothing waits on the owner.
+
+## PDF 2096–2103 (pp. 2074–2081, vol. 3 pp. 465–472, archived 2026-12-29, unattended)
+- **Two readings, one helper per page for each, neither seeing the other.** A program found 13 differences. A third helper settled them on the images, checked about 40 places the readers had called doubtful or that looked odd, and read all eight pages again for missing lines and marks. Only our own scan was used, not the Toronto copy.
+- **Two corrections to agreed text:** P2075L12 يالكيس (two clear dots under the first letter, seen again by the run; بالكيس is meant); P2076L12 الّا, only the place of the shadda, as elsewhere.
+- **One verdict changed by the run:** P2076L23 خطبنا هالعلي. The print has its gap before the ها and none after it; the helper had divided by sense (خطبناها لعلي, which is meant). Spacing stays as printed.
+- **Not certain, please weigh:** P2076L01 وبنج (the bowl of the ج is broken off; one reader saw وبني); P2076L05 قِممةَ (one thick stroke; a tanwīn, قِممةً, is possible); P2080L05 الى (a speck at the foot of the alif, not taken as a hamza); P2079L18, a ragged stroke between ثمنها and الحمار, taken as risen spacing; P2076L18 زبيبا (the dot of the first ب did not print).
+- Misprints and odd forms kept as printed: P2076L18 واوالداه (واولداه, as in L10); P2077L04 حوأيجها; P2079L18 واخد (واخذ); P2079L21 عليقه; P2080L13 وصار (وسار may be meant); P2080L21 لها (له, spoken to ʿAlī); P2081L10 ابرجل (برجل); P2081L16 قاخذه (فاخذه); P2081L20 اليهوذي (اليهودي).
+- P2079L12 and P2081L09 المنقد: a clear د both times, and ومناقد at P2077L21; the Vision draft had المنقل at P2081L09.
+- **For the publishing run, Night 716:** P2079L21–P2080L04, ʿAlī in the shape of an ass assaults the water-carrier's wife, a grown woman. Nothing is left out of the archive.
+- Running heads and catchwords are not transcribed. Nothing waits on the owner.

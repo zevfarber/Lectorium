@@ -105,6 +105,6 @@
 | njals-saga-099 | Kári Finds a Home for Bjǫrn | chapter 152, pp. 396–399 | published |
 | njals-saga-100 | Flosi and Kári in Orkney | chapters 153–154, pp. 399–404 | published |
 | njals-saga-101 | Kári at the jarl’s Yule feast | chapters 155–156, pp. 404–408 | published |
-| njals-saga-102 |  | chapter 157 (part 1 of 2), pp. 408–414 | todo |
-| njals-saga-103 |  | chapter 157 (part 2 of 2), pp. 414–419 | todo |
+| njals-saga-102 | The Battle of Clontarf | chapter 157 (part 1 of 2), pp. 408–412 | established |
+| njals-saga-103 |  | chapter 157 (part 2 of 2), pp. 412–419 | todo |
 | njals-saga-104 |  | chapters 158–159, pp. 419–422 | todo |

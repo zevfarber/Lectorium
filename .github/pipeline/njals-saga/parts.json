@@ -1972,31 +1972,35 @@
   {
    "id": "njals-saga-102",
    "seq": 102,
-   "pages": "408–414",
-   "cite": "chapter 157 (part 1 of 2), pp. 408–414",
+   "pages": "408–412",
+   "cite": "chapter 157 (part 1 of 2), pp. 408–412",
    "words": 1097,
    "starts": "at the start of chapter 157 on p. 408",
-   "ends": "in the middle of chapter 157: at the end of the last numbered sentence that begins on p. 414 and closes a scene or speech (choose the best break near the foot of that page)",
+   "ends": "in the middle of chapter 157: at the end of sentence 26 (p. 412, line 15), after the battle",
    "chapters": [
     157
    ],
    "file": "njals-saga-102.json",
    "establish": true,
-   "status": "todo",
-   "after": "ok skyldi kominn herrinn allr til Dyflinnar í vikunni fyrir pálmdróttinsdag."
+   "status": "established",
+   "after": "ok skyldi kominn herrinn allr til Dyflinnar í vikunni fyrir pálmdróttinsdag.",
+   "name": "The Battle of Clontarf",
+   "closing": "Þar fell ok Halldórr Guðmundarson ok Erlingr af Straumey.",
+   "sha256": "ae5229be81213753a36ddc3846cfde69bfbadea157a19bffb6a696b87449b9bb"
   },
   {
    "id": "njals-saga-103",
    "seq": 103,
-   "pages": "414–419",
-   "cite": "chapter 157 (part 2 of 2), pp. 414–419",
-   "words": 1097,
-   "starts": "right after the previous part, at the next numbered sentence of chapter 157 (about p. 414)",
+   "pages": "412–419",
+   "cite": "chapter 157 (part 2 of 2), pp. 412–419",
+   "words": 1250,
+   "starts": "right after the previous part, at sentence 27 of chapter 157 (p. 412, line 16)",
    "ends": "at the end of chapter 157, just before chapter 158 on p. 419",
    "chapters": [],
    "file": "njals-saga-103.json",
    "establish": true,
-   "status": "todo"
+   "status": "todo",
+   "after": "Þar fell ok Halldórr Guðmundarson ok Erlingr af Straumey."
   },
   {
    "id": "njals-saga-104",

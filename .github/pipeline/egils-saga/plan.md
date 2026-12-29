@@ -40,7 +40,7 @@
 | egils-saga-034 | The scorn-pole | chapter 57 (part 2 of 2), pp. 185–190 | published |
 | egils-saga-035 | Skallagrímr’s silver | chapter 58, pp. 190–193 | published |
 | egils-saga-036 | Egill in York | chapter 59, pp. 193–200 | published |
-| egils-saga-037 |  | chapters 60–61, pp. 200–205 | todo |
+| egils-saga-037 | The poem before the king | chapters 60–61, pp. 200–205 | established |
 | egils-saga-038 |  | chapters 62–63, pp. 205–209 | todo |
 | egils-saga-039 |  | chapter 64 (part 1 of 2), pp. 209–213 | todo |
 | egils-saga-040 |  | chapter 64 (part 2 of 2), pp. 213–217 | todo |

@@ -759,8 +759,11 @@
    "group": "The Saga",
    "file": "egils-saga-037.json",
    "establish": true,
-   "status": "todo",
-   "after": "þeir heldu vǫrð á, nær tími mundi vera, at hitta konung."
+   "status": "established",
+   "after": "þeir heldu vǫrð á, nær tími mundi vera, at hitta konung.",
+   "name": "The poem before the king",
+   "closing": "en er á leið vetrinn fluttuz þeir suðr til Englands ok fóru á fund Egils.",
+   "sha256": "86b85f55f8ae3de1785bebc2848152e648f443c6ff1e5ac534e78b28193c2afb"
   },
   {
    "id": "egils-saga-038",
@@ -777,7 +780,8 @@
    "group": "The Saga",
    "file": "egils-saga-038.json",
    "establish": true,
-   "status": "todo"
+   "status": "todo",
+   "after": "en er á leið vetrinn fluttuz þeir suðr til Englands ok fóru á fund Egils."
   },
   {
    "id": "egils-saga-039",

@@ -348,10 +348,10 @@
 | ramayana-342 |  |  | established |
 | ramayana-343 |  |  | established |
 | ramayana-344 |  |  | established |
-| ramayana-345 |  |  | todo |
-| ramayana-346 |  |  | todo |
-| ramayana-347 |  |  | todo |
-| ramayana-348 |  |  | todo |
+| ramayana-345 |  |  | established |
+| ramayana-346 |  |  | established |
+| ramayana-347 |  |  | established |
+| ramayana-348 |  |  | established |
 | ramayana-349 |  |  | todo |
 | ramayana-350 |  |  | todo |
 | ramayana-351 |  |  | todo |

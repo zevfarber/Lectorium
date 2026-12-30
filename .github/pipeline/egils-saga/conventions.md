@@ -150,7 +150,7 @@ Egill's verses are the heart of the book. Give them time: prose order, kennings,
 | Vínheiðr, Vínuskógar | as in the Norse |
 | Áleifr, Alsteinn (in verse) | as in the Norse; note: Óláfr, Aðalsteinn |
 | Aþgils, Aþalsteinn (in verse) | as in the Norse; note: Aðils, Aðalsteinn |
-| Naðr (Egill’s sword), Vína (the river) | `l` and `i` Adder; Vína |
+| Naðr (Egill’s sword), Vína (the river) | Adder in the verse of part 029, where the name is part of the image; Naðr in prose (028, 039); Vína |
 | Þundr, Hǫþr, Ella (in verse) | as in the Norse; explained in the note |
 | Bergǫnundr, Ǫnundr | Bergǫnundr, Ǫnundr (one man) |
 | Gunnhildr, daughter of Bjǫrn hǫlðr | Gunnhildr (note: not the queen) |
@@ -192,6 +192,10 @@ Egill's verses are the heart of the book. Give them time: prose order, kennings,
 | Óslóarfjǫrðr, Raumaríki, Upplǫnd, Dofrafjall | as in the Norse nominative (notes: inner Oslo Fjord, Romerike, Dovrefjell) |
 | Þórðr á Aurland | Þórðr of Aurland |
 | Lundúnir | London |
+| Friðgeirr, Gyða; Friþgeirr (verse) | Friðgeirr, Gyða (also for the verse form) |
+| Ljótr enn bleiki | Ljótr the Pale (note: ljótr is also “ugly”) |
+| Blindheimr, Hǫð, Vǫrl | as in the Norse; explained in the note |
+| Gǫndul (in verse) | Gǫndul (note: a valkyrie) |
 
 Place names stand in the Norse nominative in `l` and `i` (Firðafylki, Gaular, Mœrr, Norðmœrr, Sunnmœrr, Raumsdalr, Naumudalr, Þrándheimr, Vík).
 
@@ -500,3 +504,11 @@ Place names stand in the Norse nominative in `l` and `i` (Firðafylki, Gaular, M
 | ná lǫgum | get law | get justice |
 | landsréttr | land's-right | justice (note: the law of the land) |
 | hugboð | mind-bidding | a feeling |
+| hólmgǫngumaðr | holm-going-man | fighter of duels |
+| hólmstefna, hólmstaðr | holm-meeting, holm-place | duel, duelling ground |
+| hólmr (for a duel) | the-holm | the duel, the place for it |
+| sundaleið | the-sounds-way | through the sounds |
+| óþokkasæll | hatred-blessed | hated by everyone |
+| fararbeini, fœriveðr | journey-help, journey-weather | help for the journey, good weather for travelling |
+| vera at ráðum með | be at counsels with | manage the property together with |
+| bóndi (of a landed man at home) | the-householder | master of the house |

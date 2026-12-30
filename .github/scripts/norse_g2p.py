@@ -48,7 +48,8 @@ LEXICON = {"hættufǫr": "ˈhɛtʊfɔr", "þorfinnssynir": "ˈθɔrfɪnsʏnɪr",
            "áfǫll": "ˈaːfɔl", "valfalle": "ˈvalfalɛ", "herfinnr": "ˈhɛrfɪnr",
            "sanngríþr": "ˈsangriːθr", "earnvarþr": "ˈjarnvarθr",
            "útanferðum": "ˈutanfɛrðʊm",
-           "allfýsiligr": "ˈalfysɪlɪgr"}
+           "allfýsiligr": "ˈalfysɪlɪgr",
+           "sæfœrt": "ˈsɛfœrt", "veðrfastir": "ˈvɛðrfastɪr", "alfeigom": "ˈalfaɪgɔm"}
 
 
 def ipa(word):

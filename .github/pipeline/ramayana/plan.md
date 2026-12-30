@@ -344,10 +344,10 @@
 | ramayana-338 |  |  | published |
 | ramayana-339 |  |  | published |
 | ramayana-340 |  |  | published |
-| ramayana-341 |  |  | todo |
-| ramayana-342 |  |  | todo |
-| ramayana-343 |  |  | todo |
-| ramayana-344 |  |  | todo |
+| ramayana-341 |  |  | established |
+| ramayana-342 |  |  | established |
+| ramayana-343 |  |  | established |
+| ramayana-344 |  |  | established |
 | ramayana-345 |  |  | todo |
 | ramayana-346 |  |  | todo |
 | ramayana-347 |  |  | todo |

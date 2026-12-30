@@ -1174,3 +1174,12 @@
 - «сможешь» (ivanko-medvedko, p. 91): a blot-like stroke over the о. Decided: not written; it could be an acute (смо́жешь).
 - «частаго. частаго» and «выметываетъ. на востро» (alyosha-popovich, pp. 288, 289): the full stops are probably commas that lost their tails. Kept in the source, corrected in emend.json.
 - «Чтъ» (ivanko-medvedko, p. 91): corrected to «Чортъ». «Чертёнокъ» is what the story leads one to expect, but «Чортъ» is the smaller change.
+
+## 2026-12-30 · elena-premudraya-b-2 (Part VII no. 41, second telling): established and published
+- «выруби опять» (p. 309): a thin tick stands over the б. Both readers took it for a speck, being over a consonant and thinner than the printed accents. A tick over the hyphen of «смотрѣть-любоваться» (p. 307) is also taken for a speck.
+- «щука-рыба» (p. 309): the hyphen is very faint; read as a hyphen by both. The comma after «къ ящику» (p. 308) is worn almost to a full stop.
+- «и тебѣ тоже готовится» (p. 308): то же, ‘the same’, or тоже, ‘too’. Decided: ‘the same is in store for you’; the note gives both. The modern line keeps «тоже» as printed.
+- «кавылъ-трава» (p. 308): the modern line keeps the teller’s кавыл; the note and the glossary give the standard ковыль.
+- «за третіи облака̀» (p. 308): that the clouds are reckoned in layers is an inference, and the note says “seems”.
+- The glossary entries of «куда» («куда тебѣ!») and «а» (‘aha!’) are full; the note of unit 2 covers the first.
+- sivko-burko-1, -2 and kosoruchka-1, -2 are still passed over (entry of 2026-12-26; Zev was notified on 2026-12-28).

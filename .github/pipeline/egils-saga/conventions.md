@@ -199,6 +199,13 @@ Egill's verses are the heart of the book. Give them time: prose order, kennings,
 | Bǫðvarr, Gunnarr, Þorgerðr, Bera, Þorsteinn (Egill's children) | as in the Norse (note: this Þorsteinn is not Þorsteinn Þóruson of the Vík) |
 | Játmundr | Játmundr (note: Edmund, Aðalsteinn's brother) |
 | Haraldr Eiríksson | Haraldr Eiríksson (note: son of Eiríkr Blood-Axe, Arinbjǫrn's foster-son) |
+| Haraldr gráfeldr | Haraldr Grey-Cloak (= Haraldr Eiríksson) |
+| Óláfr trételgja, Hálfdan hvítbeinn | Óláfr Tree-Hewer, Hálfdan White-Leg |
+| Arnviðr (jarl) | Arnviðr (note: not the king of Sunnmœrr) |
+| Vermaland, Eiðaskógr | as in the Norse nominative (notes: Värmland, Eidskog) |
+| Limafjǫrðr, Háls | as in the Norse nominative (note: the Limfjord and its eastern mouth) |
+| Frísir | the Frísir (note: Frisians) |
+| Svíaveldi | `l` Svíaveldi; `i` Sweden |
 
 Place names stand in the Norse nominative in `l` and `i` (Firðafylki, Gaular, Mœrr, Norðmœrr, Sunnmœrr, Raumsdalr, Naumudalr, Þrándheimr, Vík).
 
@@ -547,3 +554,18 @@ Place names stand in the Norse nominative in `l` and `i` (Firðafylki, Gaular, M
 | ørendislok | errand's-ends | how the errand ended |
 | lǫgræningr | law-robbed-man | robbed of one's lawful right |
 | einteiti | altogether-cheerful | in the best of spirits |
+| húskarlar (as a ship's crew) | house-men | men of his household |
+| skipakostr | ship-supply | (well) supplied with ships |
+| varnaðr | wares | goods |
+| útfiri | tidal-flats | flats that reach far out at low water |
+| strandhǫgg (the plunder itself) | strand-hewing | stolen cattle |
+| landsgæzla | land-guard | guarding the land |
+| skattlǫnd | tribute-lands | tributary lands |
+| langfeðgatal | forefathers'-count | descent in the male line |
+| stígamenn | path-men | robbers |
+| gera til e-s | do to | deal harshly with |
+| afarkostir | hard-terms | hard terms |
+| allra landa maðr | all lands' man | at home in every country |
+| forsending | death-errand | deadly errand |
+| órífligr | unrewarding | unrewarding |
+| farargreiði | journey-provision | provision for the journey |

@@ -839,8 +839,11 @@
    "group": "The Saga",
    "file": "egils-saga-041.json",
    "establish": true,
-   "status": "todo",
-   "after": "dvalðiz Egill þar lengi um várit með Þórði."
+   "status": "established",
+   "after": "dvalðiz Egill þar lengi um várit með Þórði.",
+   "name": "Atli and the inheritance",
+   "closing": "Þorgerðr var elzt barna Egils, Bera þar næst.",
+   "sha256": "89ea37a69f60459e5219ac479fb419e16092398ee4cf9457b2bce9338538fbc4"
   },
   {
    "id": "egils-saga-042",
@@ -857,7 +860,8 @@
    "group": "The Saga",
    "file": "egils-saga-042.json",
    "establish": true,
-   "status": "todo"
+   "status": "todo",
+   "after": "Þorgerðr var elzt barna Egils, Bera þar næst."
   },
   {
    "id": "egils-saga-043",

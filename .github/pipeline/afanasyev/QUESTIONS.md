@@ -1119,3 +1119,11 @@
 - «змѣиной матери» (footnote, p. 32) is given as “the serpent mother”; “the serpents’ mother” is as possible.
 - The glossary entry of «за̀» is still full; the note of unit 7 covers «за̀ полночь».
 - sivko-burko-1, -2 and kosoruchka-1, -2 are still passed over (entry of 2026-12-26; Zev was notified on 2026-12-28).
+
+## 2026-12-30 · ivan-bykovich-4 (Part VII no. 3): established and published
+- «другой старичокъ; «здравствуй» (p. 35) has a clear semicolon where the other old men have a colon; kept as printed. «Тоже сдѣлалъ» (p. 34) is kept, and is то же in the modern spelling.
+- «возмется»: the shared override gives возмётся, without the soft sign of today’s возьмётся. Corrected for this part only (`mtHere`); the shared entry, also used by volshebnoe-koltso-5, was left. It should probably be changed there too, with a rebuild of that part.
+- Sons and sons-in-law: the witch calls the three monsters her sons-in-law (p. 33), her husband calls them his sons (p. 34). The note says that nothing is said to explain it; check this against part 5.
+- «лихая тѐ побери» (p. 36): the noun understood (an illness, a fever) is an inference, and the note says so.
+- Stress given from general knowledge, not looked up: воро́бушек.
+- sivko-burko-1, -2 and kosoruchka-1, -2 are still passed over (entry of 2026-12-26; Zev was notified on 2026-12-28).

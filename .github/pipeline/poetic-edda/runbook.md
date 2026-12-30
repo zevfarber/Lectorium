@@ -25,6 +25,9 @@ The build sets `p`, `v`, `ln`, titles, group and source, and adds the work's bac
 words of the verse; `say` for numerals; compounds in f- for `norse_g2p.py`. The second pass reads the idiomatic English alone and rebuilds anything that
 sounds remembered from a published translation.
 
+**Parts 31–67 (added 2026-12-30).** With the first of them, replace the "The Poetic Edda" intro in `../../../works.json` by the one in `work.json`: the published one describes only Völuspá and the Sigurðr poems.
+The editions.html line is already there.
+
 Build: `R3 build poetic-edda <id>`, then `validate`, then `publish`. After the last part, `R3 done poetic-edda`.
 
 The first published part also adds this line to `editions.html`, in its place among the "Editions in print":

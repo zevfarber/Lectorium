@@ -1,12 +1,18 @@
-# The Poetic Edda (Völuspá and the Sigurðr poems) — conventions
+# The Poetic Edda — conventions
 
 Read `../run3/norse-conventions.md` first; this file adds what is particular to this work. The Hávamál (`../havamal/`, `havamal-*.json`) was read from the same book on the same day under the same rules:
 its published parts are the model.
 
 ## The edition
-F. Detter and R. Heinzel, *Sæmundar Edda mit einem Anhang*, vol. 1: Text (Leipzig: Georg Wigand, 1903). Scan: `source/raw/saemundareddamit01dettuoft.pdf` (the first 188 PDF pages of the archive.org file, cut 2026-12-23); PDF page =
+F. Detter and R. Heinzel, *Sæmundar Edda mit einem Anhang*, vol. 1: Text (Leipzig: Georg Wigand, 1903). Scan: `source/raw/saemundareddamit01dettuoft.pdf` (the first 219 PDF pages of the archive.org file); PDF page =
 printed page + 22. It keeps closely to the Codex Regius, order of stanzas included. Berichtigungen: PDF pages 20–21. Volume 2 is their commentary (archive.org, same item): a public-domain meaning aid. Record: `../text-sources.json`.
-In: Völuspá (pp. 1–9) and the poems from Frá dauða Sinfjǫtla to Hamðismál (pp. 95–164). The other poems of the collection can be added later.
+In: Völuspá (pp. 1–9) and the poems from Frá dauða Sinfjǫtla to Hamðismál (pp. 95–164), parts 01–30; and, since 2026-12-30, the rest (parts 31–67): the gods' poems and Vǫlundarkviða (pp. 24–74), the Helgi poems (pp. 74–95),
+and six poems from the book's appendix (Anhang, pp. 167–191), which are not in the Codex Regius. The Hávamál is its own work; the loose fragments on pp. 192–197 are left out.
+- **The appendix poems** come from other copies: Baldrs draumar from the manuscript A; Rígsþula from W; Grottasǫngr from the Prose Edda; Hyndlulióð from Flateyjarbók; Grógaldr and Fiǫlsvinnsmál only from late paper
+  copies, and their age is disputed. The `about` of each says so in one sentence, and does not call them part of the Codex Regius (the shared source line speaks of the collection's main manuscript).
+- **Grottasǫngr** and its prose may also stand in our Prose Edda (`prose-edda-*.json`): compare it first, so that the two agree in English where the Norse is the same.
+- Titles as in the parts' "title" fields; the print's own (“Þórr dró Miþgarzorm”, “Frá Uǫlundi”, “Frá Uǫlsungom”) are named in the note to the first unit.
+- Lokasenna, Hárbarðslióð and Skírnir's curse are coarse on purpose. Translate what is there.
 
 ## From the print to the text (as for the Hávamál)
 The readers copy the print exactly (u, þ, ǽ). The established text then changes three things and nothing else:

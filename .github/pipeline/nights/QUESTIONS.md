@@ -7745,3 +7745,10 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Misprints and odd forms kept as printed: P2082L21 بسب (بسبب); P2084L15 هده (هذه); P2084L18 يصيج (يصيح) and وطبْقَ; P2085L02 خسن (حسن; the dot is faint); P2085L17 and P2088L18 جري (جرى); P2088L13 غايه (غاية); P2089L10 ضار (صار).
 - The tale of ʿAlī al-Zaybaq ends at P2088L23, inside Night 719. The next tale, of King al-Sayf al-Aʿẓam Shāh, begins at P2089L01.
 - Running heads and catchwords are not transcribed. Nothing waits on the owner.
+
+## Night 717 (P2080L09–P2083L17, published 2026-12-30, unattended)
+- Drafted by the run itself in one slice of 77 lines, not by several helpers. Reviewed once by a helper, who read the Arabic before the draft; all its points were applied. The page images were not looked at.
+- Misprints corrected (emend.json, 6 entries), all judged certain: P2080L21 لها (له), P2081L10 ابرجل (برجل), P2081L16 قاخذه (فاخذه), P2081L20 اليهوذي (اليهودي), P2081L21 فحكي (فحكى), P2082L21 بسب (بسبب).
+- Not certain, and said so in the notes: P2080L13 وصار, kept as printed (وسار may be meant); P2081L03 وتسلم, read tuslim, 'become a Muslim'; P2081L09 المنقد, 'money-tray', a guess, as in Night 716.
+- P2083L10, the sorcerer wants his slave-girl in his bed and she refuses: one plain sentence, translated. Nothing falls under §0a. No advisory.
+- Nothing waits on the owner.

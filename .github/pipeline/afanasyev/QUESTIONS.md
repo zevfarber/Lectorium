@@ -1157,3 +1157,12 @@
 - Stress given from general knowledge, not looked up: напоследя́х, опустя́.
 - The glossary entry of «куда» has no room for its use with a dative («куда имъ старухамъ!»); the note of unit 12 covers it.
 - sivko-burko-1, -2 and kosoruchka-1, -2 are still passed over (entry of 2026-12-26; Zev was notified on 2026-12-28).
+
+## 2026-12-30 · elena-premudraya-b-1 (Part VII no. 41, second telling): established and published
+- «сколько лѣтъ» (p. 305): a thin stroke stands high over the first о. Taken for a speck, being thinner and higher than the printed accents; «ско̀лько» is possible. A tick on the а of the first «шестиглавой» and a dot over the first «можетъ» are also taken for specks.
+- «поздняго» (p. 304): the я is a blot; е is possible. Both readers read я.
+- «какъ п.......» (p. 305): a coarse verb cut by the editor to its first letter. Decided: cut in the English in the same way (‘f......’), as in ivan-tsarevich-i-elena-prekrasnaya-2, and named plainly in the note.
+- «золотая рота»: the tale does not say what it is; the note and the glossary give ‘picked guard’ as an inference.
+- серебреной and серебренымъ are read with я (серебряной, серебряным) in this part only. tri-tsarstva-v1 and zhar-ptitsa-i-vasilisa-tsarevna-a are published with серебреной; Zev may want them brought into line.
+- The glossary entries of «какъ», «то» («какъ то» ‘one day’) and «будетъ» (with a dative and an infinitive) are full; the notes of units 6 and 55 cover these uses.
+- sivko-burko-1, -2 and kosoruchka-1, -2 are still passed over (entry of 2026-12-26; Zev was notified on 2026-12-28).

@@ -7761,3 +7761,13 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Kept as printed, explained in the notes: P2084L18 وطبْقَ (the print marks the b without a vowel) and P2085L06 احمدا للقيط (wrong word division).
 - Qamar kills her father and throws down his head: told in a few plain words, translated in full. Nothing falls under §0a. No advisory.
 - Nothing waits on the owner.
+
+## PDF 2112–2119 (pp. 2090–2097, vol. 3 pp. 481–488, archived 2026-12-30, unattended)
+- **Two readings, one helper per page for each, neither seeing the other.** A program found 11 differences in the words, 7 of them in the verse of p. 2091. A third helper settled them, checked the doubtful places and read all eight pages again. Only our own scan was used.
+- Before the comparison a program removed the small stroke inside the bowl of a final ى from both readings, and wrote the high hamza after a dotted ي as شيء, as in the earlier archives.
+- **Corrections to agreed text:** P2090L06 على (medium; a spur and a fleck below, not two dots); P2097L18 واعطاها (a broken alif, no hamza); P2097L19 على. The run looked at the crops of L06 and L19 too and agrees.
+- **One verdict not followed:** P2093L16 سادتي. The helper wanted it divided (ساد تي) for its gap; both readers closed it, and gaps as wide inside other words of these pages are closed (كلامها P2095L02, وتأملت P2094L19). P2090L09 رجا له and ابطا له (رجاله, ابطاله are meant) stay divided, as both readers had them. The two treatments are not quite alike.
+- **Medium:** P2091L08 وَالسِّمَاكَ اِذَا (set السما كاذابدا, divided by sense); P2091L18 تَحْتَرقُ; P2091L21 غَرَامًا (damaged م) and فى اِلنَّاس (the kasra stands under the alif); P2093L02 التدبير افعل (the gap falls after the alif, divided by sense); P2097L12 يَاَ حيٰوةَ (both fathas stand over يا).
+- Misprints and odd forms kept as printed: P2092L01 كَانْ; P2092L10 وَاَِنْ (fatha and kasra); P2091L19 الْغرَامِ; P2091L20 مُنَيتِيْ; P2093L13 شها (سها); P2094L20 هده twice (هذه); P2095L21 شي; P2097L12 اَذَا بَهُ (اَذَابَهُ); P2097L13 حَيرَاَنٌ.
+- P2093L11–L12, two phrases from the Qurʾān, are printed with vowel marks inside the prose; kept.
+- Running heads (two lines on p. 2090) and catchwords are not transcribed. Nothing waits on the owner.

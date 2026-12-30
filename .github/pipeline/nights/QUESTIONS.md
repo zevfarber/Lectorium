@@ -7792,3 +7792,12 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - The unreviewed draft was also saved to the branch claude/zen-hopper-xzky2x while the review ran; main has the final text.
 - Nothing falls under §0a. No advisory.
 - Nothing waits on the owner.
+
+## Night 721 (P2092L17–P2097L03, published 2026-12-30, unattended)
+- Drafted by the run itself in one slice of 99 lines, not by several helpers. Reviewed once by a helper, who read the Arabic before the draft; nine of its eleven points were applied. The page images were not looked at.
+- Two optional points not taken: P2096L22 وجعته stays wajaʿathu (wajiʿathu is the commoner form; Night 43 also has the a), and P2094L12 عليه is taken as 'about him', not 'into it' (the market).
+- Misprints corrected (emend.json, 4 entries), all judged certain: P2093L13 شها (سها), P2094L20 هده twice (هذه), P2096L07 تعطي (تعطى).
+- Doubtful, kept as printed and explained in the notes: P2093L02 شدد الله رأيك (the set phrase is سدد); P2096L06 فاسل عن مالا يستطاع, read fa-uslu ʿan, 'give up what cannot be done'. The proverb is better known as 'ask for what can be done', so the print may be confused; that remark is from general knowledge and was not looked up.
+- The phrases from the Qurʾān at P2093L11–L12 keep their printed vowels. The references in the notes (77:20, 32:8, 23:14, 12:31, 87:2) are from memory, by the run and the reviewer alike.
+- Nothing falls under §0a. No advisory.
+- Nothing waits on the owner.

@@ -35,6 +35,8 @@ WORD_CLASS = (
     # Hebrew: letters, vowel points and accents (part of the word), geresh/gershayim (abbreviations);
     # not maqaf U+05BE, paseq U+05C0, sof pasuq U+05C3. Mirrors reader.html (2026-10-08).
     '\u0591-\u05BD\u05BF\u05C1\u05C2\u05C4\u05C5\u05C7\u05D0-\u05EA\u05F0-\u05F4'
+    # Syriac: letters and points; not the stops U+0700-070D. Mirrors reader.html (2026-12-30).
+    '\u0710-\u074F'
     # Phoenician letters U+10900-1091B (reader.html matches them as surrogate pairs); not the divider U+1091F.
     '\U00010900-\U0001091B'
     # Avestan letters U+10B00-10B35, as in reader.html; not the stops U+10B39-10B3F.

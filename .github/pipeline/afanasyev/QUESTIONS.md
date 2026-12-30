@@ -1199,3 +1199,8 @@
 
 ## 2026-12-30 · koshchey-bezsmertnoy-v7-3 (Part VII no. 6): established
 - «гдѣ мнѣ Иванъ-царевича вида̀ть?» (p. 80) is kept as printed. A misprint for «Ивана-царевича» (so twice on p. 81) is possible, but the undeclined first half may be the teller’s, as in tsar-medved-1. The note should say so.
+
+## 2026-12-30 · koshchey-bezsmertnoy-v7-1 (Part VII no. 6): published
+- «(в)стрѣтилъ» (23) leaves a stray “(” before встретил in `say` and `tr`, as «(и)спортилъ» did in volshebnoe-koltso. The build and the checks were not changed.
+- «тя̀ (тебя)» (43): the bracket is the print's own explanation; both words stand in the modern line, so the voice would say both. To be settled before voicing.
+- Stresses not confirmed: поконецъ, недержалый, расфукаться; also срядиться in the sense ‘get ready’ was not seen in Dahl. That the horse's shoves (43) give strength is a guess, and the note says “seem”.

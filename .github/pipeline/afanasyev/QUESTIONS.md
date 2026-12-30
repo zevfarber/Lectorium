@@ -1137,3 +1137,14 @@
 - Stress not marked in the print and not looked up: старички-молодцы́.
 - The glossary entries of «что̀» («не то что̀», ‘not merely’) and «за» (‘at a distance of’) are full; the notes of units 9 and 14 cover these uses.
 - sivko-burko-1, -2 and kosoruchka-1, -2 are still passed over (entry of 2026-12-26; Zev was notified on 2026-12-28).
+
+## 2026-12-30 · elena-premudraya-a-1 (Part VII no. 41): established and published
+- «тридевять» (p. 300): a broken upright mark stands over the second е. Both readers took it for a speck, as the line is full of them; an acute («триде́вять») is possible.
+- «видимо невидимо» (p. 300) has a space and no hyphen; «ждетъ-не дождется» has a hyphen in the first gap only. Kept as printed.
+- «въ догонку», «по срединѣ» are one word today; the modern line keeps two, and the notes say so.
+- Stress given from general knowledge, not looked up: попра́вный, сморо́динов.
+- From general knowledge, not looked up: the end of running the gauntlet in 1863, and three pounds of bread as the soldier’s daily ration (notes of units 10 and 15).
+- The published glossary entry of «строй» is tied to one passage (“here the one who first weeps, sense unclear”), against the rule that entries are general. It was broadened, the old words left; to be tidied.
+- The glossary entries of «какъ» (‘that, since’, of time), «то» and «свѣту» (‘about the world’) are full; the notes of units 4 and 28 cover the uses that matter.
+- The division of the second telling into three parts is provisional; whoever establishes it may move the breaks.
+- sivko-burko-1, -2 and kosoruchka-1, -2 are still passed over (entry of 2026-12-26; Zev was notified on 2026-12-28).

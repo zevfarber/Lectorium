@@ -587,17 +587,33 @@
   },
   "The Videvdad (Vendidad)": {
    "folder": "videvdad",
-   "edition": "F. Spiegel, Avesta, die heiligen Schriften der Parsen, vol. I: Der Vendidad (Leipzig and Vienna)",
-   "editionYear": 1853,
+   "edition": "K. F. Geldner, Avesta, the Sacred Books of the Parsis, III: Vendîdâd (Stuttgart: W. Kohlhammer); chapter 17: F. Spiegel, Avesta, die heiligen Schriften der Parsen, vol. I: Der Vendidad (Leipzig and Vienna, 1853)",
+   "editionYear": 1896,
    "file": {
     "kind": "scan",
-    "name": "Internet Archive",
-    "url": "https://archive.org/details/avestadieheilige01spie",
+    "name": "Digital Library of India copy (Salar Jung Museum, Hyderabad), Internet Archive",
+    "url": "https://archive.org/details/in.ernet.dli.2015.217560",
     "licence": "PD",
-    "terms": "Scan of the public-domain 1853 book; the item page attaches no terms that limit use."
+    "terms": "Scan of the public-domain 1896 book; the item page attaches no terms that limit use. All pages except 40-41, 48-49, 64-65, 122-123."
    },
-   "checked": "2026-12-25",
-   "witnesses": "K. F. Geldner, Avesta (Stuttgart, 1886-96), page images https://archive.org/details/dli.ministry.10011: compared by eye, section numbers"
+   "checked": "2026-12-30",
+   "witnesses": "Chapter 17 was compared by eye with Geldner, page images https://archive.org/details/dli.ministry.10011",
+   "moreFiles": [
+    {
+     "kind": "scan",
+     "name": "Copy of Bochum University Library, Internet Archive",
+     "url": "https://archive.org/details/avestasacredbook03geld_269",
+     "licence": "PD",
+     "terms": "Photographs of the same public-domain book, used for the eight pages missing above; neither the item page nor the title pages looked at carry terms that limit use."
+    },
+    {
+     "kind": "scan",
+     "name": "Princeton Theological Seminary copy, Internet Archive (chapter 17 only)",
+     "url": "https://archive.org/details/avestadieheilige01spie",
+     "licence": "PD",
+     "terms": "Scan of the public-domain 1853 book; the item page attaches no terms that limit use."
+    }
+   ]
   },
   "The Main Prayer of the Yazidis": {
    "folder": "yazidi-prayer",

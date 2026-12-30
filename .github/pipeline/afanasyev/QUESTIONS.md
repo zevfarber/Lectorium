@@ -1196,3 +1196,6 @@
 ## 2026-12-30 · alyosha-popovich (Part VI no. 59): published
 - облатынить and навороть are not in Dahl: read as ‘bring under the Latin yoke’ and ‘collar’, by their make. «какова пора — я съ имъ побратаюсь» and «не замѣна моя, все измѣна» are also guesses. All are marked so in the notes; a dictionary of regional Russian (SRNG) could not be reached.
 - Stresses still uncertain in the glossary: Паранов, Змеевич, особицу, полудновать, облатынить, проглотнуть, кадцы, крыльица. To be settled before voicing.
+
+## 2026-12-30 · koshchey-bezsmertnoy-v7-3 (Part VII no. 6): established
+- «гдѣ мнѣ Иванъ-царевича вида̀ть?» (p. 80) is kept as printed. A misprint for «Ивана-царевича» (so twice on p. 81) is possible, but the undeclined first half may be the teller’s, as in tsar-medved-1. The note should say so.

@@ -1204,3 +1204,7 @@
 - «(в)стрѣтилъ» (23) leaves a stray “(” before встретил in `say` and `tr`, as «(и)спортилъ» did in volshebnoe-koltso. The build and the checks were not changed.
 - «тя̀ (тебя)» (43): the bracket is the print's own explanation; both words stand in the modern line, so the voice would say both. To be settled before voicing.
 - Stresses not confirmed: поконецъ, недержалый, расфукаться; also срядиться in the sense ‘get ready’ was not seen in Dahl. That the horse's shoves (43) give strength is a guess, and the note says “seem”.
+
+## 2026-12-30 · koshchey-bezsmertnoy-v7-2 (Part VII no. 6): published
+- «зобенка» (45, 62, 76) as a taunt is a guess (‘bumpkin’, from Dahl's ‘basket’); its stress is not confirmed. The origin and stress of «Моголь-птица» are uncertain; the name is left as it stands.
+- сбудить, скричать, сосвистать and вязучій were not found in a dictionary; read by their make. The sense ‘hurtful’ of «бѣдно» rests on Afanasyev's own footnote.

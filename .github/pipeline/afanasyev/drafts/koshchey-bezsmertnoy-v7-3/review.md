@@ -28,7 +28,7 @@ Not confirmed
 Before publishing: run post.py <tree> again after -1 and -2 (they were still being changed); do NOT run mk.py. units.json and data.py agree.
 
 ## Publishing (a third helper, neither drafter nor reviewer)
-30 Dec 2026, 22:20-22:27 UTC. The statements above ("not claimed, not published", "before publishing") describe the state at the end of the scratch review.
+30 Dec 2026, 22:20-22:22 UTC. The statements above ("not claimed, not published", "before publishing") describe the state at the end of the scratch review.
 - The glossary additions were made again on main with -1 and -2 published: 61 new keys, 7 broadened, 4 overrides, the same figures as in the scratch run. Two words (начала̀, девятисуточной) were already in the glossary with the same sense and stay as they were.
 - The idiomatic English and the notes of all 80 units were read through once beside the Russian, for plain errors: none found, nothing changed. This was not a third review pass: the page images were not opened, and the literal line and the new glosses were not read again; the 7 broadened entries were looked at.
 - Build done; validator: "PASS koshchey-bezsmertnoy-v7-3: 80 units, 950 words", no WARN.

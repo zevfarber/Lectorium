@@ -33,7 +33,7 @@ Scratch tree of origin/main 1e2a8681d8, footnote line changed as above, this par
 - Not confirmed: the stress of поконецъ, недержалый, расфукаться, and срядиться ‘get ready’ in Dahl (the articles opened did not show it). The purpose of the horse’s shoves (43) is a guess, and the note says "seem".
 
 ## Publishing (a third helper, neither drafter nor reviewer)
-30 Dec 2026, 22:20-22:23 UTC. The statements above ("not claimed, not published", "to do when publishing") describe the state at the end of the scratch review.
+30 Dec 2026, 22:20-22:22 UTC. The statements above ("not claimed, not published", "to do when publishing") describe the state at the end of the scratch review.
 - Done as asked above: the headword of @footnote 1 in the source file is now «КОЩЕЙ БЕЗСМЕРТНОЙ». The note's own words and the tale's text are unchanged; source_sha computed afterwards is a99e753b…, the value in parts.json, which was not changed.
 - The glossary additions were made again on the main of the hour (49 new keys, 3 broadened, 5 overrides).
 - The idiomatic English and the notes of all 87 units were read through once beside the Russian, for plain errors: none found, nothing changed. This was not a third review pass: the page images were not opened, the literal line was looked at in units 1-65 only, and the glosses were not read again.

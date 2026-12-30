@@ -27,7 +27,7 @@ The glossary entries already in the shared file were read once, against their us
 **Build and validator** in a scratch copy of origin/main 1e2a8681d8, with the glossary and overrides of -1 as they lay at 22:15 (the unreviewed pre-draft) under it: PASS, 89 units, 998 words, no warnings; 62 new forms, 7 broadenings, 3 overrides. post.py must be run again after -1 is published.
 
 ## Publishing (a third helper, neither drafter nor reviewer)
-30 Dec 2026, 22:20-22:25 UTC. The statements above ("not claimed, not published") describe the state at the end of the scratch review.
+30 Dec 2026, 22:20-22:22 UTC. The statements above ("not claimed, not published") describe the state at the end of the scratch review.
 - The glossary additions were made again on main with -1 published: 62 new keys, 7 broadened, 3 overrides, the same figures as in the scratch run.
 - The idiomatic English and the notes of all 89 units were read through once beside the Russian, for plain errors: none found, nothing changed. This was not a third review pass: the page images were not opened, and the literal line and the new glosses were not read again; the 7 broadened entries were looked at.
 - Build done; validator: "PASS koshchey-bezsmertnoy-v7-2: 89 units, 998 words", no WARN.

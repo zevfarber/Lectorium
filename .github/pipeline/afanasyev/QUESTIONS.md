@@ -1208,3 +1208,10 @@
 ## 2026-12-30 · koshchey-bezsmertnoy-v7-2 (Part VII no. 6): published
 - «зобенка» (45, 62, 76) as a taunt is a guess (‘bumpkin’, from Dahl's ‘basket’); its stress is not confirmed. The origin and stress of «Моголь-птица» are uncertain; the name is left as it stands.
 - сбудить, скричать, сосвистать and вязучій were not found in a dictionary; read by their make. The sense ‘hurtful’ of «бѣдно» rests on Afanasyev's own footnote.
+
+## 2026-12-30 · koshchey-bezsmertnoy-v7-3 (Part VII no. 6): published
+- «(в)стрѣчай» (72) leaves a stray “(” before встречай in `say` and `tr`, as in part 1. The build and the checks were not changed.
+- «потребить (истребить)» (6): the bracket is the print's own explanation; both words stand in the modern line, so the voice would say both. To be settled before voicing.
+- «Иванъ-царевича вида̀ть» (16) is kept as printed, and the note says so (entry above).
+- «по сихъ поръ звѣри съѣли» (17, 26, 35): ‘by now’ is a reading from the context.
+- Stresses not confirmed: грязяхъ (both given), щаны, тыну, воронко, отсыпалъ, коска/костка in the oblique cases, вязучихъ, прокормъ, девятисуточной.

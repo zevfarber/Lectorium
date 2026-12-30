@@ -7,7 +7,7 @@ Two blind readings (r1 from ksu.q2920, the edition of record, then looked over b
 ## As printed
 - 17 बभूवुरगमाः: plain (enlarged); footnote 3 explains अगमाः as "not to be approached". निर्धुताः, beside निर्धूत- in 15 and 18.
 - 24 नत्यूह-, 36 सवितर्दीकाः (footnote 5: सवेदिकाः): plain (enlarged).
-- 32 पद्मिन्यो ... -युताः: nominative forms as object of ददर्श, as in 343.13–22.
+- 32 पद्मिन्यो ... ददर्श: a nominative form as object, as in 343.13. (Corrected 30 December: this line first named -युताः too, and 343.13–22. The feminine plural in -आः can be a regular accusative.)
 - 46 सार्येह: footnote 7 divides सा आर्या. 49 संध्या- and सन्ध्या- in one śloka; the mark over the first is the footnote figure 8 (enlarged).
 - 52 मत्त्वा, with त्त्व, for the usual मत्वा (enlarged). 16 हनूमता, elsewhere हनु-.
 

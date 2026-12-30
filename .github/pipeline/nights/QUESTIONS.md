@@ -7727,3 +7727,11 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - P2076L23 خطبنا هالعلي is kept with the print's word division, explained in the note.
 - Zurayq's small son is drugged and hidden, and a cooked lamb is shown as his body; he is given back unharmed. Nothing falls under §0a. No advisory.
 - Nothing waits on the owner.
+
+## Night 716 (P2077L06–P2080L08, published 2026-12-30, unattended)
+- Drafted by the run itself in one slice of 71 lines, not by several helpers. Reviewed once by a helper, who read the Arabic before the draft; all its points were applied. The page images were not looked at.
+- Misprint corrected (emend.json, 1 entry), judged certain: P2079L18 واخد (واخذ).
+- Not certain, and said so in the notes: P2077L21 مناقد and P2079L12 المنقد, usually 'brazier', taken as a tray for coin because money is poured into it (it comes again in Night 717); P2079L09 خشخانة, 'closet', a guess (in Night 23 it seemed to be an alcove); P2078L21 and P2079L03 وتسلم, read tuslim, 'become a Muslim' (Night 717 supports it); P2077L11, who warns ʿAlī is not said; P2079L21 عليقه, 'his fodder'.
+- The magician's عزم is pointed ʿazama (verb I), as in Nights 613, 615 and 671.
+- P2079L21–P2080L04, ʿAlī in the shape of an ass and the water-carrier's wife, is translated in full: a grown woman, a few comic lines. Nothing falls under §0a. No advisory.
+- Nothing waits on the owner.

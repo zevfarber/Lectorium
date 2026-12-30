@@ -28,3 +28,5 @@ The second copies (q2918, q2921) were not opened by this reviewer; 'both copies 
 
 ## Publishing (a third helper, 21:45 UTC)
 The publisher read l, i and n of all units and the new glossary entries once beside the text of the packet, not against the page images, and changed nothing in them. The packet was run again on main as published to 343: 158 new forms, all in the glossary and no others; 6 broadenings, none of them already there. Build on main: 45 units. Validate: PASS (21:45 UTC).
+
+Correction after publishing (21:47 UTC): the addition 'also acc. pl. f.' to शूलमुद्गरहस्ताश्च had landed on its last member, 'and'; it now stands with 'hand'. Built again: 45 units, PASS.

@@ -6,7 +6,7 @@ Two blind readings (r1 from ksu.q2920, the edition of record; r2 from the second
 
 ## As printed
 - 7 -स्तथाप्रकाशो in one word. 21 मनोभिरामान् without avagraha.
-- 13 and 17–22: feminine plurals in nominative form beside ददर्श; footnote 14 on n0024 says that the nominative stands for the accusative throughout.
+- 13: participles in -न्त्यः, nominative in form, beside ददर्श; footnote 14 on n0024 says that the nominative stands for the accusative throughout. (Corrected the same day: this line first named 17–22 too. The feminine plurals in -आः there are regular accusatives.)
 - 5: the footnote figure 4 stands over उच्चशृङ्गः, though its gloss परिपूर्णकलः fits परिपूर्णशृङ्गः.
 
 ## Doubtful places, settled on enlarged crops

@@ -7780,3 +7780,15 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Not certain, and said so in the note: P2088L07 ومسموحا, taken as an extra allowance. Kept as printed: P2089L04 والاطبأ and P2089L09 وانتشى (for وانتشأ), both explained in the notes.
 - Nothing falls under §0a. No advisory.
 - Nothing waits on the owner.
+
+## Night 720 (P2090L04–P2092L16, published 2026-12-30, unattended)
+- Drafted by the run itself in one slice of 55 lines, not by several helpers. Reviewed once by a helper, who read the Arabic before the draft; all its points were applied.
+- Misprint corrected (emend.json, 1 entry), judged certain: P2090L08 اقوي (اقوى).
+- P2091L13 فرّش: the print sets the shadda over the r. The text has it on the sh (fa-rashsha, 'and he sprinkled'), and the note gives the print's form. The letters are the same, so it has no emend entry.
+- Odd vowels in the verse are kept as printed and explained in the notes: مُنَيتِيْ, فى اِلنَّاس, كَانْ, وَاَِنْ, وَتَنْهَلُ, الْجَفَنِ, يَنْدَفَقُ, وَتَكْمُدُ.
+- The story now carries the new tale's title, shortened from the running title: حكاية ازد شير وحيوة النفوس.
+- Not certain: P2091L21 ان لم يطق, taken as 'though none could bear it'; the note says the wording is loose.
+- Two older glossary entries were wrong in themselves and were rewritten: وجدت (the w is the root's own, not 'and') and اموال (no 'and' in it).
+- The unreviewed draft was also saved to the branch claude/zen-hopper-xzky2x while the review ran; main has the final text.
+- Nothing falls under §0a. No advisory.
+- Nothing waits on the owner.

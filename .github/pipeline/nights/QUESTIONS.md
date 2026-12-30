@@ -7810,3 +7810,13 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - **Medium among the differences:** P2098L17 انه; P2100L04 فِكَرٍ; P2100L06 فِىْ الْاَقَوْالِ; P2105L16 شاء (the last letter looks like a small ه, but it is the same type as in حياء, P2104L16); P2105L17 يُجِبْرُنيْ. P2103L15 ويصلبهم: the ل is damaged.
 - Misprints and odd forms kept as printed: P2100L08 اَدُوْبًا (perhaps اديبا); P2100L10 لَاُصْلِبَنَّكَ; P2100L14 الثالثه (الثالثة); P2101L13 طوي (طوى); P2101L15, P2103L04 (twice) and P2104L15 علي (على); P2102L09 اَنَّهُ (اِنَّهُ); P2102L14 شي; P2105L16 كتايا (كتابا); P2105L20 لَاَنِّيْ (لِاَنِّيْ).
 - Running heads and catchwords are not transcribed. Nothing waits on the owner.
+
+## Night 722 (P2097L04–P2100L13, published 2026-12-30, unattended)
+- Drafted by the run itself in one slice of 77 lines, not by several helpers. Reviewed once by a helper, who read the Arabic before the draft; all eight of its points were applied. The page images were not opened again.
+- Misprints corrected (emend.json, 2 entries), both in pointed verse: P2100L05 المني (المنى) and P2100L08 ادوبا (اديبا). The second is pointed adūban in the print; the transcribing run had written "perhaps". The run and the reviewer both judge it certain, because adūb is no word they know and labīban follows.
+- Kept as printed and explained in the notes: P2097L12 الْهَجْرَانُ (hijrān); P2097L13 حَيرَاَنٌ and P2100L04 فِكَرٍ, each with an -n against the rhyme; P2100L06 اُقْصُرْ (aqṣir); P2100L10 لَاُصْلِبَنَّكَ (aṣlubannaka).
+- Two readings: P2099L17 وهو حائر is taken of the wind, with the other sense in the note; P2099L05 وامثل به is translated 'mutilate'.
+- ياد ايتي (three times) and the words the print runs together keep the print's spacing.
+- The Qurʾān reference in the notes (11:72) and the explanations of farāʾiṣ, qarqaf and the Ḥaṭīm are from general knowledge and were not looked up.
+- Nothing falls under §0a. No advisory.
+- Nothing waits on the owner.

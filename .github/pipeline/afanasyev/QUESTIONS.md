@@ -1127,3 +1127,13 @@
 - «лихая тѐ побери» (p. 36): the noun understood (an illness, a fever) is an inference, and the note says so.
 - Stress given from general knowledge, not looked up: воро́бушек.
 - sivko-burko-1, -2 and kosoruchka-1, -2 are still passed over (entry of 2026-12-26; Zev was notified on 2026-12-28).
+
+## 2026-12-30 · ivan-bykovich-5 (Part VII no. 3): established and published
+- «давай ее подъ бока» (p. 37): a thin flat stroke stands over the two е’s; both readers took it for a speck, not an accent.
+- «на́ небо» (acute) and «на̀ небо» (grave), both p. 37: kept as printed.
+- «въ ту-жъ лоханку помоча̀» (p. 38): read as an old short gerund of помочить, ‘having dipped it’; no dictionary was opened. The note and the glossary say that it is a reading.
+- «не подумавши сказалъ» (p. 38): ‘you spoke’ or ‘I spoke’; the English leaves it open and the note says so.
+- Sons and sons-in-law (see ivan-bykovich-4): this part has «чудо-юдову отцу», so the teller sides with the husband. Nothing explains the witch’s «зятьевъ».
+- Stress not marked in the print and not looked up: старички-молодцы́.
+- The glossary entries of «что̀» («не то что̀», ‘not merely’) and «за» (‘at a distance of’) are full; the notes of units 9 and 14 cover these uses.
+- sivko-burko-1, -2 and kosoruchka-1, -2 are still passed over (entry of 2026-12-26; Zev was notified on 2026-12-28).

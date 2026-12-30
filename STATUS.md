@@ -2,7 +2,7 @@
 
 Generated from the repository by `.github/scripts/build_status.py` on every change to the library or a production folder. **This file is the status. Do not report status from notes, old plans, memory or scheduled-task prompts; read this file (or re-run the script).**
 
-_Last changed: 2026-12-30 20:00 UTC_
+_Last changed: 2026-12-30 20:30 UTC_
 
 Counting rule: a work is finished when its production folder has a `DONE` file, or when it has no production folder at all. Parts listed under "set aside" are in the work's `BLOCKED` file and wait for a decision; the queue moves past them.
 
@@ -38,6 +38,8 @@ Counting rule: a work is finished when its production folder has a `DONE` file, 
 - **Grettis saga** (`grettis-saga`) — FINISHED: 70 of 70 parts published
 - **Laxdæla saga** (`laxdaela-saga`) — FINISHED: 70 of 70 parts published
 - **Völsunga saga** (`volsunga-saga`) — FINISHED: 28 of 28 parts published
+- **The Videvdad (Vendidad)** (`videvdad`) — waiting in line: 1 of 49 parts published
+- **Guru Granth Sahib** (`guru-granth-sahib`) — ON HOLD, source record (see below): 0 parts published
 
 ## Run 3 (`queue-run3.txt`)
 
@@ -68,12 +70,7 @@ Counting rule: a work is finished when its production folder has a `DONE` file, 
 
 Production folders with no `DONE` file that no scheduled run is working through (being set up, worked on in an attended session, or paused).
 
-- **Guru Granth Sahib** (`guru-granth-sahib`) — 0 parts published
-- **Hávamál** (`havamal`) — 4 parts published
 - **The Hittite Laws** (`hittite-laws`) — 18 of 18 parts published
-- **The Idalion Bronze Tablet** (`idalion`) — 1 parts published
-- **The Videvdad (Vendidad)** (`videvdad`) — 1 parts published
-- **yazidi-prayer** (`yazidi-prayer`) — 0 parts published
 - **The Tale of Aqhat** — 1 part(s) published; one excerpt published; the rest waits for a usable edition of the tablets
 
 ## Works missing a background intro
@@ -107,6 +104,7 @@ Every other work in the library (`stories.json`), with its number of published p
 | Ancient Greek | Theogony (Hesiod) | 10 |
 | Ancient Greek | Works and Days (Hesiod) | 8 |
 | Arabic | Kalīla and Dimna | 58 |
+| Arcado-Cypriot Greek | The Idalion Bronze Tablet | 1 |
 | Classical Chinese | Mencius (Mengzi) | 34 |
 | Classical Chinese | Tao Te Ching (Daodejing) | 81 |
 | Classical Chinese | The Analects (Lunyu) | 20 |
@@ -137,6 +135,7 @@ Every other work in the library (`stories.json`), with its number of published p
 | Old East Slavic | The Tale of Igor's Campaign | 11 |
 | Old English | Beowulf | 44 |
 | Old Norse | Grettis saga | 70 |
+| Old Norse | Hávamál | 4 |
 | Old Norse | Laxdæla saga | 70 |
 | Old Norse | Njáls saga | 104 |
 | Old Norse | The Poetic Edda | 30 |

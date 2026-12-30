@@ -818,8 +818,11 @@
    "group": "The Saga",
    "file": "egils-saga-040.json",
    "establish": true,
-   "status": "todo",
-   "after": "er hólmstefnan skyldi vera, en Ljótr var þá eigi búinn."
+   "status": "established",
+   "after": "er hólmstefnan skyldi vera, en Ljótr var þá eigi búinn.",
+   "name": "The duel on Vǫrl",
+   "closing": "dvalðiz Egill þar lengi um várit með Þórði.",
+   "sha256": "339b171ce56964e80916545f1c4b5eabbd94da36a36e724ad466fd1c014c7a5b"
   },
   {
    "id": "egils-saga-041",
@@ -836,7 +839,8 @@
    "group": "The Saga",
    "file": "egils-saga-041.json",
    "establish": true,
-   "status": "todo"
+   "status": "todo",
+   "after": "dvalðiz Egill þar lengi um várit með Þórði."
   },
   {
    "id": "egils-saga-042",

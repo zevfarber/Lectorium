@@ -1,5 +1,6 @@
 """Shared hooks for the Old Norse works of the text pipeline (set up 2026-12-23): Njáls saga, the Poetic Edda, the
-Prose Edda, Egils saga, Grettis saga, Laxdæla saga, Völsunga saga. Each work's hooks.py is two lines:
+Prose Edda, Egils saga, Grettis saga, Laxdæla saga, Völsunga saga; since 2026-12-30 also the two Vínland sagas (Greenlanders, Erik the Red),
+Gunnlaugs saga, Hrafnkels saga, Gísla saga and Heimskringla. Each work's hooks.py is two lines:
 
     import norse
     norse.setup(globals(), '<work folder>')
@@ -20,6 +21,10 @@ ALLOWED = set("abcdefghijklmnopqrstuvwxyzþðæœøǫöáéíóúýǽǿęëïä�
               " .,;:?!—–-“”‘’()…\n")
 COMBINING = {'\u0301'}                       # ǫ́ has no precomposed letter
 ROMAN = re.compile(r'\b(?=[IVXLC]{2,}\b|[VX]\b)[IVXLC]+\b')
+# Works whose print sets numerals in small letters ("smallNumerals" in work.json: Heimskringla, Eiríks saga rauða) get them in capitals,
+# single letters included; small ones left in the established text are refused.
+ROMAN_ANY = re.compile(r'\b(?=[IVXLCDM]+\b)M*(?:CM|CD|D?C{0,4})(?:XC|XL|L?X{0,4})(?:IX|IV|V?I{0,4})\b')
+SMALL = re.compile(r'(?<![\w-])(?:(?=[ivxlc]*x|ii|iv|vi)c{0,4}(?:xc|xl|l?x{0,4})(?:ix|iv|v?i{0,4}))(?![\w-])|(?<![\w-])[ivlcdm]\.(?= [a-zþæœøǫ])')
 
 
 def blocks_of(raw):
@@ -81,6 +86,7 @@ def setup(ns, work):
     gloss_name = f'{work}-glossary.json'
     GLOSS = os.path.join(R.ROOT, gloss_name)
     pdf = cfg['pdf']
+    roman = ROMAN_ANY if cfg.get('smallNumerals') else ROMAN
     offset = cfg['pdfOffset']                       # PDF page = printed page + offset
 
     def est_path(p):
@@ -163,6 +169,10 @@ Read ../run3/norse-conventions.md ("From the print to the text") and conventions
         for c in p.get('chapters', []):
             if c not in nums:
                 errs.append(f'chapter {c} should begin in this part, but there is no "# {c}" line')
+        if cfg.get('smallNumerals'):
+            low = sorted({m.group(0) for m in SMALL.finditer(body)})
+            if low:
+                errs.append(f'numerals in small letters: write them in capitals without points (conventions.md, "Numbers"): {low[:12]}')
         if work == 'poetic-edda':
             old = re.findall(r'\w*[Uu][aeiouyáéíóúýæœøǫ]\w*|\w*[aeiouyáéíóúýæœøǫrlng]þ[rs]?\b|\w*ǽ\w*', body)
             if old:
@@ -187,7 +197,7 @@ Read ../run3/norse-conventions.md ("From the print to the text") and conventions
                f'Meaning aid (public domain, never for wording): the editor\'s notes under the text, PDF pages {pages(p)[0]}–{pages(p)[1]} of {pdf}.', '']
         for k, b in enumerate(blocks(p)):
             out += [f'¶{k + 1}' + (f' §{b["n"]}' if b['n'] is not None else '') + (' verse' if b['v'] else ''), b['t'], '']
-        rom = sorted({w for b in blocks(p) for w in ROMAN.findall(b['t'])})
+        rom = sorted({w for b in blocks(p) for w in roman.findall(b['t'])})
         if rom:
             out += ['## Roman numerals in this part', ', '.join(rom) + ' — each unit that has one needs `say` (norse-conventions.md, "Numbers").', '']
         log = os.path.join(R.drafts(work, p['id']), 'establish-log.md')
@@ -202,7 +212,8 @@ Read ../run3/norse-conventions.md ("From the print to the text") and conventions
         """novel forms carry, as a starting point to check, the entry another Old Norse work has for the same form."""
         g, seed = glossary(), {}
         others = [w for w in ('havamal', 'njals-saga', 'poetic-edda', 'prose-edda', 'egils-saga', 'grettis-saga', 'laxdaela-saga',
-                              'volsunga-saga') if w != work]
+                              'volsunga-saga', 'graenlendinga-saga', 'eiriks-saga-rauda', 'gunnlaugs-saga', 'hrafnkels-saga', 'gisla-saga',
+                              'heimskringla') if w != work]
         for w in others:
             f = os.path.join(R.ROOT, w + '-glossary.json')
             if os.path.exists(f):
@@ -291,9 +302,9 @@ Read ../run3/norse-conventions.md ("From the print to the text") and conventions
                 errs.append(f'unit {k}: the literal layer of verse keeps the original\'s line count')
             if not s.get('v') and len(s['t'].split()) > 45:
                 warns.append(f'unit {k}: {len(s["t"].split())} words — cut at the strongest pause if it runs past about forty')
-            if ROMAN.search(s['t']):
+            if roman.search(s['t']):
                 say = s.get('say') or ''
-                if not say or ROMAN.search(say) or len(R.tokens(say)) != len(R.tokens(s['t'])):
+                if not say or roman.search(say) or len(R.tokens(say)) != len(R.tokens(s['t'])):
                     errs.append(f'unit {k}: a Roman numeral needs `say`: the same words, word for word, with the Norse number word in its place')
             elif s.get('say'):
                 errs.append(f'unit {k}: `say` is only for units with a Roman numeral')

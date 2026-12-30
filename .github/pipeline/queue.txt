@@ -48,12 +48,30 @@ tain
 # Eddas"): seven works, 408 parts, each established by two readers from the page images. Run 3 machinery, own runbooks, shared rules in
 # run3/norse-conventions.md. Njáls saga first, then the poems (Völuspá, the Sigurðr poems), Snorri, and the other sagas.
 njals-saga
-poetic-edda
 prose-edda
 egils-saga
 grettis-saga
 laxdaela-saga
 volsunga-saga
+# 2026-12-30: at the owner's request ("Let's put these on the Egils run"; thread "Queue the unfinished works after Egils saga").
+# The Videvdad, Geldner 1896: Run 3 machinery, own runbook; 48 parts left, book order (chapter 17 is the published pilot).
+# Hávamál, the Idalion tablet and the Yazidi prayer were found complete and got their DONE files instead.
+videvdad
+# 2026-12-30: more Old Norse, at the owner's request (thread "Add Vinland Sagas, Greenland Saga"): the two Vínland sagas, Gunnlaugr Serpent-Tongue, Hrafnkell,
+# Gísli, the rest of the Poetic Edda (its first 30 parts were finished 2026-12-24; the line moved here from above), and Heimskringla last because it is long.
+# Same rules and tools as the seven works above.
+graenlendinga-saga
+eiriks-saga-rauda
+gunnlaugs-saga
+hrafnkels-saga
+gisla-saga
+poetic-edda
 # 2026-12-30: the Sayings of the Desert Fathers in Coptic (Zoega, Rome 1810, codex CLXIX), at the owner's request (thread "Add the Coptic
 # Desert Fathers"). Run 3 machinery, own runbook; 35 parts, part 001 is the pilot; each established by two readers from the page images.
+# Placed before Heimskringla, which goes last of the finite works because it is long.
 desert-fathers
+heimskringla
+# The Guru Granth Sahib holds its place here but cannot start yet: runs pass it over because it has no source record. It needs a pre-1930
+# Gurmukhi printing with free terms, then the Japji pilot, then the owner's approval of that pilot (guru-granth-sahib/plan.md). Add its
+# record to text-sources.json only when the pilot is approved and the folder has its parts.json, work.json, hooks.py and runbook.md.
+guru-granth-sahib

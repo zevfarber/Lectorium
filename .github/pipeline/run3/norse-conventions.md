@@ -1,7 +1,8 @@
 # Old Norse works — conventions shared by all of them
 
 Set up 2026-12-23 at the owner's request (thread "Queue the Viking sagas and Eddas"). They hold for Njáls saga, the Poetic Edda,
-the Prose Edda, Egils saga, Grettis saga, Laxdæla saga and Völsunga saga until a published part or the owner changes them. What is
+the Prose Edda, Egils saga, Grettis saga, Laxdæla saga and Völsunga saga, and since 2026-12-30 for the two Vínland sagas,
+Gunnlaugs saga, Hrafnkels saga, Gísla saga and Heimskringla, until a published part or the owner changes them. What is
 particular to a work is in its own `conventions.md`, which wins where the two differ. Tools: `norse.py`.
 
 ## From the print to the text

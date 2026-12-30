@@ -7752,3 +7752,12 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Not certain, and said so in the notes: P2080L13 وصار, kept as printed (وسار may be meant); P2081L03 وتسلم, read tuslim, 'become a Muslim'; P2081L09 المنقد, 'money-tray', a guess, as in Night 716.
 - P2083L10, the sorcerer wants his slave-girl in his bed and she refuses: one plain sentence, translated. Nothing falls under §0a. No advisory.
 - Nothing waits on the owner.
+
+## Night 718 (P2083L18–P2086L20, published 2026-12-30, unattended)
+- Drafted by the run itself in one slice of 71 lines, not by several helpers. Reviewed once by a helper, who read the Arabic before the draft; all its points were applied. The page images were not looked at.
+- Misprints corrected (emend.json, 6 entries): P2084L10 علي (على; the last letter is broken), P2084L15 هده (هذه), P2084L18 يصيج (يصيح), P2085L02 خسن (حسن), P2085L17 جري (جرى), P2085L23 فرأي (فرأى).
+- P2084L09 المنام: the note tells the reader that the type is broken and most of the word is supplied, as the transcribing run asked.
+- Not certain, and said so in the notes: P2085L23 فانصرع, 'thunderstruck', a guess from the sense; P2085L09 وفصل, read faṣala, 'parted' the crowd; P2086L18 عمه, 'his uncle', taken as Aḥmad al-Danaf.
+- Kept as printed, explained in the notes: P2084L18 وطبْقَ (the print marks the b without a vowel) and P2085L06 احمدا للقيط (wrong word division).
+- Qamar kills her father and throws down his head: told in a few plain words, translated in full. Nothing falls under §0a. No advisory.
+- Nothing waits on the owner.

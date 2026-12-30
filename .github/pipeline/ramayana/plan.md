@@ -352,10 +352,10 @@
 | ramayana-346 |  |  | established |
 | ramayana-347 |  |  | established |
 | ramayana-348 |  |  | established |
-| ramayana-349 |  |  | todo |
-| ramayana-350 |  |  | todo |
-| ramayana-351 |  |  | todo |
-| ramayana-352 |  |  | todo |
+| ramayana-349 |  |  | established |
+| ramayana-350 |  |  | established |
+| ramayana-351 |  |  | established |
+| ramayana-352 |  |  | established |
 | ramayana-353 |  |  | todo |
 | ramayana-354 |  |  | todo |
 | ramayana-355 |  |  | todo |

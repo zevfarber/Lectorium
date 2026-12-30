@@ -26,6 +26,8 @@ WORD_CLASS = (
     '\u02B0-\u02FF\u207F'
     # Greek, Cyrillic, Greek Extended, Mongolian + its invisible shaping controls
     'Ά-ϿЀ-ӿἀ-῿ᠠ-ᡷ᠋-᠎'
+    # Coptic (2026-12-30): U+2C80-2CE4, 2CEB-2CF3; ϣ ϥ ϩ ϫ ϭ ϯ are already in the Greek range above. Mirrors reader.html.
+    '\u2C80-\u2CE4\u2CEB-\u2CF3'
     # Arabic: letters, tatweel and tashkil (part of the word); not U+0600-061F, not digits/punct.
     'ؠ-ٰٟ-ۓە-ۭ'
     # Devanagari: letters, vowel signs, virama, anusvara/visarga, avagraha; not danda or digits.

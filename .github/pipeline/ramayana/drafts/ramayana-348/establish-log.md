@@ -5,7 +5,7 @@ Two blind readings (r1 from ksu.q2920, the edition of record, then looked over b
 55 ślokas, anuṣṭubh; 55 has halves of 22 syllables. 10 has three half-verses; 11 and 54 are half-ślokas with their own numbers (11 stands on the line on which 10 ends). Printed without a number (the line fills the measure): 49. No misprint was found.
 
 ## As printed
-- 32 निषण्णा ददृशे: nominative forms beside an active sense ("he saw them seated"), as in 343.13–22; the footnotes say nothing of it here.
+- 32 -धारिण्यो ... ददृशे: a nominative form beside an active sense ("he saw them"), as in 343.13; the footnotes say nothing of it here. (Corrected 30 December: this line first named निषण्णा and 343.13–22. The feminine plurals in -आः are regular accusatives.)
 - 39 पीड्य and 40 गृह्य: gerunds in -ya without a prefix.
 - 3 सोग्र्यमाला- without avagraha, but 22 शुशुभेऽचल- with it. 3 पाण्डुरं, but 27 पाण्डरेण. 19 स्वलंकृतौ. 23 -पुरस्सरः. 28 भुजङ्गवत्.
 

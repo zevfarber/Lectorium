@@ -7735,3 +7735,13 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - The magician's عزم is pointed ʿazama (verb I), as in Nights 613, 615 and 671.
 - P2079L21–P2080L04, ʿAlī in the shape of an ass and the water-carrier's wife, is translated in full: a grown woman, a few comic lines. Nothing falls under §0a. No advisory.
 - Nothing waits on the owner.
+
+## PDF 2104–2111 (pp. 2082–2089, vol. 3 pp. 473–480, archived 2026-12-30, unattended)
+- **Two readings, one helper per page for each, neither seeing the other.** A program found 12 differences in the words. (On pp. 2082 and 2085 the second reader also left out the asterisks; the third helper checked the first reader's against the image.) A third helper settled the differences, checked about 50 doubtful places and read all eight pages again. Only our own scan was used.
+- **Corrections to agreed text:** P2083L19 السعيدان (set tight); P2084L09 المنام; P2084L17 الحلاوة (a worn و, which both readers took for ر); P2089L05 الأٰن and P2089L12 حيٰوة (small upright alif).
+- **P2084L09 المنام, please weigh:** the type is broken. Only the first ل, traces of the middle letters and the last م are left; both readers wrote لسم. Both alifs and the dot of the ن are supplied, from the blank spaces and the sense. The publishing run should say so in the note.
+- **One verdict changed by the run:** P2085L06 احمدا للقيط. The print has its gap after the alif; the helper had divided by sense (احمد اللقيط, which is meant). Kept as printed, like خطبنا هالعلي at P2076L23. At P2088L06 the readers differed over a similar gap (سما طافى), and the helper's سماطا فى stands.
+- **Not certain:** P2084L10 علي ابيها (the bowl is broken; على is possible and is meant); P2087L17 اقف (the dots of the ق are lost); P2082L10 انظري; P2083L21 والجارية (the ج is almost gone); P2084L11 الامتعة (first alif and م nearly gone); P2088L22 اتاهم (broken ه); P2085L23 فرأي; P2082L01 آخر (a smudged madda).
+- Misprints and odd forms kept as printed: P2082L21 بسب (بسبب); P2084L15 هده (هذه); P2084L18 يصيج (يصيح) and وطبْقَ; P2085L02 خسن (حسن; the dot is faint); P2085L17 and P2088L18 جري (جرى); P2088L13 غايه (غاية); P2089L10 ضار (صار).
+- The tale of ʿAlī al-Zaybaq ends at P2088L23, inside Night 719. The next tale, of King al-Sayf al-Aʿẓam Shāh, begins at P2089L01.
+- Running heads and catchwords are not transcribed. Nothing waits on the owner.

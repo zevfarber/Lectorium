@@ -1215,3 +1215,7 @@
 - «Иванъ-царевича вида̀ть» (16) is kept as printed, and the note says so (entry above).
 - «по сихъ поръ звѣри съѣли» (17, 26, 35): ‘by now’ is a reading from the context.
 - Stresses not confirmed: грязяхъ (both given), щаны, тыну, воронко, отсыпалъ, коска/костка in the oblique cases, вязучихъ, прокормъ, девятисуточной.
+
+## 2026-12-30 · volk-i-koza-v2, kot-petukh-i-lisa-v2 (Part II nos. 4 and 3): established
+- volk-i-koza-v2: «похожимъ на голосъ» (p. 187) is given without an accent. A thin stroke touches the а under a thick blot; one reader took it for «на́». «перепрыгнули:» (p. 188) could be a semicolon.
+- kot-petukh-i-lisa-v2: «онъ и иё убилъ» (p. 185): the first letter of «иё» is filled with ink; «нё» is not excluded.

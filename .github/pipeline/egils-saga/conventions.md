@@ -196,6 +196,7 @@ Egill's verses are the heart of the book. Give them time: prose order, kennings,
 | Ljótr enn bleiki | Ljótr the Pale (note: ljótr is also “ugly”) |
 | Blindheimr, Hǫð, Vǫrl | as in the Norse; explained in the note |
 | Gǫndul (in verse) | Gǫndul (note: a valkyrie) |
+| Bǫðvarr, Gunnarr, Þorgerðr, Bera, Þorsteinn (Egill's children) | as in the Norse (note: this Þorsteinn is not Þorsteinn Þóruson of the Vík) |
 
 Place names stand in the Norse nominative in `l` and `i` (Firðafylki, Gaular, Mœrr, Norðmœrr, Sunnmœrr, Raumsdalr, Naumudalr, Þrándheimr, Vík).
 
@@ -520,3 +521,12 @@ Place names stand in the Norse nominative in `l` and `i` (Firðafylki, Gaular, M
 | óeirumaðr | un-peace-man | troublemaker |
 | bjóða e-m um | charge | give authority to |
 | hopa undan | draw back away | give ground |
+| ógildr | unpaid-for | no payment is due for him |
+| boð ok bann | bidding and ban | (the right to) command and forbid |
+| lagaórskurðr | law-decision | decided by law |
+| lǫgvǫrn | law-defence | lawful defence |
+| tylftareiðr, eiðalið | twelve-men's-oath, oath-troop | the oaths of twelve men, oath-men |
+| blótnaut | sacrifice-ox | sacrificial bull |
+| ganga á hæl | go on heel | give ground |
+| aflsmunr | strength-difference | difference in strength |
+| sitja yfir hlut e-s | sit over his share | encroach on his rights |

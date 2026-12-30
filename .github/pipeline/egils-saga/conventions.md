@@ -512,3 +512,11 @@ Place names stand in the Norse nominative in `l` and `i` (Firðafylki, Gaular, M
 | fararbeini, fœriveðr | journey-help, journey-weather | help for the journey, good weather for travelling |
 | vera at ráðum með | be at counsels with | manage the property together with |
 | bóndi (of a landed man at home) | the-householder | master of the house |
+| hólmgǫngulǫg | the-holm-going-laws | the law of duels |
+| sigrmál | victory-prize | prize (note: agreed beforehand) |
+| leysa sik (af hólmi) | release himself | buy himself free |
+| fyrir vega | by-fighting-lose | forfeit |
+| marksteinar | mark-stones | boundary stones |
+| óeirumaðr | un-peace-man | troublemaker |
+| bjóða e-m um | charge | give authority to |
+| hopa undan | draw back away | give ground |

@@ -1183,3 +1183,8 @@
 - «за третіи облака̀» (p. 308): that the clouds are reckoned in layers is an inference, and the note says “seems”.
 - The glossary entries of «куда» («куда тебѣ!») and «а» (‘aha!’) are full; the note of unit 2 covers the first.
 - sivko-burko-1, -2 and kosoruchka-1, -2 are still passed over (entry of 2026-12-26; Zev was notified on 2026-12-28).
+
+## 2026-12-30 · zolotoy-bashmachok (Part VI no. 29): published
+- «на ей (её) глядитъ» (p. 151): the bracket is the print's own, dialect form and standard form side by side. Decided: both stay in the modern line, so the voice would say both; to be settled before voicing.
+- «жито»: read as barley, after Dahl's northern meaning; plain “grain” is possible.
+- «экомъ»: э́комъ or эко́мъ; the glossary gives both. «вышестать» is stressed by rule on вы́-.

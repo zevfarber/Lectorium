@@ -359,9 +359,9 @@
 | ramayana-353 |  |  | established |
 | ramayana-354 |  |  | established |
 | ramayana-355 |  |  | established |
-| ramayana-356 |  |  | todo |
-| ramayana-357 |  |  | todo |
-| ramayana-358 |  |  | todo |
+| ramayana-356 |  |  | established |
+| ramayana-357 |  |  | established |
+| ramayana-358 |  |  | established |
 | ramayana-359 |  |  | todo |
 | ramayana-360 |  |  | todo |
 | ramayana-361 |  |  | todo |

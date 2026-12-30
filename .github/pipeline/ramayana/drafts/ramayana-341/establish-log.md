@@ -5,7 +5,7 @@ Two blind readings (r1 from ksu.q2920, the edition of record; r2 from the second
 52 ślokas, anuṣṭubh; 52 has halves of 24 syllables. 9 has three half-verses; 8 and 41 are half-ślokas with their own numbers. Printed without a number (the line fills the measure): 13, 43, 49.
 
 ## As printed
-- 17 महाबाहू: plain in both copies. A dual, or a misprint for महाबाहुः (Hanumān) or महाबाहो; possible misprint (QUESTIONS.md).
+- 17 महाबाहू: plain in both copies. Regular sandhi, not a misprint: महाबाहुः (Hanumān) before the र of राघवस्य loses the visarga and lengthens the u. (Corrected at the review, 30 December; the log first called it a possible misprint.)
 - 30 परिरक्ष्यामि: plain in both copies; a form in -ṣyāmi without the i, where परिरक्षामि (cf. 28 रक्षामि) is expected; possible misprint (QUESTIONS.md).
 - 39 ननाद सुमहानादं: plain; compare 339.32.
 - 52 हरीश्वरः: plain in both copies, with visarga beside त्वं; the vocative हरीश्वर might be expected, but the nominative can go with त्वं. Possible misprint (QUESTIONS.md).

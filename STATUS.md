@@ -2,7 +2,7 @@
 
 Generated from the repository by `.github/scripts/build_status.py` on every change to the library or a production folder. **This file is the status. Do not report status from notes, old plans, memory or scheduled-task prompts; read this file (or re-run the script).**
 
-_Last changed: 2026-12-30 20:00 UTC_
+_Last changed: 2026-12-30 20:42 UTC_
 
 Counting rule: a work is finished when its production folder has a `DONE` file, or when it has no production folder at all. Parts listed under "set aside" are in the work's `BLOCKED` file and wait for a decision; the queue moves past them.
 
@@ -32,12 +32,21 @@ Counting rule: a work is finished when its production folder has a `DONE` file, 
 - **Kalīla and Dimna** (`kalila`) — FINISHED: 58 of 58 parts published
 - **The Táin (The Cattle Raid of Cúailnge)** (`tain`) — FINISHED: 69 of 69 parts published
 - **Njáls saga** (`njals-saga`) — FINISHED: 104 of 104 parts published
-- **The Poetic Edda** (`poetic-edda`) — FINISHED: 30 of 30 parts published
 - **The Prose Edda** (`prose-edda`) — FINISHED: 47 of 47 parts published
 - **Egils saga** (`egils-saga`) — WORKING NOW: 42 of 59 parts published
 - **Grettis saga** (`grettis-saga`) — FINISHED: 70 of 70 parts published
 - **Laxdæla saga** (`laxdaela-saga`) — FINISHED: 70 of 70 parts published
 - **Völsunga saga** (`volsunga-saga`) — FINISHED: 28 of 28 parts published
+- **The Videvdad (Vendidad)** (`videvdad`) — waiting in line: 1 of 49 parts published
+- **The Saga of the Greenlanders** (`graenlendinga-saga`) — waiting in line: 0 of 9 parts published
+- **The Saga of Erik the Red** (`eiriks-saga-rauda`) — waiting in line: 0 of 11 parts published
+- **Gunnlaugs saga** (`gunnlaugs-saga`) — waiting in line: 0 of 12 parts published
+- **Hrafnkels saga** (`hrafnkels-saga`) — waiting in line: 0 of 12 parts published
+- **Gísla saga** (`gisla-saga`) — waiting in line: 0 of 22 parts published
+- **The Poetic Edda** (`poetic-edda`) — waiting in line: 30 of 67 parts published
+- **The Sayings of the Desert Fathers** (`desert-fathers`) — waiting in line: 1 of 35 parts published
+- **Heimskringla** (`heimskringla`) — waiting in line: 0 of 226 parts published
+- **Guru Granth Sahib** (`guru-granth-sahib`) — ON HOLD, source record (see below): 0 parts published
 
 ## Run 3 (`queue-run3.txt`)
 
@@ -62,18 +71,13 @@ Counting rule: a work is finished when its production folder has a `DONE` file, 
 
 ## The Nights run
 
-- **The Thousand and One Nights** — in progress: 720 nights published. Last log line: 2026-12-30T18:34Z (unattended) · Night 721 (P2092L17–P2097L03) · 78 units, no verse · 1127 words · check_slice + validate_night PASS · drafted by the run itself
+- **The Thousand and One Nights** — in progress: 720 nights published. Last log line: 2026-12-30T20:41Z (unattended) · PDF 2120–2127 (pp. 2098–2105) · 177 lines, 33 of verse · 22 disagreements (0–10 a page) + 11 letter/mark corrections to agreed 
 
 ## Not on any queue, not finished
 
 Production folders with no `DONE` file that no scheduled run is working through (being set up, worked on in an attended session, or paused).
 
-- **Guru Granth Sahib** (`guru-granth-sahib`) — 0 parts published
-- **Hávamál** (`havamal`) — 4 parts published
 - **The Hittite Laws** (`hittite-laws`) — 18 of 18 parts published
-- **The Idalion Bronze Tablet** (`idalion`) — 1 parts published
-- **The Videvdad (Vendidad)** (`videvdad`) — 1 parts published
-- **yazidi-prayer** (`yazidi-prayer`) — 0 parts published
 - **The Tale of Aqhat** — 1 part(s) published; one excerpt published; the rest waits for a usable edition of the tablets
 
 ## Works missing a background intro
@@ -107,6 +111,7 @@ Every other work in the library (`stories.json`), with its number of published p
 | Ancient Greek | Theogony (Hesiod) | 10 |
 | Ancient Greek | Works and Days (Hesiod) | 8 |
 | Arabic | Kalīla and Dimna | 58 |
+| Arcado-Cypriot Greek | The Idalion Bronze Tablet | 1 |
 | Classical Chinese | Mencius (Mengzi) | 34 |
 | Classical Chinese | Tao Te Ching (Daodejing) | 81 |
 | Classical Chinese | The Analects (Lunyu) | 20 |
@@ -137,9 +142,9 @@ Every other work in the library (`stories.json`), with its number of published p
 | Old East Slavic | The Tale of Igor's Campaign | 11 |
 | Old English | Beowulf | 44 |
 | Old Norse | Grettis saga | 70 |
+| Old Norse | Hávamál | 4 |
 | Old Norse | Laxdæla saga | 70 |
 | Old Norse | Njáls saga | 104 |
-| Old Norse | The Poetic Edda | 30 |
 | Old Norse | The Prose Edda | 47 |
 | Old Norse | Völsunga saga | 28 |
 | Old Persian | The Behistun Inscription of Darius | 23 |

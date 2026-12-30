@@ -9,5 +9,5 @@ Candidates, each on the first ten units of paradise-153:
 2. German carrier voice (`de-DE-Wavenet-B`) with every sound spelled out in IPA; weak points: ʿ ḥ ṭ ṣ q ʾ.
 3. Gemini, if it is switched on by then.
 
-Ideal sounds for scoring (classical East Syriac): `syr.py` output, with ʾ ʔ, ḇ w (v between vowels), ḡ ɣ, ḏ ð, ḥ ħ, ṭ tˤ, y j, ḵ x, ʿ ʕ, ṣ sˤ, š ʃ, ṯ θ; a ā e ē ī ō ū = a aː ɛ eː iː oː uː;
+Ideal sounds for scoring (classical East Syriac): `syr.py` output, with ʾ ʔ, ḇ w (v between vowels), ḡ ɣ, ḏ ð, ḥ x (the eastern sound, as the alphabet page says; ħ also counts), ṭ tˤ, y j, ḵ x, ʿ ʕ, ṣ sˤ, š ʃ, ṯ θ; a ā e ē ī ō ū = a aː ɛ eː iː oː uː;
 doubled consonants restored where the grammar asks (ṣallī, abbā).

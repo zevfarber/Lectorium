@@ -237,7 +237,7 @@
 | shiva-purana-231 |  |  | published |
 | shiva-purana-232 |  |  | published |
 | shiva-purana-233 |  |  | published |
-| shiva-purana-234 |  |  | todo |
+| shiva-purana-234 |  |  | established |
 | shiva-purana-235 |  |  | todo |
 | shiva-purana-236 |  |  | todo |
 | shiva-purana-237 |  |  | todo |

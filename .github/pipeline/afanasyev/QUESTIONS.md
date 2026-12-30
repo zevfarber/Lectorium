@@ -1192,3 +1192,7 @@
 ## 2026-12-30 · verlioka-1, -2 (Part VII no. 18): published
 - «нашепчу̀тся» (p. 176): the mark over у is blurred and may be a speck. Decided: the text keeps it and the note says so; the usual stress is наше́пчутся.
 - The stress of Верліока (Верлио́ка) was not found in a dictionary; the glossary marks it as uncertain. To be settled before voicing.
+
+## 2026-12-30 · alyosha-popovich (Part VI no. 59): published
+- облатынить and навороть are not in Dahl: read as ‘bring under the Latin yoke’ and ‘collar’, by their make. «какова пора — я съ имъ побратаюсь» and «не замѣна моя, все измѣна» are also guesses. All are marked so in the notes; a dictionary of regional Russian (SRNG) could not be reached.
+- Stresses still uncertain in the glossary: Паранов, Змеевич, особицу, полудновать, облатынить, проглотнуть, кадцы, крыльица. To be settled before voicing.

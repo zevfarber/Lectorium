@@ -7771,3 +7771,12 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Misprints and odd forms kept as printed: P2092L01 كَانْ; P2092L10 وَاَِنْ (fatha and kasra); P2091L19 الْغرَامِ; P2091L20 مُنَيتِيْ; P2093L13 شها (سها); P2094L20 هده twice (هذه); P2095L21 شي; P2097L12 اَذَا بَهُ (اَذَابَهُ); P2097L13 حَيرَاَنٌ.
 - P2093L11–L12, two phrases from the Qurʾān, are printed with vowel marks inside the prose; kept.
 - Running heads (two lines on p. 2090) and catchwords are not transcribed. Nothing waits on the owner.
+
+## Night 719 (P2086L21–P2090L03, published 2026-12-30, unattended)
+- Drafted by the run itself in one slice of 73 lines, not by several helpers. Reviewed once by a helper, who read the Arabic before the draft; all its points were applied. The run looked at the page image only for the running title of p. 2090.
+- Misprints corrected (emend.json, 2 entries), both judged certain: P2088L18 جري (جرى), P2089L10 ضار (صار).
+- The night ends one tale and begins another (P2089L01). The print gives the new tale no heading, only ومما يحكى ايضا; the English name, Ardashīr and Ḥayāt al-Nufūs, is taken from the running title. The story file keeps the old tale's title, as other such nights do; Night 720 should take the new one.
+- The print spells the prince's name with a z (ازد شير, later also ازدشير). The letters are kept, the romanisation has Azda Shīr, and the English has Ardashīr, as in Night 60.
+- Not certain, and said so in the note: P2088L07 ومسموحا, taken as an extra allowance. Kept as printed: P2089L04 والاطبأ and P2089L09 وانتشى (for وانتشأ), both explained in the notes.
+- Nothing falls under §0a. No advisory.
+- Nothing waits on the owner.

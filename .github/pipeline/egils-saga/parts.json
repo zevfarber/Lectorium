@@ -793,15 +793,18 @@
    "cite": "chapter 64 (part 1 of 2), pp. 209–213",
    "words": 800,
    "starts": "at the start of chapter 64 on p. 209",
-   "ends": "in the middle of chapter 64: at the end of the last numbered sentence that begins on p. 213 and closes a scene or speech (choose the best break near the foot of that page)",
+   "ends": "in the middle of chapter 64: at the end of sentence 34 on p. 213, line 19 («en Ljótr var þá eigi búinn.»)",
    "chapters": [
     64
    ],
    "group": "The Saga",
    "file": "egils-saga-039.json",
    "establish": true,
-   "status": "todo",
-   "after": "konungr segir, at svá skyldi vera."
+   "status": "established",
+   "after": "konungr segir, at svá skyldi vera.",
+   "name": "The guest at Blindheimr",
+   "closing": "er hólmstefnan skyldi vera, en Ljótr var þá eigi búinn.",
+   "sha256": "ad275fcb19d0401cbd761ed518c14ed2ab4c288742e2a31d74fa049fae628977"
   },
   {
    "id": "egils-saga-040",
@@ -809,13 +812,14 @@
    "pages": "213–217",
    "cite": "chapter 64 (part 2 of 2), pp. 213–217",
    "words": 800,
-   "starts": "right after the previous part, at the next numbered sentence of chapter 64 (about p. 213)",
+   "starts": "right after the previous part, at sentence 35 of chapter 64 on p. 213, line 19 («Egill skók sverðit ok kvað vísu:»)",
    "ends": "at the end of chapter 64, just before chapter 65 on p. 217",
    "chapters": [],
    "group": "The Saga",
    "file": "egils-saga-040.json",
    "establish": true,
-   "status": "todo"
+   "status": "todo",
+   "after": "er hólmstefnan skyldi vera, en Ljótr var þá eigi búinn."
   },
   {
    "id": "egils-saga-041",

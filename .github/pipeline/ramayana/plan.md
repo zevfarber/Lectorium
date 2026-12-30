@@ -362,8 +362,8 @@
 | ramayana-356 |  |  | published |
 | ramayana-357 |  |  | published |
 | ramayana-358 |  |  | published |
-| ramayana-359 |  |  | todo |
-| ramayana-360 |  |  | todo |
+| ramayana-359 |  |  | established |
+| ramayana-360 |  |  | established |
 | ramayana-361 |  |  | todo |
 | ramayana-362 |  |  | todo |
 | ramayana-363 |  |  | todo |

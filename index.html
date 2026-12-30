@@ -29,6 +29,7 @@
   @font-face { font-family: 'Noto Sans Ugaritic'; src: url('fonts/NotoSansUgaritic-Regular.woff2') format('woff2'); font-display: swap; }
   @font-face { font-family: 'Noto Sans Cypriot'; src: url('fonts/NotoSansCypriot-Regular.woff2') format('woff2'); font-display: swap; unicode-range: U+10100-1013F, U+10800-1083F; }
   @font-face { font-family: 'Noto Sans Phoenician'; src: url('fonts/NotoSansPhoenician-Regular.woff2') format('woff2'); font-display: swap; }
+  @font-face { font-family: 'Noto Sans Coptic'; src: url('fonts/NotoSansCoptic-Regular.woff2') format('woff2'); font-display: swap; unicode-range: U+0304-0305, U+03E2-03EF, U+2C80-2CFF; }
   @font-face { font-family: 'Noto Sans Avestan'; src: url('fonts/NotoSansAvestan-Regular.woff2') format('woff2'); font-display: swap; }
   @font-face { font-family: 'SantakkuM'; src: url('fonts/SantakkuM.woff') format('woff'); font-display: swap; }
   @font-face { font-family: 'Santakku';  src: url('fonts/Santakku.woff')  format('woff'); font-display: swap; }
@@ -245,6 +246,11 @@
     font-family: 'Noto Sans Phoenician', 'Noto Sans Avestan', 'Segoe UI Historic', 'Noto Serif Hebrew', 'SBL Hebrew', 'Times New Roman', serif; }
   body[data-script="phoenician"] .de.rtl { font-size: 1.6rem; line-height: 2; }
   body[data-script="phoenician"] #popW { font-size: 1.9rem; line-height: 1.6; direction: rtl; }
+  /* Coptic: left to right, spaced words; the notes and word entries quote Coptic letters too */
+  body[data-script="coptic"] { font-family: 'Noto Sans Coptic', Georgia, 'Times New Roman', 'Noto Serif', serif; }
+  body[data-script="coptic"] .note, body[data-script="coptic"] #popG { font-family: 'Noto Sans Coptic', Georgia, 'Times New Roman', 'Noto Serif', serif; }
+  body[data-script="coptic"] .de, body[data-script="coptic"] #popW { font-family: 'Noto Sans Coptic', Georgia, 'Noto Serif', serif; }
+  body[data-script="coptic"] .de { font-size: 1.4rem; line-height: 1.9; }
   /* Avestan (Videvdad): right to left, unjoined letters, a stop after every word */
   body[data-script="avestan"] .de.rtl,
   body[data-script="avestan"] #popW { font-family: 'Noto Sans Avestan', 'Times New Roman', serif; }
@@ -1244,6 +1250,8 @@ const WORD_CLASS = 'A-Za-zÀ-ÖØ-öø-ÿ\\u0100-\\u024F\\u0300-\\u036F\\u1E00-\
      the high surrogate D802 and the low DD00-DD1B both sit in the class. The word divider U+1091F
      (low DD1F) stays out. */
   + '\\uD802\\uDD00-\\uDD1B'
+  /* Coptic (2026-12-30): U+2C80-2CE4, 2CEB-2CF3; ϣ ϥ ϩ ϫ ϭ ϯ are already in the Greek range above. */
+  + '\\u2C80-\\u2CE4\\u2CEB-\\u2CF3'
   /* Avestan (U+10B00-10B35, astral): the same high surrogate, lows DF00-DF35. The printed stops
      U+10B39-10B3F stay out. */
   + '\\uDF00-\\uDF35'
@@ -1389,6 +1397,8 @@ function simplifyConfig(story){
     return { label: 'þ→th', title: 'Plain letters — þ→th, ð→d, æ→ae, ǫ→o, œ→oe (accents kept)', fn: plainLettersON };
   // Kurdish (Yazidi prayer): the line beneath already gives today's plain spelling
   if (/^Kurdish/.test(story.language || '')) return null;
+  // Coptic: a stroke over a letter is not a vowel-length mark
+  if (story.script === 'coptic') return null;
   // Old English letterforms (þ ð æ) or vowel-length macrons → the plain-letters view
   if (/[þðæÞÐÆ]/.test(txt) || /̄/.test(txt.normalize('NFD')))
     return { label: 'þ→th', title: 'Plain letters — þ, ð → th, æ → ae, length marks hidden', fn: plainLetters };
@@ -5831,6 +5841,20 @@ SIGN_GLOSSARIES["phoenician"] = { type: "alphabet", letters: [
  ["qōp","\u{10912}","ק","q","k made far back"],["rōš","\u{10913}","ר","r","'head'; easily confused with d"],["šīn","\u{10914}","ש","š","sh"],
  ["tāw","\u{10915}","ת","t","'mark'"]] };
 
+/* Coptic (Desert Fathers, 2026-12-30): the Sahidic alphabet with the pronunciation convention of the texts. */
+SIGN_GLOSSARIES["coptic"] = {"type": "alphabet", "groups": [["Vowels", [["ⲁ", "a", "a in father"], ["ⲉ", "e", "e in bed"], ["ⲏ", "ē", "ay in day, long, without the glide"], ["ⲓ, ⲉⲓ", "i, y", "ee in see; before or after a vowel, y"], ["ⲟ", "o", "o in hot"], ["ⲱ", "ō", "o in go, long, without the glide"], ["ⲟⲩ", "u, w", "oo in moon; before or after a vowel, w"], ["ⲩ", "w, ü", "after a vowel, w; in Greek words, French u"]]], ["Consonants from Greek", [["ⲃ", "b", "b, soft, close to v"], ["ⲅ", "g", "g in go; mostly in Greek words"], ["ⲇ", "d", "d; mostly in Greek words"], ["ⲍ", "z", "z; mostly in Greek words"], ["ⲑ", "th", "t and h, one after the other, as in hothouse"], ["ⲕ", "k", "k"], ["ⲗ", "l", "l"], ["ⲙ", "m", "m"], ["ⲛ", "n", "n"], ["ⲝ", "ks", "x in box"], ["ⲡ", "p", "p"], ["ⲣ", "r", "r, tapped"], ["ⲥ", "s", "s"], ["ⲧ", "t", "t"], ["ⲫ", "ph", "p and h, one after the other, as in uphill"], ["ⲭ", "kh", "k and h, one after the other, as in backhand"], ["ⲯ", "ps", "ps in lapse"]]], ["Letters from Egyptian", [["ϣ", "š", "sh"], ["ϥ", "f", "f"], ["ϩ", "h", "h"], ["ϫ", "č", "ch in church"], ["ϭ", "kʸ", "k with a y after it, as in cute"], ["ϯ", "ti", "tee; the letters t and i in one sign"]]]]};
+function renderCopticAlphabet(sg){
+  let h = '<div class="abcNote">Coptic is Egyptian, the language of the hieroglyphs, written with the Greek alphabet. For sounds that Greek '
+    + 'did not have, the scribes kept a few signs from the older Egyptian handwriting. In the reading line, <b>ə</b> is the short '
+    + 'sound of <i>a</i> in <i>about</i>: Coptic does not write it, but a word such as <span style="font-family:\'Noto Sans Coptic\',serif">ⲛϩⲏⲧϥ</span> needs it, <i>ənhētəf</i>. A doubled vowel has a catch in the throat.</div>';
+  sg.groups.forEach(g => {
+    h += '<div class="smGroup"><h4>' + escapeHtml(g[0]) + '</h4><table class="abc ph av"><tr><th>letter</th><th></th><th class="abcn" style="text-align:left">sound</th></tr>'
+      + g[1].map(a => '<tr><td class="f" style="font-family:\'Noto Sans Coptic\',serif">' + escapeHtml(a[0]) + '</td><td class="snd">' + escapeHtml(a[1])
+        + '</td><td class="abcn">' + escapeHtml(a[2]) + '</td></tr>').join('') + '</table></div>';
+  });
+  return h;
+}
+
 /* Avestan (Videvdad, 2026-12-25): the letters that occur in the published chapters. */
 SIGN_GLOSSARIES["avestan"] = { type: "alphabet", groups: [["Vowels", [["𐬀", "a", "a"], ["𐬁", "ā", "a in father"], ["𐬃", "ā̊", "aw in awe, long"], ["𐬄", "ą", "a said through the nose"], ["𐬆", "ə", "a in about"], ["𐬇", "ə̄", "the same, held longer"], ["𐬈", "e", "e in bed"], ["𐬉", "ē", "ay in day, without the glide"], ["𐬊", "o", "o in hot"], ["𐬋", "ō", "o in go, without the glide"], ["𐬌", "i", "i in bit; doubled (ii), y"], ["𐬍", "ī", "ee in see"], ["𐬎", "u", "u in put; doubled (uu), w or v"], ["𐬏", "ū", "oo in moon"]]], ["Consonants", [["𐬐", "k", "k"], ["𐬑", "x", "ch in Scottish loch"], ["𐬒", "x́", "a softer x; only in the old hymn language"], ["𐬔", "g", "g in go"], ["𐬖", "γ", "a soft g made far back"], ["𐬗", "c", "ch in church"], ["𐬘", "j", "j"], ["𐬙", "t", "t"], ["𐬝", "t̰", "a t cut short, at the end of a word"], ["𐬛", "d", "d"], ["𐬜", "δ", "th in this"], ["𐬚", "θ", "th in thin"], ["𐬞", "p", "p"], ["𐬠", "b", "b"], ["𐬡", "β", "a v made with both lips"], ["𐬟", "f", "f"], ["𐬢", "ŋ", "ng in sing"], ["𐬥", "n", "n"], ["𐬧", "ṇ", "n before another consonant"], ["𐬨", "m", "m"], ["𐬫", "y", "y, at the start of a word"], ["𐬬", "v", "v, at the start of a word"], ["𐬭", "r", "r, tapped"], ["𐬯", "s", "s"], ["𐬰", "z", "z"], ["𐬱", "š", "sh"], ["𐬴", "ṣ̌", "sh; once a separate sound"], ["𐬲", "ž", "s in measure"], ["𐬵", "h", "h"]]]] };
 function renderAvestanAlphabet(sg){
@@ -6477,6 +6501,13 @@ function openSigns(){
     $('smTitle').textContent = 'The Phoenician alphabet';
     $('smSub').textContent = 'Twenty-two letters, consonants only, right to left — the same alphabet, letter for letter, as Hebrew.';
     $('smBody').innerHTML = renderPhoenicianAlphabet(sg);
+    $('signModal').classList.add('open');
+    return;
+  }
+  if (story.script === 'coptic'){
+    $('smTitle').textContent = 'The Coptic alphabet';
+    $('smSub').textContent = 'Greek letters and a few Egyptian ones, left to right, vowels included.';
+    $('smBody').innerHTML = renderCopticAlphabet(sg);
     $('signModal').classList.add('open');
     return;
   }
@@ -8755,7 +8786,7 @@ function loadStory(s){
   if (sb){
     sb.style.display = signGlossaryFor(s) ? '' : 'none';
     sb.textContent = (s.script === 'ethiopic') ? '📜 Fidäl'
-                   : (s.script === 'mongol' || s.script === 'devanagari' || s.script === 'arabic' || s.script === 'kiche' || s.script === 'phoenician' || s.script === 'avestan' || s.script === 'tibetan' || s.script === 'hangul') ? '📜 Alphabet' : '📜 Signs';
+                   : (s.script === 'mongol' || s.script === 'devanagari' || s.script === 'arabic' || s.script === 'kiche' || s.script === 'phoenician' || s.script === 'avestan' || s.script === 'coptic' || s.script === 'tibetan' || s.script === 'hangul') ? '📜 Alphabet' : '📜 Signs';
     sb.title = (s.script === 'tibetan') ? 'Alphabet — the Tibetan letters, and how the spelling is said'
       : (s.script === 'hangul') ? 'Alphabet — the Korean letters, the old letters in this book, and how the spelling is said'
       : (s.script === 'kiche') ? 'Alphabet — how to pronounce the K\u2019iche\u2019 letters'

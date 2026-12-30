@@ -197,6 +197,8 @@ Egill's verses are the heart of the book. Give them time: prose order, kennings,
 | Blindheimr, Hǫð, Vǫrl | as in the Norse; explained in the note |
 | Gǫndul (in verse) | Gǫndul (note: a valkyrie) |
 | Bǫðvarr, Gunnarr, Þorgerðr, Bera, Þorsteinn (Egill's children) | as in the Norse (note: this Þorsteinn is not Þorsteinn Þóruson of the Vík) |
+| Játmundr | Játmundr (note: Edmund, Aðalsteinn's brother) |
+| Haraldr Eiríksson | Haraldr Eiríksson (note: son of Eiríkr Blood-Axe, Arinbjǫrn's foster-son) |
 
 Place names stand in the Norse nominative in `l` and `i` (Firðafylki, Gaular, Mœrr, Norðmœrr, Sunnmœrr, Raumsdalr, Naumudalr, Þrándheimr, Vík).
 
@@ -530,3 +532,18 @@ Place names stand in the Norse nominative in `l` and `i` (Firðafylki, Gaular, M
 | ganga á hæl | go on heel | give ground |
 | aflsmunr | strength-difference | difference in strength |
 | sitja yfir hlut e-s | sit over his share | encroach on his rights |
+| vestrvíking | west-raiding | a raid in the west |
+| ráða skipi til hlunns | move a ship to the roller | draw a ship up on land |
+| háseti | oarsman | crew |
+| jól, jólaboð, jólagjǫf | Yule, Yule-invitation, Yule-gift | Yule, Yule feast, Yule gift |
+| slœður | gown | long gown |
+| vingjǫf | friend-gift | gift of friendship |
+| ógleði | un-gladness | gloom |
+| hafa lǫg at mæla, mæla lǫg | have law to speak, speak law | have the law on one's side |
+| fornkveðit orð | the-old-spoken word | old saying |
+| málaleitan | case-seeking | request |
+| tvítugsessa | a-twenty-seater | ship with twenty rowing-benches (note: the editor also has seats for twenty rowers) |
+| taka þvert | take crosswise | refuse flatly |
+| ørendislok | errand's-ends | how the errand ended |
+| lǫgræningr | law-robbed-man | robbed of one's lawful right |
+| einteiti | altogether-cheerful | in the best of spirits |

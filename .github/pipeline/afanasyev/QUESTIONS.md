@@ -1148,3 +1148,12 @@
 - The glossary entries of «какъ» (‘that, since’, of time), «то» and «свѣту» (‘about the world’) are full; the notes of units 4 and 28 cover the uses that matter.
 - The division of the second telling into three parts is provisional; whoever establishes it may move the breaks.
 - sivko-burko-1, -2 and kosoruchka-1, -2 are still passed over (entry of 2026-12-26; Zev was notified on 2026-12-28).
+
+## 2026-12-30 · elena-premudraya-a-2 (Part VII no. 41): established and published
+- «въ садъ, изловите» (p. 302): a thin stroke stands high between the с and the а. Both readers took it for a speck, being higher and thinner than the printed accents; «са̀дъ» is possible.
+- «Постой, говоритъ» (p. 304): a faint dot stands above the comma; read as a comma, though a semicolon is possible.
+- «куда спрятаться.» (p. 304) ends in a full stop where a question mark is expected. Kept as printed, and the note says so.
+- «назѐмь» (p. 303) is given as назе́мь in the modern line, beside «на̀земь» lower on the same page. The voice gets no stress mark and may say на́земь.
+- Stress given from general knowledge, not looked up: напоследя́х, опустя́.
+- The glossary entry of «куда» has no room for its use with a dative («куда имъ старухамъ!»); the note of unit 12 covers it.
+- sivko-burko-1, -2 and kosoruchka-1, -2 are still passed over (entry of 2026-12-26; Zev was notified on 2026-12-28).

@@ -1188,3 +1188,7 @@
 - «на ей (её) глядитъ» (p. 151): the bracket is the print's own, dialect form and standard form side by side. Decided: both stay in the modern line, so the voice would say both; to be settled before voicing.
 - «жито»: read as barley, after Dahl's northern meaning; plain “grain” is possible.
 - «экомъ»: э́комъ or эко́мъ; the glossary gives both. «вышестать» is stressed by rule on вы́-.
+
+## 2026-12-30 · verlioka-1, -2 (Part VII no. 18): published
+- «нашепчу̀тся» (p. 176): the mark over у is blurred and may be a speck. Decided: the text keeps it and the note says so; the usual stress is наше́пчутся.
+- The stress of Верліока (Верлио́ка) was not found in a dictionary; the glossary marks it as uncertain. To be settled before voicing.

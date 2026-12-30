@@ -1166,3 +1166,11 @@
 - серебреной and серебренымъ are read with я (серебряной, серебряным) in this part only. tri-tsarstva-v1 and zhar-ptitsa-i-vasilisa-tsarevna-a are published with серебреной; Zev may want them brought into line.
 - The glossary entries of «какъ», «то» («какъ то» ‘one day’) and «будетъ» (with a dative and an infinitive) are full; the notes of units 6 and 55 cover these uses.
 - sivko-burko-1, -2 and kosoruchka-1, -2 are still passed over (entry of 2026-12-26; Zev was notified on 2026-12-28).
+
+## 2026-12-30 · khrustalnaya-gora, verlioka-1 to -3, alyosha-popovich, zolotoy-bashmachok, ivanko-medvedko: established, not drafted
+- «взвѝлся» (khrustalnaya-gora, p. 209): the stroke is thin, steep and high. Decided: a grave, as both readers took it; it may be a speck.
+- «нашепчу̀тся» (verlioka-2, p. 176): a stroke run into the left arm of the у, and a loose speck. Decided: a grave, as both readers took it. The usual stress is наше́пчутся, so the modern line will carry an unusual one.
+- «сумки» (p. 286) and «подхватываетъ» (p. 289, second time) in alyosha-popovich: marks over и and ы on which the readers differ. Decided: flaws, not accents.
+- «сможешь» (ivanko-medvedko, p. 91): a blot-like stroke over the о. Decided: not written; it could be an acute (смо́жешь).
+- «частаго. частаго» and «выметываетъ. на востро» (alyosha-popovich, pp. 288, 289): the full stops are probably commas that lost their tails. Kept in the source, corrected in emend.json.
+- «Чтъ» (ivanko-medvedko, p. 91): corrected to «Чортъ». «Чертёнокъ» is what the story leads one to expect, but «Чортъ» is the smaller change.

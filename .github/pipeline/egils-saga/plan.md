@@ -49,7 +49,7 @@
 | egils-saga-043 | A raid in Frisia | chapters 69–70, pp. 227–233 | published |
 | egils-saga-044 | A night at Ármóðr’s | chapter 71, pp. 233–238 | published |
 | egils-saga-045 | The sick girl at Þorfinnr’s | chapters 72–73, pp. 238–244 | published |
-| egils-saga-046 |  | chapters 74–75, pp. 244–250 | todo |
+| egils-saga-046 | The ambush in Eiðaskógr | chapters 74–75, pp. 244–250 | established |
 | egils-saga-047 |  | chapters 76–77, pp. 250–255 | todo |
 | egils-saga-048 |  | chapter 78 (part 1 of 2), pp. 255–261 | todo |
 | egils-saga-049 |  | chapter 78 (part 2 of 2), pp. 261–267 | todo |

@@ -215,6 +215,16 @@ Egill's verses are the heart of the book. Give them time: prose order, kennings,
 | Álfr enn auðgi | Álfr the Rich (note: not Álfr Askmaðr) |
 | Úlfr, Úlfr (the jarl's two brothers) | Úlfr (one name for both); “both Úlfrs” |
 | enir vermsku | the Vermaland men |
+| Ketill gufa | Ketill Gufa (note: “steam, vapour”; not translated, because of the place names) |
+| Geirmundr heljarskinn | Geirmundr Hel-Skin |
+| Þórðr Lambason; Lambi | Þórðr Lambason (`l` Lambi's-son); Lambi (note: Þórðr's son) |
+| Tryggvi Óláfsson | Tryggvi Óláfsson (note: father of Óláfr Tryggvason) |
+| Grímr Svertingsson | Grímr, the son of Svertingr (not Skallagrímr) |
+| Rannveig, Ýrr, Váli; Kóri, Skorri, Þormóðr, Svartr | as in the Norse nominative |
+| Þóroddr goði; Skapti lǫgsǫgumaðr | Þóroddr the goði; Skapti the lawspeaker |
+| Kóranes, Skorrey, Þormóðssker; Gufuskálar (two places), Gufunes, Gufudalr, Gufufjǫrðr | as in the Norse nominative; explained in the note |
+| Rosmhvalanes, Nes, Breiðifjǫrðr, Þorskafjǫrðr, Mosfell, Heiðr, Ǫlfus | as in the Norse nominative; explained in the note |
+| Gautland et vestra | Western Gautland (note: Västergötland) |
 
 Place names stand in the Norse nominative in `l` and `i` (Firðafylki, Gaular, Mœrr, Norðmœrr, Sunnmœrr, Raumsdalr, Naumudalr, Þrándheimr, Vík).
 
@@ -610,3 +620,20 @@ Place names stand in the Norse nominative in `l` and `i` (Firðafylki, Gaular, M
 | manngjǫld | man-payments | wergild |
 | hálfr þriði tøgr | half the third ten | twenty-five |
 | hellusteinn, bastlína | flat-stone, bast-line | flat stone, bast rope |
+| manrúnar | love-runes | love-runes (note) |
+| reisa rǫnd við | raise shield against | stand up to |
+| landsvist | the-land's-dwelling | leave to live in the country (note) |
+| umboð | commission | authority |
+| gislar, gíslar | hostages | hostages |
+| konungsnafn | king's-name | title of king |
+| ráðstafi | fixed-dwelling | permanent home |
+| þræll | thrall | slave |
+| búr | storehouse | storehouse |
+| ørnefni | place-names | place-names |
+| gildr bóndi | worthy householder | farmer of good standing |
+| uppivǫðslumaðr | unruly-man | one to push himself forward (note) |
+| sammœðra | same-mothered | by the same mother |
+| ráðakostr | match | match |
+| leysa af hendi | release from hand | pay out |
+| skipa jarðir | fill lands | put tenants on the lands |
+| til góðrar hlítar | to good contentment | (be) well content with it |

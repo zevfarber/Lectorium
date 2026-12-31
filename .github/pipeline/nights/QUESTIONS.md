@@ -7886,3 +7886,12 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Kept as printed: P2119L09 فلوا عطي (for فلو اعطي, glossed in two keys, as with لوا نتبهوا in an earlier night), and the run-together بماجرى, كيسافيه, ماهو, لاتطاق, ولابد, لابأس, ماكان.
 - P2121L08 لساني تحت قدمي ('my tongue is beneath my foot') is an obscure saying; the note offers a likely sense only. The note on سواقين (drivers of the water-wheel beasts) is likewise a likely sense. Neither was looked up.
 - Nothing falls under §0a. No advisory. Nothing waits on the owner.
+
+## PDF 2144–2151 (pp. 2122–2129, vol. 3 pp. 513–520, archived 2026-12-31, unattended)
+- **Two readings, one helper per page for each, neither seeing the other.** A program found 9 differences, two of them only a matter of how شيء is encoded. Both readers start from the same machine draft, so a third helper settled the differences and also checked about 40 places in agreed text that looked odd or that a reader had doubted. It did not re-read all eight pages word by word. Only our own scan was used.
+- **Corrected in agreed text (3):** P2124L01 سَمع (medium: a fatha over the س); P2127L19 الكَئِيْبِ (both readers had ث); P2128L15 على (medium: both had علي). The run looked at enlargements of P2124L01 and P2128L15 and agrees.
+- **Medium among the differences:** P2122L21 أ أمرى; P2126L11 فَيَالَيْلَةً and وَأٰخِرُ هَامُرُّ (spacing as printed; the sense is وَأٰخِرُهَا مُرُّ); P2129L17 فان (not فأن); P2129L21 وَجْنَتيْهَا (one fatha printed, nearest the ن). No low verdicts.
+- **Still a little unsure, left as both readers had it:** P2127L06 مغمي (the dots are one blot).
+- **Kept as printed, for the publishing runs to judge:** P2123L12 داثرا; P2125L06 شيأ; P2125L17 هذالشيء; P2126L21 للرحال (no dot; sense للرجال); P2127L10 ازد شير; P2128L03 وضارت (sense وصارت); P2129L06 لايرد; P2129L12 كلو احد (كل واحد); P2129L19 a lone و at the end of the line.
+- Format settled by the run before the comparison: the small stroke in a final ى is written plain ى; a shadda on لا is put on the lam; on PDF 2146 the first reader had left out the asterisks printed in the prose, so they were taken from the second reader and confirmed on the image by the third helper.
+- Running heads (two lines on PDF 2148) and catchwords are not transcribed. Nothing waits on the owner.

@@ -901,8 +901,11 @@
    "group": "The Saga",
    "file": "egils-saga-044.json",
    "establish": true,
-   "status": "todo",
-   "after": "um ferðina ok vildu ekki bíða."
+   "status": "established",
+   "after": "um ferðina ok vildu ekki bíða.",
+   "name": "A night at Ármóðr’s",
+   "closing": "í hálm ok sváfu um nóttina.",
+   "sha256": "237e571d313e033a569a5b1a76ca08c13d17e3217073282a2d94322f48e8cba2"
   },
   {
    "id": "egils-saga-045",
@@ -919,7 +922,8 @@
    "group": "The Saga",
    "file": "egils-saga-045.json",
    "establish": true,
-   "status": "todo"
+   "status": "todo",
+   "after": "í hálm ok sváfu um nóttina."
   },
   {
    "id": "egils-saga-046",

@@ -47,7 +47,7 @@
 | egils-saga-041 | Atli and the inheritance | chapters 65–66, pp. 217–221 | published |
 | egils-saga-042 | A winter with Arinbjǫrn | chapters 67–68, pp. 221–227 | published |
 | egils-saga-043 | A raid in Frisia | chapters 69–70, pp. 227–233 | published |
-| egils-saga-044 |  | chapter 71, pp. 233–238 | todo |
+| egils-saga-044 | A night at Ármóðr’s | chapter 71, pp. 233–238 | established |
 | egils-saga-045 |  | chapters 72–73, pp. 238–244 | todo |
 | egils-saga-046 |  | chapters 74–75, pp. 244–250 | todo |
 | egils-saga-047 |  | chapters 76–77, pp. 250–255 | todo |

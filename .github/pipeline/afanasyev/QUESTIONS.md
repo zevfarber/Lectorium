@@ -1219,3 +1219,11 @@
 ## 2026-12-30 · volk-i-koza-v2, kot-petukh-i-lisa-v2 (Part II nos. 4 and 3): established
 - volk-i-koza-v2: «похожимъ на голосъ» (p. 187) is given without an accent. A thin stroke touches the а under a thick blot; one reader took it for «на́». «перепрыгнули:» (p. 188) could be a semicolon.
 - kot-petukh-i-lisa-v2: «онъ и иё убилъ» (p. 185): the first letter of «иё» is filled with ink; «нё» is not excluded.
+
+## 2026-12-31 · elena-premudraya-b-3 (Part VII no. 41, second telling): established and published
+- «до-сталъ» (p. 309, over a line end): a small round dot stands over the о. Both readers took it for a speck, being much smaller than the printed accents; «до̀сталъ» is possible.
+- «и-кругомъ» (p. 310) has a thin hyphen that may be an accident of the type. Kept as printed, and the note says so; the modern line has «и кругом».
+- «откуда нѐ взялся» (p. 309) beside «откуда ни взялась» (p. 310): kept as printed, not treated as a misprint.
+- Inferences, worded as such in the notes: why the mirror does not show Ivan behind it, and the clouds reckoned in layers.
+- «вѣщуй»: the headword вещева́ть and the stress вещу́й are given from grammar, not looked up.
+- sivko-burko-1, -2 and kosoruchka-1, -2 are still passed over (entry of 2026-12-26; Zev was notified on 2026-12-28).

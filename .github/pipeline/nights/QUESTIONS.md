@@ -7895,3 +7895,11 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - **Kept as printed, for the publishing runs to judge:** P2123L12 داثرا; P2125L06 شيأ; P2125L17 هذالشيء; P2126L21 للرحال (no dot; sense للرجال); P2127L10 ازد شير; P2128L03 وضارت (sense وصارت); P2129L06 لايرد; P2129L12 كلو احد (كل واحد); P2129L19 a lone و at the end of the line.
 - Format settled by the run before the comparison: the small stroke in a final ى is written plain ى; a shadda on لا is put on the lam; on PDF 2146 the first reader had left out the asterisks printed in the prose, so they were taken from the second reader and confirmed on the image by the third helper.
 - Running heads (two lines on PDF 2148) and catchwords are not transcribed. Nothing waits on the owner.
+
+## Night 729 (P2121L19–P2124L14, published 2026-12-31, unattended)
+- Drafted by the run itself in one slice of 64 lines, not by several helpers. Reviewed once by a helper, who read the Arabic before the draft; its seven points, on one note's etymology, the English, one vowel and the glossary, were applied. The page images were not opened again.
+- One misprint corrected (`emend.json`): P2121L22 علي for على, as in Night 723.
+- Kept as printed, each with a note: P2122L21 أ أمرى (read uʾmurī, 'order!'); P2122L23 فاصر فيهم (one word, 'send them away', set as two); P2122L08 a second ولبست حلة, which may be a slip in the text; P2124L12 الالفي دينار.
+- P2123L02 قد تفرجنا is past though they have not yet gone in; translated as past, and the note offers two likely senses.
+- The note on 'mischief in the land' (P2122L23) says it has the ring of the Qurʾān; that is from general knowledge and was not looked up.
+- Nothing falls under §0a. No advisory. Nothing waits on the owner.

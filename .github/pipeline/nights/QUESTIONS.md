@@ -7872,3 +7872,10 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Readings with a second possibility, each given in a note: P2113L17 who is 'given' the money (master builder or keeper); P2114L12 whether the decorations show the garden or stand on its walls; P2115L22 وزير الملك الاعظم ('vizier of the greatest king' or 'the king's chief vizier').
 - The Qurʾān reference in the note on أضغاث الأحلام (12:44) is from general knowledge and was not looked up.
 - Nothing falls under §0a. No advisory. Nothing waits on the owner.
+
+## Night 727 (P2116L13–P2118L18, published 2026-12-31, unattended)
+- Drafted by the run itself in one slice of 51 lines, not by several helpers. Reviewed once by a helper, who read the Arabic before the draft; its ten points, on the English, the notes and one glossary entry, were applied. The page images were not opened again.
+- No misprints found, so no emend.json entries. Kept as printed: تعزيرى, احدىٰهما, and the run-together ياسيدتي, يادايتي.
+- Readings with a second possibility, each given in a note: P2117L10 نسيت ('have I forgotten' or 'has she forgotten'); P2118L05 الخلق ('bodily form' or, read khuluq, 'character').
+- The shared entry نَسِيتُ carried a remark about another night's sentence ('printed twice, see the note'); it was removed.
+- Nothing falls under §0a. No advisory. Nothing waits on the owner.

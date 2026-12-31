@@ -211,6 +211,8 @@ Egill's verses are the heart of the book. Give them time: prose order, kennings,
 | Eið (Eiða, gen. pl.) | Eið (note: = Eiðaskógr) |
 | Hildr horna (verse) | `l` the Hildr of horns; `i` the lady of the drinking horns |
 | Ekkill, Laufi, Ullr (in verse) | names kept in `l`, the sense in `i`; explained in the note |
+| Helga, Helgi (Þorfinnr's children, at Eiðaskógr) | as in the Norse |
+| Álfr enn auðgi | Álfr the Rich (note: not Álfr Askmaðr) |
 
 Place names stand in the Norse nominative in `l` and `i` (Firðafylki, Gaular, Mœrr, Norðmœrr, Sunnmœrr, Raumsdalr, Naumudalr, Þrándheimr, Vík).
 
@@ -592,3 +594,10 @@ Place names stand in the Norse nominative in `l` and `i` (Firðafylki, Gaular, M
 | við raust | with voice | in a loud voice |
 | kneyfa (af) | empty (off) | empty |
 | kornhlaða | corn-barn | barn |
+| tálkn | piece-of-whalebone | (piece of) whalebone (note: the editor has “gill”) |
+| launstafr | secret-stave | rune of secret meaning |
+| lauka lind (verse) | the leeks' linden | the woman |
+| dagverðr, dagverðarmál | day-meal, day-meal-time | meal, the time of the morning meal |
+| skemmubúr | sleeping-house | the small house where he slept |
+| njósnarmenn (= the men of a sát) | the spies | the men in hiding, lying in wait |
+| bjóða fǫruneyti sitt | offer company their | offer to go with |

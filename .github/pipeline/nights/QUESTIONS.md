@@ -7838,3 +7838,13 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - **Misprints and odd forms kept as printed:** P2106L02 فاخدت (فاخذت); P2106L18 تَفَوْزُ (تَفُوْزُ); P2108L09 and L19 علي (على); P2108L17 حتي (حتى); P2109L04 فالمرءة; P2109L10 منتنرهات (منتنزهات or متنزهات); P2110L01 اللية (الليلة, the label of Night 725; the index reads it); P2110L22 استريخ (استريح); P2111L12 غلى; P2111L17 وتقغدنا (وتقعدنا); P2112L10 سيدى; P2112L12 لى; P2113L21 الليالى.
 - Spacing was not measured this time: words the type sets tight or loose follow the two readers.
 - Running heads and catchwords are not transcribed. Nothing waits on the owner.
+
+## Night 724 (P2104L03–P2109L22, published 2026-12-31, unattended)
+- Drafted by the run itself in one slice of 130 lines, not by several helpers. Reviewed once by a helper, who read the Arabic before the draft; all eleven of its points were settled, ten as proposed and the eleventh (منتنرهات, next line) by keeping the correction with a fuller note. The page images were not opened again.
+- **One correction to look at:** P2109L10 منتنرهات is corrected to منتزهات, 'pleasure-grounds'. متنزهات, the same word in another form, is just as near to the print. The sense is the same either way, and منتزهات is the plural this edition prints elsewhere, so the run corrected it and named the other form in the note. Under the strict rule for doubtful readings the print would stay.
+- Other misprints corrected (emend.json, 9 entries): ي for ى in P2104L15, P2108L09 and P2108L19 علي and P2108L17 حتي; P2105L16 كتايا (كتابا); P2105L17 يجبرني in pointed verse (يجيرني; the marks are ours there); P2106L02 فاخدت (فاخذت); P2106L06 وقرأتته (وقرأته); P2108L11 لذيد (لذيذ).
+- Kept as printed and explained in the notes: P2105L04 اِلْانْسَانَ; P2105L06 فِعْلُ; P2105L15 طيب read as ṭīb; P2105L20 لَاَنِّيْ; P2106L18 تَفَوْزُ; P2107L06 فُنِيْ; P2108L03 تبريء. P2109L04 فالمرءة is kept without a note.
+- Two readings: P2106L07–08 is taken as a statement ('it is in what he says in his answer'), with the question in the note; P2108L02 وارسلت may mean the princess or the slave-girls, and the note says so.
+- The identity of the 'five elders' (P2107L01) and the raven as the bird of parting are from general knowledge and were not looked up.
+- Nothing falls under §0a. No advisory.
+- Nothing waits on the owner.

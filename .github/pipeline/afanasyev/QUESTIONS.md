@@ -1227,3 +1227,12 @@
 - Inferences, worded as such in the notes: why the mirror does not show Ivan behind it, and the clouds reckoned in layers.
 - «вѣщуй»: the headword вещева́ть and the stress вещу́й are given from grammar, not looked up.
 - sivko-burko-1, -2 and kosoruchka-1, -2 are still passed over (entry of 2026-12-26; Zev was notified on 2026-12-28).
+
+## 2026-12-31 · dva-ivana-dva-soldatskikh-syna-1 (Part VII no. 39): established and published
+- «желѣзныхъ» (p. 278): a thick mark sits on the first е and a loose stroke stands before the ѣ. The second reader took the first for a grave; decided: both are blots, since the word is not stressed on its first syllable.
+- «смотри, коли» (p. 278): a blot leaning like an acute touches the и; not taken for an accent, all others here being graves.
+- «Давай ка» (p. 277) has a gap and no hyphen. Kept as printed with a note, because the validator allows no correction that joins two words.
+- «ни нашьется … ни накупится» (p. 277): dialect, or the printer’s slip for «не»; kept, and the note says so.
+- Readings from the context, worded so in the notes: «перебили» as ‘killed’, «чѣмъ хвастался!» of the owner (it could be ‘you’), «нѐшто» as a proposal, and why the mother weeps.
+- The stresses of протолпилися, проявилися and клячей are given by analogy, not looked up.
+- sivko-burko-1, -2 and kosoruchka-1, -2 are still passed over (entry of 2026-12-26; Zev was notified on 2026-12-28).

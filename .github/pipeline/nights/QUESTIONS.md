@@ -7865,3 +7865,10 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - **Kept as printed:** P2115L04 شيأ; P2117L11 تعزيرى; P2119L09 فلوا عطي (for فلو اعطي); P2119L22 كيسافيه; P2121L22 علي (على).
 - Before the comparison the small stroke in a final ى was written plain ى in both readings, as in the earlier archives. One second reader (PDF 2136) opened the archive of pp. 2106–2113, and one first reader (PDF 2143) looked into the first readings of other pages; both did so only for conventions.
 - Running heads and catchwords are not transcribed. Nothing waits on the owner.
+
+## Night 726 (P2113L08–P2116L12, published 2026-12-31, unattended)
+- Drafted by the run itself in one slice of 73 lines, not by several helpers. Reviewed once by a helper, who read the Arabic before the draft; its points, on the notes, the English, the romanisation and the glossary, were applied. The page images were not opened again.
+- No misprints found, so no emend.json entries. Kept as printed: رأه, شيأ, and the run-together لوكتب, فمارأته, ياسيدي, ياليتها, ياليتني, فياليت.
+- Readings with a second possibility, each given in a note: P2113L17 who is 'given' the money (master builder or keeper); P2114L12 whether the decorations show the garden or stand on its walls; P2115L22 وزير الملك الاعظم ('vizier of the greatest king' or 'the king's chief vizier').
+- The Qurʾān reference in the note on أضغاث الأحلام (12:44) is from general knowledge and was not looked up.
+- Nothing falls under §0a. No advisory. Nothing waits on the owner.

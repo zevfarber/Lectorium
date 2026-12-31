@@ -7856,3 +7856,12 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - قصر in the garden is 'palace' in the literal line and 'pavilion' in the idiomatic one.
 - The notes on Baalbek cloth and on the 'cool eye' are from general knowledge and were not looked up.
 - Nothing falls under §0a. No advisory. Nothing waits on the owner.
+
+## PDF 2136–2143 (pp. 2114–2121, vol. 3 pp. 505–512, archived 2026-12-31, unattended)
+- **Two readings, one helper per page for each, neither seeing the other.** A program found 10 differences, eight of them spacing only. Both readers start from the same machine draft, so a third helper settled the differences and also read all eight pages again. Only our own scan was used.
+- **Corrected in agreed text (3):** P2114L23 أٰماق (a small upright stroke above the hamza); P2119L15 قال (medium: only the top of the alif printed); P2120L21 امر (medium: the tail of the ر is broken off).
+- **The run overruled the third helper once:** P2121L22 علي stays as both readers had it. The helper read على; enlarged, the ink under the letter looks like two merged dots, and the small stroke this type puts in a final ى is missing.
+- **Medium among the differences:** P2114L23 لوكتب (set tight); P2116L10 فسألت (the shaft of the ل did not print); P2116L11 and L15 اوان (loosely set, one word). No low verdicts.
+- **Kept as printed:** P2115L04 شيأ; P2117L11 تعزيرى; P2119L09 فلوا عطي (for فلو اعطي); P2119L22 كيسافيه; P2121L22 علي (على).
+- Before the comparison the small stroke in a final ى was written plain ى in both readings, as in the earlier archives. One second reader (PDF 2136) opened the archive of pp. 2106–2113, and one first reader (PDF 2143) looked into the first readings of other pages; both did so only for conventions.
+- Running heads and catchwords are not transcribed. Nothing waits on the owner.

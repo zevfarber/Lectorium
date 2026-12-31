@@ -240,7 +240,7 @@
 | shiva-purana-234 |  |  | published |
 | shiva-purana-235 |  |  | published |
 | shiva-purana-236 |  |  | published |
-| shiva-purana-237 |  |  | todo |
+| shiva-purana-237 |  |  | established |
 | shiva-purana-238 |  |  | todo |
 | shiva-purana-239 |  |  | todo |
 | shiva-purana-240 |  |  | todo |

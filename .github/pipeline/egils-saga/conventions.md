@@ -225,6 +225,13 @@ Egill's verses are the heart of the book. Give them time: prose order, kennings,
 | Kóranes, Skorrey, Þormóðssker; Gufuskálar (two places), Gufunes, Gufudalr, Gufufjǫrðr | as in the Norse nominative; explained in the note |
 | Rosmhvalanes, Nes, Breiðifjǫrðr, Þorskafjǫrðr, Mosfell, Heiðr, Ǫlfus | as in the Norse nominative; explained in the note |
 | Gautland et vestra | Western Gautland (note: Västergötland) |
+| Hjarðarholt, Laxárdalr, Breiðafjarðardalir, Einarsnes, Reykjarhamarr, Storð | as in the Norse nominative; explained in the note |
+| Víga-Barði | Víga-Barði (note: “of the Killings”; as in Grettis saga) |
+| Bjǫrn enn austrœni | Bjǫrn the Easterner |
+| Ósvífr enn spaki | Ósvífr the Wise |
+| Þórhallr goði | Þórhallr the goði |
+| Viþorr (in verse) | `l` Viþorr; `i` Odin |
+| Sonatorrek | Sonatorrek (not translated; explained in the note) |
 
 Place names stand in the Norse nominative in `l` and `i` (Firðafylki, Gaular, Mœrr, Norðmœrr, Sunnmœrr, Raumsdalr, Naumudalr, Þrándheimr, Vík).
 
@@ -637,3 +644,14 @@ Place names stand in the Norse nominative in `l` and `i` (Firðafylki, Gaular, M
 | leysa af hendi | release from hand | pay out |
 | skipa jarðir | fill lands | put tenants on the lands |
 | til góðrar hlítar | to good contentment | (be) well content with it |
+| lokrekkja, lokhvíla | lock-bed | bed-closet |
+| hvílugólf | bed-floor | bed-closet |
+| kaupstefna | market-meeting | market |
+| erfa; erfikvæði | honour-with-a-feast; funeral-poem | hold a funeral feast; funeral poem |
+| sǫl | dulse | dulse (note: the editor says only “seaweed”) |
+| náttverðr | night-meal | supper |
+| nónskeið | none-time | the middle of the afternoon |
+| áttærr | eight-oared | eight-oared |
+| vígaferli | killing-dealings | killings |
+| konungaskipti | king-change | change of kings |
+| atgǫrvimaðr | accomplishment-man | man of accomplishments |

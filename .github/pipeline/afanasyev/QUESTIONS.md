@@ -1245,3 +1245,12 @@
 - The stress of знатьё, знатья́ was not looked up.
 - The glossary entries «по», «чтобъ» and «что̀» are too long to broaden for the uses here («по сабелькѣ», «такія …, чтобъ», «не то что̀ …, даже»); the notes explain them.
 - sivko-burko-1, -2 and kosoruchka-1, -2 are still passed over (entry of 2026-12-26; Zev was notified on 2026-12-28).
+
+## 2026-12-31 · dva-ivana-dva-soldatskikh-syna-3 (Part VII no. 39): established and published
+- «голо̀вы» (p. 283) has a clear grave on the second о, against the usual го́ловы; kept, and the note says so. «головы» on p. 284 has no accent.
+- «на̀ море смотритъ» (p. 283): a grave-shaped stroke stands under «ре», over the р of the «море» in the next line. Both readers left it out, since it is over no vowel.
+- «царев-на» (p. 282): a tick joined to the top of the р; taken for dirt.
+- «втѣ̀поры» stays one word in the modern line (вте́поры), as in the nine parts already published, though «въ-тѣ-поры» is given as «в те поры».
+- «посерёдъ зала»: read as the genitive of залъ. The forms всколыха́ется and при́былъ, and the stresses of the glossary, were not looked up.
+- For the voice, when audio is resumed: «сбѣгала» is сбе́гала; «на̀ море» and «калена̀я» have a stress that `say` does not show.
+- sivko-burko-1, -2 and kosoruchka-1, -2 are still passed over (entry of 2026-12-26; Zev was notified on 2026-12-28).

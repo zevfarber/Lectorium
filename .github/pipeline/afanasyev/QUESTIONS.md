@@ -1265,3 +1265,15 @@
 - mt-overrides.json gives «басурманскія» as басурманские; in the Ilya Muromets tale it seems to be an old genitive singular, like «напрасныя» here. Noticed only; not checked and not changed.
 - For the voice, when audio is resumed: «сбѣгала» is сбе́гала; «на̀ море», «на̀ щеку», «за̀ руку» and «дѣ̀вицѣ» have a stress that `say` does not show.
 - sivko-burko-1, -2 and kosoruchka-1, -2 are still passed over (entry of 2026-12-26; Zev was notified on 2026-12-28).
+
+## 2026-12-31 · dva-ivana-dva-soldatskikh-syna-5 (Part VII no. 39): established and published
+- «говоритъ» (p. 288, «царевичъ всталъ и говоритъ») has a bold stroke like a grave over the г. Both readers left it out, since it is over no vowel.
+- «топится» (p. 288) is clogged and looks like «тонится»; read with п, as on p. 287. «голосомъ:» in the footnote looks like a semicolon; both readers give a colon.
+- The flasks: in part 2 it is Ivan Tsarevich who finds flasks in his saddle; here Ivan the Soldier’s Son has them in his. The note says only that each horse seems to have carried them.
+- «меду» in the rhyme that ends the footnote is given as mead; it may also be honey.
+- The last note is about 500 words long, because it holds the whole variant.
+- afanasyev-glossary.json had the stress куша́ть, покуша́ть, накуша́ться (keys кушаетъ, покушаетъ, накушавшись, накушалась). Decided meanwhile: corrected in place to ку́шать, поку́шать, наку́шаться, as was done for the raven on 2026-12-23. From knowledge, not looked up.
+- «сѣрыя» now has the modern form серые for every tale. Where it is an old genitive singular, that tale needs серыя in `mtHere`.
+- The glossary entry «самой» is too long to broaden for «той-же самой доро̀гою».
+- For the voice, when audio is resumed: «въ крови», «на лугу», «топится», «облапилъ», «доро̀гою», «мо̀лодецъ» and «дѣ̀вица» have a stress that `say` does not show.
+- sivko-burko-1, -2 and kosoruchka-1, -2 are still passed over (entry of 2026-12-26; Zev was notified on 2026-12-28).

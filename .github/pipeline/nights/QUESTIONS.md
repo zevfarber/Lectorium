@@ -7829,3 +7829,12 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - P2103L02 غسيل يدك, 'the washing of your hand', is explained as a modest name for a gift; that is a guess from the context, and the note says 'seems'.
 - Nothing falls under §0a. No advisory.
 - Nothing waits on the owner.
+
+## PDF 2128–2135 (pp. 2106–2113, vol. 3 pp. 497–504, archived 2026-12-31, unattended)
+- **Two readings, one helper per page for each, neither seeing the other.** A program found only 8 differences. Both readers start from the same machine draft and can share its mistakes, so a third helper settled the differences and also read all eight pages again. Only our own scan was used.
+- **Corrected in agreed text (7):** P2106L18 الْخَنى (medium: two fathas are printed for three letters); P2106L20 أٰخرها; P2108L03 تبريء; P2110L11 حتى, P2110L16 جرى and P2110L17 الى (the stroke in a final ى had been taken for a small alif); P2111L22 يده (medium: the mark over the د is a speck, less than half the size of a real dot). The run looked at enlargements of P2106L18, P2106L20 and P2111L22 and agrees.
+- **Medium among the differences:** P2107L03 عَلى; P2108L21 لتلتقط (one of the two dots is broken); P2112L02 النفوس (blotted, could look like النفوض).
+- **Medium, left as both readers had it:** P2111L12 غلى (على; the dot is broken but nearly full size); P2107L11 ومن; P2107L16 عرضي; P2108L07 على; P2109L02 في; P2113L04 الدنانير. P2109L10 ولدي has a broken ل. No low verdicts.
+- **Misprints and odd forms kept as printed:** P2106L02 فاخدت (فاخذت); P2106L18 تَفَوْزُ (تَفُوْزُ); P2108L09 and L19 علي (على); P2108L17 حتي (حتى); P2109L04 فالمرءة; P2109L10 منتنرهات (منتنزهات or متنزهات); P2110L01 اللية (الليلة, the label of Night 725; the index reads it); P2110L22 استريخ (استريح); P2111L12 غلى; P2111L17 وتقغدنا (وتقعدنا); P2112L10 سيدى; P2112L12 لى; P2113L21 الليالى.
+- Spacing was not measured this time: words the type sets tight or loose follow the two readers.
+- Running heads and catchwords are not transcribed. Nothing waits on the owner.

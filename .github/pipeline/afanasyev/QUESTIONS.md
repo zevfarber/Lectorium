@@ -1236,3 +1236,12 @@
 - Readings from the context, worded so in the notes: «перебили» as ‘killed’, «чѣмъ хвастался!» of the owner (it could be ‘you’), «нѐшто» as a proposal, and why the mother weeps.
 - The stresses of протолпилися, проявилися and клячей are given by analogy, not looked up.
 - sivko-burko-1, -2 and kosoruchka-1, -2 are still passed over (entry of 2026-12-26; Zev was notified on 2026-12-28).
+
+## 2026-12-31 · dva-ivana-dva-soldatskikh-syna-2 (Part VII no. 39): established and published
+- «на кузницу» (p. 280, the second time): a small tick stands high over the а. Both readers took it for a speck; «на̀ кузницу» is not wholly excluded.
+- «пустѝться» (p. 281): the mark is fused with the и and its slant cannot be seen; read as a grave, like all the others.
+- «ли-далеко̀» (p. 281) and «тотъ-же» (p. 280): the hyphen stands at the end of a line; kept as the word’s own, after «ли-коротко» and «кто-жъ».
+- «ѣду — не свищу, а наѣду — не спущу»: the sense given is our reading, and the note says so; “I whistle to none” is a little free, for the rhyme.
+- The stress of знатьё, знатья́ was not looked up.
+- The glossary entries «по», «чтобъ» and «что̀» are too long to broaden for the uses here («по сабелькѣ», «такія …, чтобъ», «не то что̀ …, даже»); the notes explain them.
+- sivko-burko-1, -2 and kosoruchka-1, -2 are still passed over (entry of 2026-12-26; Zev was notified on 2026-12-28).

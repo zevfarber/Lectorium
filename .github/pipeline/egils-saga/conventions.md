@@ -213,6 +213,8 @@ Egill's verses are the heart of the book. Give them time: prose order, kennings,
 | Ekkill, Laufi, Ullr (in verse) | names kept in `l`, the sense in `i`; explained in the note |
 | Helga, Helgi (Þorfinnr's children, at Eiðaskógr) | as in the Norse |
 | Álfr enn auðgi | Álfr the Rich (note: not Álfr Askmaðr) |
+| Úlfr, Úlfr (the jarl's two brothers) | Úlfr (one name for both); “both Úlfrs” |
+| enir vermsku | the Vermaland men |
 
 Place names stand in the Norse nominative in `l` and `i` (Firðafylki, Gaular, Mœrr, Norðmœrr, Sunnmœrr, Raumsdalr, Naumudalr, Þrándheimr, Vík).
 
@@ -601,3 +603,10 @@ Place names stand in the Norse nominative in `l` and `i` (Firðafylki, Gaular, M
 | skemmubúr | sleeping-house | the small house where he slept |
 | njósnarmenn (= the men of a sát) | the spies | the men in hiding, lying in wait |
 | bjóða fǫruneyti sitt | offer company their | offer to go with |
+| loðólpa, loðkápa | shaggy-coat, shaggy-cloak | shaggy fur, fur cloak |
+| klif | cliff | cliff (kleif stays “steep climb”) |
+| einstígi | one-man-path | path for one man, narrow path |
+| hamarr, berg | crag, rock | crag, rock |
+| manngjǫld | man-payments | wergild |
+| hálfr þriði tøgr | half the third ten | twenty-five |
+| hellusteinn, bastlína | flat-stone, bast-line | flat stone, bast rope |

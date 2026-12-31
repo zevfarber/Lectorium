@@ -1254,3 +1254,14 @@
 - «посерёдъ зала»: read as the genitive of залъ. The forms всколыха́ется and при́былъ, and the stresses of the glossary, were not looked up.
 - For the voice, when audio is resumed: «сбѣгала» is сбе́гала; «на̀ море» and «калена̀я» have a stress that `say` does not show.
 - sivko-burko-1, -2 and kosoruchka-1, -2 are still passed over (entry of 2026-12-26; Zev was notified on 2026-12-28).
+
+## 2026-12-31 · dva-ivana-dva-soldatskikh-syna-4 (Part VII no. 39): established and published
+- «прямо» (p. 286): a heavy round dot stands over the о. Both readers took it for a blot, the accents here being slanted; a damaged grave is not wholly excluded. The mark under «на Ивана» (p. 286) is taken for a speck.
+- «наѣлся-напился» (p. 285): the hyphen stands at the end of a line; kept as the word’s own, as in part 3.
+- «смерти напрасныя»: translated ‘a death we had not deserved’; the note gives ‘sudden’ too.
+- «сними съ себя … платочикъ»: it may be a kerchief she wears; “handkerchief” is kept, and the note says so.
+- The stresses до́красна / докрасна́ were not looked up.
+- The glossary entries «на», «до», «красна» and «то» are too long to broaden for the uses here («на четвертые сутки», «на полъ-аршина», «до красна», «про то»); the notes explain them.
+- mt-overrides.json gives «басурманскія» as басурманские; in the Ilya Muromets tale it seems to be an old genitive singular, like «напрасныя» here. Noticed only; not checked and not changed.
+- For the voice, when audio is resumed: «сбѣгала» is сбе́гала; «на̀ море», «на̀ щеку», «за̀ руку» and «дѣ̀вицѣ» have a stress that `say` does not show.
+- sivko-burko-1, -2 and kosoruchka-1, -2 are still passed over (entry of 2026-12-26; Zev was notified on 2026-12-28).

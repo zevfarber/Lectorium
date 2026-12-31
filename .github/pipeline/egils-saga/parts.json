@@ -964,8 +964,11 @@
    "group": "The Saga",
    "file": "egils-saga-047.json",
    "establish": true,
-   "status": "todo",
-   "after": "af honum ván enna mestu afarkosta”."
+   "status": "established",
+   "after": "af honum ván enna mestu afarkosta”.",
+   "name": "Egill comes home to Iceland",
+   "closing": "þau lengi at Mosfelli.",
+   "sha256": "5e0374359d619c9acdd3553afb70b702a444c5af52b62a9a3cb709b8b8eb9941"
   },
   {
    "id": "egils-saga-048",
@@ -981,7 +984,8 @@
    "group": "The Saga",
    "file": "egils-saga-048.json",
    "establish": true,
-   "status": "todo"
+   "status": "todo",
+   "after": "þau lengi at Mosfelli."
   },
   {
    "id": "egils-saga-049",

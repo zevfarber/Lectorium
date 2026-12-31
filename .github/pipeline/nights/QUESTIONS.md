@@ -7879,3 +7879,10 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Readings with a second possibility, each given in a note: P2117L10 نسيت ('have I forgotten' or 'has she forgotten'); P2118L05 الخلق ('bodily form' or, read khuluq, 'character').
 - The shared entry نَسِيتُ carried a remark about another night's sentence ('printed twice, see the note'); it was removed.
 - Nothing falls under §0a. No advisory. Nothing waits on the owner.
+
+## Night 728 (P2118L19–P2121L18, published 2026-12-31, unattended)
+- Drafted by the run itself in one slice of 68 lines, not by several helpers. Reviewed once by a helper, who read the Arabic before the draft; its six points, on the English and the notes, were applied. The page images were not opened again.
+- No emend.json entries. P2119L12 خبأك is kept, though the usual word is مخبأك and an م may have been lost; the note says so.
+- Kept as printed: P2119L09 فلوا عطي (for فلو اعطي, glossed in two keys, as with لوا نتبهوا in an earlier night), and the run-together بماجرى, كيسافيه, ماهو, لاتطاق, ولابد, لابأس, ماكان.
+- P2121L08 لساني تحت قدمي ('my tongue is beneath my foot') is an obscure saying; the note offers a likely sense only. The note on سواقين (drivers of the water-wheel beasts) is likewise a likely sense. Neither was looked up.
+- Nothing falls under §0a. No advisory. Nothing waits on the owner.

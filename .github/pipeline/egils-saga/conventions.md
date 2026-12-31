@@ -206,6 +206,11 @@ Egill's verses are the heart of the book. Give them time: prose order, kennings,
 | Limafjǫrðr, Háls | as in the Norse nominative (note: the Limfjord and its eastern mouth) |
 | Frísir | the Frísir (note: Frisians) |
 | Svíaveldi | `l` Svíaveldi; `i` Sweden |
+| Ármóðr skegg; Ármóþe (verse) | Ármóðr Beard; Ármóðr |
+| Arnaldr, Þorfinnr (the farmer at Eiðaskógr) | as in the Norse (this Þorfinnr is not Þorfinnr the Hard) |
+| Eið (Eiða, gen. pl.) | Eið (note: = Eiðaskógr) |
+| Hildr horna (verse) | `l` the Hildr of horns; `i` the lady of the drinking horns |
+| Ekkill, Laufi, Ullr (in verse) | names kept in `l`, the sense in `i`; explained in the note |
 
 Place names stand in the Norse nominative in `l` and `i` (Firðafylki, Gaular, Mœrr, Norðmœrr, Sunnmœrr, Raumsdalr, Naumudalr, Þrándheimr, Vík).
 
@@ -569,3 +574,21 @@ Place names stand in the Norse nominative in `l` and `i` (Firðafylki, Gaular, M
 | forsending | death-errand | deadly errand |
 | órífligr | unrewarding | unrewarding |
 | farargreiði | journey-provision | provision for the journey |
+| sleði | sledge | sledge |
+| kafhlaup | deep-plunge | sinking deep into the snow |
+| skógarháls, háls | wooded-ridge, ridge | wooded ridge, ridge |
+| annat skeið | every second stretch | at every second step |
+| kleif, kjarrskógr | steep-climb, brushwood | steep climb, wood full of brush |
+| mannfœrð | men-going | the going on foot |
+| beini | hospitality | hospitality |
+| askr, skyraskr | bowl, skyr-bowl | bowl, skyr bowl |
+| þverpallr | cross-bench | cross-bench |
+| enn óœðri bekkr | the less-noble bench | the lower bench |
+| sending (at table) | portion | portion of meat |
+| einmenningr | single-drinking | drinking singly |
+| dýrshorn | animal-horn | (drinking) horn |
+| verða at undrum | become for wonders | make a spectacle of oneself |
+| drykkjustofa | drinking-room | drinking room |
+| við raust | with voice | in a loud voice |
+| kneyfa (af) | empty (off) | empty |
+| kornhlaða | corn-barn | barn |

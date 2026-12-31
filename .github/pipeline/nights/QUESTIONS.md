@@ -7848,3 +7848,11 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - The identity of the 'five elders' (P2107L01) and the raven as the bird of parting are from general knowledge and were not looked up.
 - Nothing falls under §0a. No advisory.
 - Nothing waits on the owner.
+
+## Night 725 (P2110L01–P2113L07, published 2026-12-31, unattended)
+- Drafted by the run itself in one slice of 75 lines, not by several helpers. Reviewed once by a helper, who read the Arabic before the draft; its five points, all on the English or the notes, were applied. The page images were not opened again.
+- Misprints corrected (emend.json, 4 entries): P2110L01 اللية (الليلة); P2110L22 استريخ (استريح); P2111L12 غلى (على); P2111L17 وتقغدنا (وتقعدنا).
+- Kept as printed: P2112L04 خاروف (the everyday form of خروف, with a note); P2113L05 يدعون اليّ for يدعون لي (with a note); P2112L10 سيدى and P2112L12 لى without a note.
+- قصر in the garden is 'palace' in the literal line and 'pavilion' in the idiomatic one.
+- The notes on Baalbek cloth and on the 'cool eye' are from general knowledge and were not looked up.
+- Nothing falls under §0a. No advisory. Nothing waits on the owner.

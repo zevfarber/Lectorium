@@ -7820,3 +7820,12 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - The Qurʾān reference in the notes (11:72) and the explanations of farāʾiṣ, qarqaf and the Ḥaṭīm are from general knowledge and were not looked up.
 - Nothing falls under §0a. No advisory.
 - Nothing waits on the owner.
+
+## Night 723 (P2100L14–P2104L02, published 2026-12-31, unattended)
+- Drafted by the run itself in one slice of 77 lines, not by several helpers. Reviewed once by a helper, who read the Arabic before the draft; all four of its points were applied. The page images were not opened again.
+- Misprints corrected (emend.json, 6 entries), all ي for ى: P2101L08 اهني and P2101L09 الوري in pointed verse; P2101L13 طوي; P2101L15 علي; P2103L04 علي (twice).
+- Kept as printed and explained in the notes: P2101L10 عَزَمَتْمُ (ʿazamtumu); P2102L09 اَنَّهُ (innahu); P2102L19 وَاَجْفَانِ (ajfānu); P2102L22 اِطْمَاعَ (perhaps aṭmāʿ); P2102L14 شي; P2103L23 الّا (a-lā). P2100L14 الثالثه is kept without a note.
+- Two readings: P2101L07 تَهَدَّدُوْنِيْ is taken as 'you threaten me', with the command 'threaten me!' in the note; P2101L11 مَجْبُوْرُ is translated 'constrained', with 'comforted' in the note.
+- P2103L02 غسيل يدك, 'the washing of your hand', is explained as a modest name for a gift; that is a guess from the context, and the note says 'seems'.
+- Nothing falls under §0a. No advisory.
+- Nothing waits on the owner.

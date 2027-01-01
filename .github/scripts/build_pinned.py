@@ -87,9 +87,9 @@ USAGE_FILE = "audio/_tts-usage.json"
 FAMILIES = ("Chirp", "Neural2", "Wavenet", "Standard")
 FREE_CHARS = {"Chirp": 1000000, "Neural2": 1000000, "Wavenet": 4000000, "Standard": 4000000}
 USD_PER_MILLION = {"Chirp": 30.0, "Neural2": 16.0, "Wavenet": 4.0, "Standard": 4.0}   # Wavenet $4/M: matches the Oct and Nov 2026 bills (Zev chose the fix, 2026-12-06)
-# Zev, 2026-12-23: at most US$20 a month on the bill. Bills run about 8% above this count (tax), and a cancelled
-# run's characters are never counted, so the count stops at $17. Raise it only on Zev's word.
-MONTHLY_BUDGET_USD = 17.0
+# Zev, 2026-12-23: at most US$20 a month. Zev, 2027-01-01: the count stops at $20 before tax (bills run about
+# 8% above this count, so about $21.50 on the bill). Raise it only on Zev's word.
+MONTHLY_BUDGET_USD = 20.0
 BUDGET_BY_MONTH = {"2026-10": 75.0, "2026-12": 98.0}   # Dec 2026: closed at what was already spent when voicing was paused on 12-23
 # Pacing starts in November 2026: October's raise to $75 is meant to be spent at once on the backlog.
 PACED_FROM = "2026-11"

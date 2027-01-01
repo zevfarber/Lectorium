@@ -7933,3 +7933,10 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - The Qurʾān reference in the notes (2:156) is from general knowledge and was not looked up.
 - A copy of the unreviewed draft was pushed to the branch claude/zen-hopper-ahwx7t during the run; main has the reviewed text, and the branch can be deleted.
 - Nothing falls under §0a. No advisory. Nothing waits on the owner.
+
+## Night 733 (published 2027-01-01, unattended)
+
+- **Corrected misprint:** P2134L06 راجغون (راجعون).
+- **Doubtful, kept as printed:** P2134L16–17 عدوا جميع الدركات, read ʿaddaw, "they passed", with darakāt as the entry halls behind a gate (dirkāh) rather than "steps down"; the note says so. P2135L01 فقعد فى الجب: a pit not mentioned before, taken as the dark hiding place; noted.
+- **Verse, printed vowels kept:** P2135L21 حَتى (no shadda); P2136L02 فَاَعْتَنَقْنَا (a stray a over the alif; noted).
+- Nothing skipped. Nothing waits on the owner.

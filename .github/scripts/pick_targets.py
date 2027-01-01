@@ -153,6 +153,7 @@ BASELINE_BACKFILL_PER_RUN = 4
 # spending; these only bound one run's length (about 2 minutes a long story) well under the 6-hour limit.
 MISSING_PER_RUN = 40   # pinned stories with no audio, per sweep
 PLAIN_PER_RUN = 60     # build_audio.py stories with no audio (Nights etc.), per sweep
+CHIRP_PER_RUN = 20     # of those, in a Chirp voice: free but only 1M characters a month, so they must not fill the run
 GREEK_ALONGSIDE = 10   # of those, kept for Greek stories further down the order (see main)
 BEOWULF_ALONGSIDE = 3  # Beowulf parts without audio ride along every sweep, in poem order (2026-10-12)
 
@@ -368,6 +369,10 @@ def missing_audio():
                 d = json.load(open(f, encoding="utf-8"))
                 if d.get("langCode") in VOICE_LANGS or (not d.get("langCode") and d.get("language") in VOICE_LANGUAGES):
                     _PLAIN.add(sid)
+                    if d.get("langCode") not in (None, "", "he-IL") or d.get("language") in ("Old Spanish", "Ugaritic"):
+                        _CHIRP.add(sid)
+                elif d.get("language") in GEMINI_LANGUAGES and not _gemini_on():
+                    out.pop()        # build_gemini.py is switched off: it would only hold a place in the run
             except Exception:
                 pass
     # Stories voiced by build_audio.py (Chirp and the other per-language voices) go first (2026-12-08):
@@ -376,6 +381,12 @@ def missing_audio():
     return sorted(out, key=lambda x: (x not in _PLAIN, _order(x)))
 
 
+def _gemini_on():
+    import build_gemini
+    return build_gemini.ENABLED
+
+
+_CHIRP = set()   # of _PLAIN, the ones read by a Chirp voice
 _PLAIN = set()   # filled by missing_audio's story_id calls: ids voiced by build_audio.py, not pinned
 
 
@@ -410,7 +421,8 @@ def main():
         # Stories voiced by build_audio.py come first and all of them are taken (PLAIN_PER_RUN); then the
         # pinned backlog. Greek has a second free pool (Neural2) that Latin and Russian cannot use, so a
         # few Greek stories ride along even while the Latin backlog is ahead of them in the order.
-        plain = [x for x in ids if x in _PLAIN][:PLAIN_PER_RUN]
+        chirp = [x for x in ids if x in _CHIRP][:CHIRP_PER_RUN]
+        plain = chirp + [x for x in ids if x in _PLAIN and x not in _CHIRP][:PLAIN_PER_RUN - len(chirp)]
         pinned = [x for x in ids if x not in _PLAIN]
         head = pinned[:MISSING_PER_RUN - GREEK_ALONGSIDE]
         greek = [x for x in pinned[len(head):] if x.startswith(("aesop-", "odyssey-", "iliad-"))][:GREEK_ALONGSIDE]

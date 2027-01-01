@@ -100,7 +100,9 @@ PACED_FROM = "2026-11"
 # by day d of a D-day month, at most capacity * d / D characters may have been sent. Unused allowance
 # carries forward within the month. A story that does not fit today is skipped and recorded under
 # "paced" (routine, not a warning); the next run retries it. The hard monthly budget still applies.
-# Chirp voices (build_audio.py: modern languages, small, mostly free) are not paced, only capped.
+# Chirp voices (build_audio.py: Arabic, Russian and others) get their own pace from 2027-01-01: new texts stay
+# inside Chirp's free characters, released evenly by day, so the dollars go to WaveNet, where one buys 7 times
+# as much. Unpaced, the Arabic and Russian backlog would have spent the whole US$17 in January's first days.
 PACED_FAMILIES = ("Neural2", "Wavenet")
 
 
@@ -130,6 +132,10 @@ def paced_used():
 def over_pace(voice, need):
     if _month() < PACED_FROM:
         return False
+    if _family(voice) == "Chirp":
+        t = _now()
+        share = min(1.0, t.tm_mday / calendar.monthrange(t.tm_year, t.tm_mon)[1])
+        return used_this_month(voice) + need > 0.97 * FREE_CHARS["Chirp"] * share
     return _family(voice) in PACED_FAMILIES and paced_used() + need > paced_allowance()
 
 
@@ -184,8 +190,7 @@ def block(sid, voice, need, kind="blocked"):
     os.makedirs(os.path.dirname(USAGE_FILE), exist_ok=True)
     json.dump(u, open(USAGE_FILE, "w", encoding="utf-8"), indent=1, sort_keys=True)
     if kind == "paced":
-        print("PACE: %s waits; today's allowance is %d characters, %d used this month, it needs %d"
-              % (sid, paced_allowance(), paced_used(), need))
+        print("PACE: %s waits for a later day's share; it needs %d characters (%s)" % (sid, need, voice))
     else:
         print("BUDGET: %s skipped; voicing it would bring this month to US$%.2f (budget US$%.2f)"
               % (sid, month_cost(voice, need), budget()))

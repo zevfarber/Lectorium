@@ -7918,3 +7918,10 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - **Still a little unsure, left as both readers had it:** P2132L05 به (the ه is deformed, a little like د); P2132L16 تتخضع (an extra dot under the first tooth); P2134L21 فى (the dots may have merged into the tail); P2135L21 اِجْلَالًا (a small upright beside the first fatha, taken as stray type); P2136L16 a mark like "!" after يطلع, left out as stray; P2137L01 the second طلعتك (a speck above the ط).
 - **Kept as printed, for the publishing runs to judge:** P2130L01 وَجَلَّي; P2131L15 كَالصَّبْحِ; P2131L20 بِطيْفِ; P2132L23 جلة (sense حلة); P2133L13 يروعتي (sense يروعني); P2134L06 راجغون (sense راجعون); P2136L02 فَاَعْتَنَقْنَا; P2136L12 فَمَارَ اعَنِيْ (sense فَمَا رَاعَنِيْ); P2136L14 كُنُتُ; P2136L18 وزيرة (sense وزيره); P2137L16 المفناج (sense المفتاح); P2137L19 القفيز.
 - Running heads are not transcribed. Nothing waits on the owner.
+
+## Night 731 (published 2027-01-01, unattended)
+- **Misprint corrected:** P2128L03 وضارت (وصارت).
+- **Kept as printed, with a note:** P2127L17 فَافْتَنَتْ, read fa-aftanat; it is one syllable too long for the metre and may be a slip, perhaps for فأفنت, but that is a guess. P2130L01 وَجَلَّي غَيْهَبُ (ghayhaba would be regular). P2128L02 خبأه, as in Night 728. P2130L02 قِوَامٌ (usually qawām). P2129L12 كلو احد, wrongly divided. P2127L11 مشيا and P2129L07 اقبلا, masculine for two women; P2129L16 اغتنموا, masculine plural to the slave girls.
+- **Least certain translation:** the second half of P2130L06 (ما بين مفترق فيها ومتفق). The note tells the reader it is only one way to take it.
+- The Qurʾān references in the notes (12:44; chapters 113 and 114) are from general knowledge and were not looked up.
+- Nothing falls under §0a. No advisory. Nothing waits on the owner.

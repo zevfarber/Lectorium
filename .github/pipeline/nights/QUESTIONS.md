@@ -7903,3 +7903,11 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - P2123L02 قد تفرجنا is past though they have not yet gone in; translated as past, and the note offers two likely senses.
 - The note on 'mischief in the land' (P2122L23) says it has the ring of the Qurʾān; that is from general knowledge and was not looked up.
 - Nothing falls under §0a. No advisory. Nothing waits on the owner.
+
+## Night 730 (P2124L15–P2127L08, published 2027-01-01, unattended)
+- Drafted by the run itself in one slice of 60 lines, not by several helpers. Reviewed once by a helper, who read the Arabic before the draft; its eleven points, on one misread word, the English, the notes and the glossary, were applied. The page images were not opened again.
+- One misprint corrected (`emend.json`): P2126L21 للرحال for للرجال.
+- Kept as printed, each with a note: P2125L17 هذالشيء (read هذا لشيء, 'this is surely a thing'); P2126L11 وَأٰخِرُ هَامُرُّ (wrongly divided for وَأٰخِرُهَا مُرُّ); P2127L01 يتمشيان, masculine for two women. Kept without a note: P2125L06 شيأ.
+- P2127L06 مغمي is read maghmī; it may instead stand for مغمى (mughman), which means the same. The note says so.
+- The Qurʾān reference in the note on هذالشيء (11:72) also stands in Night 722; it and the note on guardian angels are from general knowledge and were not looked up.
+- Nothing falls under §0a. No advisory. Nothing waits on the owner.

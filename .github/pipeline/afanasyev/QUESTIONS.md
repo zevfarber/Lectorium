@@ -1285,3 +1285,11 @@
 - «на дворъ — я простужусь»: the note adds, as possible only, that asking to go out to the yard was also a modest way of saying one had to relieve oneself. That is ours, not Afanasyev’s.
 - «попадьею» now has the modern form попадьёю for every tale. chudesnaya-dudka, already published, has the old form попадьею and would change if it were built again; not touched.
 - sivko-burko-1, -2 and kosoruchka-1, -2 are still passed over (entry of 2026-12-26; Zev was notified on 2026-12-28).
+
+## 2027-01-01 · razboyniki-2 (Part I no. 8): established and published
+- «нѣтъ ничего не видать!» (p. 59) has no comma. Read as "No, there’s nothing to be seen!"; the other division ("there is nothing, one sees nothing") is in the note. The print is kept, not treated as a misprint.
+- Marks taken for specks or blots: over «Посмотрѣлъ» (p. 59), which looks like a grave but would be a wrong stress; over «видитъ», «мной», «она» (p. 60); over «похватали» (p. 61).
+- «жива ли-здорова» (p. 61) keeps its odd hyphen; the modern form is «ли здорова».
+- «сила» in «съ нами крестная сила» could not be broadened in the glossary: the published entry already has 257 of 260 characters. The sense stands in the new entry «крестная» and in the note.
+- Inferences, worded as such in the notes: the whips, the blood on the knife, the wedding clothes, the priest’s fear of an unclean spirit, and «спряталъ» as ‘had already hidden’.
+- sivko-burko-1, -2 and kosoruchka-1, -2 are still passed over (entry of 2026-12-26; Zev was notified on 2026-12-28).

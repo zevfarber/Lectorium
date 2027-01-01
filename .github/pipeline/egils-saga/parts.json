@@ -1061,8 +1061,11 @@
    "group": "The Saga",
    "file": "egils-saga-052.json",
    "establish": true,
-   "status": "todo",
-   "after": "þeir hǫfðu hvárirtveggju alvæpni."
+   "status": "established",
+   "after": "þeir hǫfðu hvárirtveggju alvæpni.",
+   "name": "Old friends at the assembly",
+   "closing": "at þar yrði til tíðenda.",
+   "sha256": "0c8bc140008ae328811400bb6d8355498a835a38181b9b4e5e28613437bcdbb6"
   },
   {
    "id": "egils-saga-053",
@@ -1079,7 +1082,8 @@
    "group": "The Saga",
    "file": "egils-saga-053.json",
    "establish": true,
-   "status": "todo"
+   "status": "todo",
+   "after": "at þar yrði til tíðenda."
   },
   {
    "id": "egils-saga-054",

@@ -55,7 +55,7 @@
 | egils-saga-049 | Einarr Scale-Clang and the shield | chapter 78 (part 2 of 2), pp. 262–266 | published |
 | egils-saga-050 | The grazing at Staksmýrr | chapters 79–80, pp. 267–273 | published |
 | egils-saga-051 | The summons over the slaves | chapter 81 (part 1 of 2), pp. 273–277 | published |
-| egils-saga-052 |  | chapter 81 (part 2 of 2), pp. 277–280 | todo |
+| egils-saga-052 | Old friends at the assembly | chapter 81 (part 2 of 2), pp. 277–280 | established |
 | egils-saga-053 |  | chapters 82–83, pp. 280–284 | todo |
 | egils-saga-054 |  | chapter 84, pp. 284–288 | todo |
 | egils-saga-055 |  | chapters 85–86, pp. 288–294 | todo |

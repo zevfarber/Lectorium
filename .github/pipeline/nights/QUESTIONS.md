@@ -7940,3 +7940,12 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - **Doubtful, kept as printed:** P2134L16–17 عدوا جميع الدركات, read ʿaddaw, "they passed", with darakāt as the entry halls behind a gate (dirkāh) rather than "steps down"; the note says so. P2135L01 فقعد فى الجب: a pit not mentioned before, taken as the dark hiding place; noted.
 - **Verse, printed vowels kept:** P2135L21 حَتى (no shadda); P2136L02 فَاَعْتَنَقْنَا (a stray a over the alif; noted).
 - Nothing skipped. Nothing waits on the owner.
+
+## PDF 2160–2167 (pp. 2138–2145, vol. 3 pp. 529–536, archived 2027-01-01, unattended)
+- **Two readings, one helper per page for each, neither seeing the other.** A program found 6 differences, two of them only a matter of where the shadda of لّا is encoded. Both readers start from the same machine draft, so a third helper settled the other 4 and also read every line of the agreed text against the page bands. Only our own scan was used.
+- **Corrected in agreed text (4):** P2139L17 الّا (medium; both readers had a kasra under the alif, taken as stray type); P2141L11 جرى (medium; no dots, only a spur); P2141L17 فى امر (medium; the same); P2144L15 شهرزاد (set as one word).
+- **Differences:** P2138L17 يديك (medium; a faint chip over the د); P2139L05 اذابها; P2141L18 رهو; P2145L15 شيء. No low verdicts.
+- **Still a little unsure, left as both readers had it:** P2145L14 اذخره (the dot of the ذ is not clean; ادخره is possible); P2144L08 فانك (a smudge beside the dot); P2145L11 a blob inside واريد, taken as dirt; P2141L15 a stray mark after the second الارض, left out.
+- **Kept as printed, for the publishing runs to judge:** P2138L16 قوجدتها (sense فوجدتها); P2140L20 الجيام (sense الخيام); P2141L18 رهو (sense وهو); P2142L06 حيت (sense حيث); P2143L04 بناج (sense بتاج); P2143L21 النفرس (sense النفوس); P2140L15, L23 and P2141L02 الي (sense الى); P2143L23 بالرضي; P2138L09 and P2145L11 شيأ.
+- Two readers (one on PDF 2160, one on PDF 2163) had left out the asterisks printed in the prose; each put them back from the images, and both readings then agreed on every one.
+- Running heads are not transcribed. Nothing waits on the owner.

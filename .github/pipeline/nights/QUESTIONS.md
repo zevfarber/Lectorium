@@ -7996,3 +7996,11 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - **Least certain readings:** P2148L18–19, who embraces and thanks whom at the parting; P2150L04, read takallaftu … waṣaltu, "I had spent", rather than "she cost"; P2147L21 فرح, taken as "wedding". The notes on the first two give the other reading. P2149L11 لم ير is read as a passive (yura), without a note.
 - Drafted by the run itself, reviewed once by a helper who read the Arabic before the draft; its five required corrections and six of its seven optional ones were applied. The page images were not opened again, and no dictionary was opened.
 - Nothing falls under §0a. No advisory. Nothing waits on the owner.
+
+## PDF 2176–2183 (pp. 2154–2161, vol. 3 pp. 545–552, archived 2027-01-01, extra run, unattended)
+- **Two readings, one helper per page for each, neither seeing the other.** A program found 5 differences. Both readers start from the same machine draft, so a third helper settled the differences and read every line of the agreed text against the page bands. Only our own scan was used. On the first four pages the readers' treatment of the prose stars and the small alif was brought into line with the earlier archives after their first draft (the stars by the readers themselves; the small alif over a final ى in prose dropped by script, on all eight pages), so those do not appear among the differences.
+- **Corrected in agreed text (1):** P2158L05 افواهيهم → افواههم (medium). The helper left it as a doubt; the run looked at the enlargement and sees two ه forms and a م, with no tooth or dots for a ي.
+- **Differences:** P2154L03 أٰخرها (high); P2154L10 and L21 فى, the first in each line (medium); P2155L08 واضطرب (medium; worn ض); P2156L23 البر (medium; broken ر that looks like ز). No low verdicts.
+- **Still a little unsure, left as both readers had it:** P2155L22 نبكي (first letter worn, could be ف); P2159L10 شهرزاد as one word (narrow gap; P2157L01 and P2161L21 have two words); P2160L12 ففض (the dot is broad).
+- **Kept as printed, for the publishing runs to judge:** P2155L14 خمسن (sense خمس); P2154L09 اَنْقلب with its marks; P2160L19 نأيتك (sense نأتيك); P2159L13 ما اسمي; P2161L06 شَفِيْتُ and بِسُعْدىٰ; P2161L07 لِلَمُتَقَدِّمِ.
+- Running heads are not transcribed (PDF 2183's runs over two lines). Nothing waits on the owner.

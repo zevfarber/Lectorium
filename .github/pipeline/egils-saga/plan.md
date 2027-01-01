@@ -52,7 +52,7 @@
 | egils-saga-046 | The ambush in Eiðaskógr | chapters 74–75, pp. 244–250 | published |
 | egils-saga-047 | Egill comes home to Iceland | chapters 76–77, pp. 250–255 | published |
 | egils-saga-048 | Egill and his daughter Þorgerðr | chapter 78 (part 1 of 2), pp. 255–261 | published |
-| egils-saga-049 |  | chapter 78 (part 2 of 2), pp. 262–267 | todo |
+| egils-saga-049 | Einarr Skálaglamm and the shield | chapter 78 (part 2 of 2), pp. 262–266 | established |
 | egils-saga-050 |  | chapters 79–80, pp. 267–273 | todo |
 | egils-saga-051 |  | chapter 81 (part 1 of 2), pp. 273–277 | todo |
 | egils-saga-052 |  | chapter 81 (part 2 of 2), pp. 277–280 | todo |

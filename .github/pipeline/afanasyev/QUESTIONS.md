@@ -1331,3 +1331,11 @@
 - What the notes say of the epic songs (the crimson elm in Kirsha Danilov, the pilgrim, the skull, the stone, Volkh) is general knowledge, not looked up. The collector Ogaryov is not identified.
 - Stresses not confirmed: Вами́льфа, Угрю́мище, стари́шша, повы́хватать.
 - sivko-burko-1, -2 and kosoruchka-1, -2 are still passed over (entry of 2026-12-26; Zev was notified on 2026-12-28).
+
+## 2027-01-01 · marko-bogatoy-i-vasily-bezschastnoy-1 (Part I no. 13): published; marko-bogatoy-i-vasily-bezschastnoy-2: established (extra run)
+- The tale is cut at the paragraph «Пожилъ Марко съ зятемъ» (p. 84). The later parts’ `order` numbers in parts.json moved up by one.
+- «Безсчасной» without its т is the folk form: the modern line keeps Бессчасной, and only the bracketed «Безсчас(т)ной» has бессчастной. Part 2 has the short form too.
+- «запречь» → запрячь is treated as spelling.
+- Part 2, for the drafter: «ты ни за данью сюда присланъ» (p. 86) is clear in the print where не is expected; it is kept in the source file, and whether to correct it (emend.json) is still to be decided. «попался» (p. 87) is read with п though the first letter, filled with ink, looks like н. A thin tick over the second ы of «вырыгни» (p. 87) is taken for a speck.
+- Not looked up: the stress of ключарёмъ and «поровнялись»; what the «скотная изба» was used for (the note words it as a guess). What the notes say of the letter that orders its bearer’s death, naming before baptism, soap vats and hanging cradles is general knowledge.
+- sivko-burko-1, -2 and kosoruchka-1, -2 are still passed over (entry of 2026-12-26; Zev was notified on 2026-12-28).

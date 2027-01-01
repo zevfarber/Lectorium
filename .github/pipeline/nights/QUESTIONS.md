@@ -7981,3 +7981,10 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - **Kept as printed, for the publishing runs to judge:** P2146L11 حيٰوة but P2147L21 حيوٰة (the small alif stands over a different letter); P2146L14 بالغه (sense بالغة); P2147L05 علي and P2147L08 الي (sense على, الى); P2147L15 وهني; P2148L23 الذعيش (sense الذ عيش); P2150L05 ألاف beside أٰلاف in L06; P2151L21 ففسه (sense نفسه); P2149L18 كَلَفْتُ and بهَا.
 - The tale of Ardashīr and Ḥayāt al-Nufūs ends at P2149L02; a new tale opens at P2149L03 (ومما يحكى ايضا), King Shahrimān and the sea-girl Jullanār. That is inside Night 738.
 - Running heads are not transcribed. Nothing waits on the owner.
+
+## Night 737 (published 2027-01-01, extra run, unattended)
+- **Misprint corrected:** P2145L13 الشديد (السديد). The run looked at the page: the print does have the three dots. The helpers differed: the drafter kept it as doubtful, the reviewer wanted it corrected, because الرأي السديد is the set phrase in the published nights (also in Night 734 of this tale). Corrected.
+- **Kept as printed:** P2146L14 بالغه; P2146L13 جهتى; P2145L11 شيأ; P2146L20 شهر زاد, set as two words.
+- **Least certain readings:** P2145L03 لم يقدر, taken of what is to come; P2145L17 ورد له الجواب, read as an order (rudda); P2146L08 شكر الملك ذلك الغلام, the king taken as the one who thanks; P2146L16 بالاختيار الى نفسها, loosely joined. The notes tell the reader. P2145L20 ضياعه is read ḍiyāʿihi, "his estates"; that has no note.
+- Drafted by four helpers over separate slices, reviewed once by a fifth who read the Arabic before the draft; its required and optional points were applied. Apart from P2145L13 the page images were not opened again, and no dictionary was opened. The remark on Ḥanafī law in the notes is from general knowledge.
+- Nothing falls under §0a. No advisory. Nothing waits on the owner.

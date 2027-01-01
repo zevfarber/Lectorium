@@ -7956,3 +7956,11 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - **Least certain readings:** P2137L19 القفيز, some fastening of a door (a guess from the scene; no dictionary was opened); the end of P2136L14 (قَدْ اَحَقَّ وَاَوْجَبَا); P2136L16 ولم يطلع عليها, read yaṭluʿ; P2137L09 لمقتضى ذلك. The notes tell the reader.
 - Drafted by four helpers over separate slices, reviewed once by a fifth who read the Arabic before the draft; its nine points were applied. The page images were not opened again. The Qurʾān references (32:8; 77:20) are from general knowledge and were not looked up.
 - Nothing falls under §0a. No advisory. Nothing waits on the owner.
+
+## Night 735 (published 2027-01-01, extra run, unattended)
+- **Misprints corrected:** P2140L20 الجيام (الخيام); P2141L18 رهو (وهو).
+- **Kept as printed, with a note:** P2141L13 نسائكم (Classical نساءكم); P2141L12 بمحظور, sense uncertain, perhaps near محذور; P2141L18 مقطوف اللون (the usual word is مخطوف). Kept without a note: الي for الى (P2140L15, L23; P2141L02).
+- **Least certain readings:** P2139L15 محضر سوء, taken of the vizier, a bad counsellor; P2139L16 يحتاج للكذب, taken as "is bound to lie"; P2140L03 ذيل ثوبه, whose robe is not said; P2141L11 أٰخذه وارتحل, read as first person. The notes tell the reader.
+- الملك الاعظم is "the Greatest King" in both places (P2139L13, P2141L09).
+- Drafted by four helpers over separate slices, reviewed once by a fifth who read the Arabic before the draft; its nine edits were applied. The page images were not opened again, and no dictionary was opened: the remarks on idioms in the notes (ḥasan al-maḥḍar, makhṭūf) are from general knowledge.
+- Nothing falls under §0a. No advisory. Nothing waits on the owner.

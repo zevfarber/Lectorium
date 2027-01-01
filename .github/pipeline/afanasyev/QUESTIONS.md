@@ -1347,3 +1347,11 @@
 - The village is given as Gavrilovo; «Гавриловѣ» would also fit Gavrilov. Stresses not confirmed: вы́рыгнуть, Гаври́лово, Я́шеров.
 - Shared overrides: «наростетъ» is нарастёт, like выростетъ → вырастет; the older ростетъ → ростёт is the odd one out and was not touched.
 - sivko-burko-1, -2 and kosoruchka-1, -2 are still passed over (entry of 2026-12-26; Zev was notified on 2026-12-28).
+
+## 2027-01-01 · fedor-tugarin-i-anastasiya-prekrasnaya-1, -2 (Part I no. 14): both parts established, part 1 published
+- Marks taken for specks, which someone else might read as accents: over «а на четвертый» (p. 89), over the н of «спины» (p. 92; «спины́» would be the right stress), «выпитала» (p. 92). «што-жъ ты» (p. 93): only a dot is left of the hyphen.
+- No correction in emend.json. Kept as printed and noted: «паадава́въ» with one д, «гаво́ра», «каже», «яжъ», «преставлю», «схватилъ», the comma after «Тугариномъ» (p. 91).
+- Afanasyev’s footnote on «ти» hangs in the print on «ти будимъ бицца» (p. 89); it is given at the first «ти» of the tale, as the validator asks.
+- Inferred, not looked up: the headwords посіда́ти (Ukrainian) for «пасѣдавши» and разгляда́ць (Belarusian) for «разглядавъ»; the stresses of воупасли, сюю and припудя (the entries say so).
+- Part 2, for the drafter: «въ великой пригодѣ» as in unit 29 of part 1. «Онъ» (p. 93) beside the usual «Іонъ»; «јонъ паѣхавъ и ставъ дажидацца» (p. 94) may repeat the verb before by mistake: keep the print and say so.
+- sivko-burko-1, -2 and kosoruchka-1, -2 are still passed over (entry of 2026-12-26; Zev was notified on 2026-12-28).

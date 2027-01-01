@@ -1082,8 +1082,11 @@
    "group": "The Saga",
    "file": "egils-saga-053.json",
    "establish": true,
-   "status": "todo",
-   "after": "at þar yrði til tíðenda."
+   "status": "established",
+   "after": "at þar yrði til tíðenda.",
+   "name": "Egill gives his judgment",
+   "closing": "ok var þat kyrt síðan.",
+   "sha256": "1bd6257c106cdef7ea55cd560c67ce5af96a50d6fc0e908b3b9956ecaa90a618"
   },
   {
    "id": "egils-saga-054",
@@ -1099,7 +1102,8 @@
    "group": "The Saga",
    "file": "egils-saga-054.json",
    "establish": true,
-   "status": "todo"
+   "status": "todo",
+   "after": "ok var þat kyrt síðan."
   },
   {
    "id": "egils-saga-055",

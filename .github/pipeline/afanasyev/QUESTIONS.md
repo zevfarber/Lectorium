@@ -1304,3 +1304,12 @@
 - The collector is «Н. Чернышевымъ» here (clear on p. 63), but «И. Чернышевымъ» in bayka-o-shchuke-zubastoy, from the same district. That page was not looked at again.
 - Stresses from knowledge, not looked up: бичева́, зе́нки. Left unmarked: шишморникъ, возлился.
 - sivko-burko-1, -2 and kosoruchka-1, -2 are still passed over (entry of 2026-12-26; Zev was notified on 2026-12-28).
+
+## 2027-01-01 · pravda-i-krivda-v1-1 (Part I no. 10): published; pravda-i-krivda-v1-2: established
+- The tale is cut at the paragraph «Ну што дѣлать? слѣпой съѣлъ кусочикъ хлѣпца» (p. 66). The later parts’ `order` numbers in parts.json moved up by one.
+- «ва гнѣвъ» (pp. 63, 64): a black spot between the words on p. 63 is taken for a risen space, not a hyphen.
+- Part 2, p. 66: «пайдешъ направо» and «пайдешъ па трапинки» could be read «найдешъ»; н and п look alike on that blurred page. Read by the sense. Also doubtful there: «образа;» (p. 67, blotted), «слятались» (p. 70); «царь атъ» (p. 68) has no hyphen, and the speech that ends «счастье!» (p. 69) has no closing mark.
+- «приворнуть» (unit 3): "pilfer" is a guess. «кабы» (3): purpose or wish. «за то ты правдивай» (43): read as зато ‘but then’; ‘because’ is possible. The notes say so. «папритчилась» (13): taken as impersonal.
+- «шолъ» is шёл only through `mtHere` in this tale: in odnobokoy-baran the same letters are the end of «взашолъ». Part 2 has «шолъ» too and needs `"mtHere": {"шолъ": "шёл"}`.
+- «мая правда!» is "the truth’s on my side!" here, not the house "I am right", to keep the play on правда.
+- sivko-burko-1, -2 and kosoruchka-1, -2 are still passed over (entry of 2026-12-26; Zev was notified on 2026-12-28).

@@ -2,7 +2,7 @@
 "flag_line": 0.15,
 "languages": {
 "Old Norse": {
-"texts": 400,
+"texts": 402,
 "clips": 164,
 "checked": 0,
 "flagged": 0,
@@ -92,7 +92,7 @@
 ]
 },
 "Sanskrit": {
-"texts": 630,
+"texts": 631,
 "clips": 6222,
 "checked": 6222,
 "flagged": 2744,
@@ -161,7 +161,7 @@
 },
 "Akkadian (Old Babylonian)": {
 "texts": 26,
-"clips": 376,
+"clips": 577,
 "checked": 0,
 "flagged": 0,
 "texts_done": 0,
@@ -217,7 +217,7 @@
 ]
 },
 "Arabic": {
-"texts": 787,
+"texts": 790,
 "clips": 23617,
 "checked": 23617,
 "flagged": 95,
@@ -243,7 +243,7 @@
 "texts": 412,
 "clips": 3918,
 "checked": 3918,
-"flagged": 504,
+"flagged": 503,
 "texts_done": 376,
 "texts_clean": 214,
 "groups": [
@@ -307,7 +307,7 @@
 ]
 },
 "Russian": {
-"texts": 287,
+"texts": 290,
 "clips": 2821,
 "checked": 2821,
 "flagged": 57,
@@ -4114,14 +4114,14 @@
 {
 "id": "hammurabi-laws-153-169",
 "language": "Akkadian (Old Babylonian)",
-"clips": 0,
-"group": "no-audio"
+"clips": 41,
+"group": "phoneme"
 },
 {
 "id": "hammurabi-laws-170-177",
 "language": "Akkadian (Old Babylonian)",
-"clips": 0,
-"group": "no-audio"
+"clips": 32,
+"group": "phoneme"
 },
 {
 "id": "hammurabi-laws-178-184",
@@ -4168,26 +4168,26 @@
 {
 "id": "hammurabi-epilogue-1",
 "language": "Akkadian (Old Babylonian)",
-"clips": 0,
-"group": "no-audio"
+"clips": 45,
+"group": "phoneme"
 },
 {
 "id": "hammurabi-epilogue-2",
 "language": "Akkadian (Old Babylonian)",
-"clips": 0,
-"group": "no-audio"
+"clips": 32,
+"group": "phoneme"
 },
 {
 "id": "hammurabi-epilogue-3",
 "language": "Akkadian (Old Babylonian)",
-"clips": 0,
-"group": "no-audio"
+"clips": 21,
+"group": "phoneme"
 },
 {
 "id": "hammurabi-epilogue-4",
 "language": "Akkadian (Old Babylonian)",
-"clips": 0,
-"group": "no-audio"
+"clips": 30,
+"group": "phoneme"
 },
 {
 "id": "aqhat-danel-vigil",
@@ -20042,6 +20042,24 @@
 "group": "no-audio"
 },
 {
+"id": "nights-729",
+"language": "Arabic",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "nights-730",
+"language": "Arabic",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "nights-731",
+"language": "Arabic",
+"clips": 0,
+"group": "no-audio"
+},
+{
 "id": "mabinogi-001",
 "language": "Middle Welsh",
 "clips": 0,
@@ -24631,10 +24649,10 @@
 "clips": 19,
 "group": "listened",
 "checked": 19,
-"flagged": 2,
-"broken": 0,
-"worst": 0.286,
-"mean": 0.064,
+"flagged": 1,
+"broken": 1,
+"worst": 0.185,
+"mean": 0.051,
 "done": true
 },
 {
@@ -27495,6 +27513,12 @@
 },
 {
 "id": "shiva-purana-236",
+"language": "Sanskrit",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "shiva-purana-237",
 "language": "Sanskrit",
 "clips": 0,
 "group": "no-audio"
@@ -34088,6 +34112,18 @@
 "group": "no-audio"
 },
 {
+"id": "egils-saga-048",
+"language": "Old Norse",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "egils-saga-049",
+"language": "Old Norse",
+"clips": 0,
+"group": "no-audio"
+},
+{
 "id": "neostorozhnoe-slovo",
 "language": "Russian",
 "clips": 0,
@@ -36026,6 +36062,12 @@
 "group": "no-audio"
 },
 {
+"id": "dva-ivana-dva-soldatskikh-syna-5",
+"language": "Russian",
+"clips": 0,
+"group": "no-audio"
+},
+{
 "id": "ivanko-medvedko",
 "language": "Russian",
 "clips": 0,
@@ -36063,6 +36105,18 @@
 },
 {
 "id": "vedma",
+"language": "Russian",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "razboyniki-1",
+"language": "Russian",
+"clips": 0,
+"group": "no-audio"
+},
+{
+"id": "razboyniki-2",
 "language": "Russian",
 "clips": 0,
 "group": "no-audio"

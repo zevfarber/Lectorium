@@ -1313,3 +1313,11 @@
 - «шолъ» is шёл only through `mtHere` in this tale: in odnobokoy-baran the same letters are the end of «взашолъ». Part 2 has «шолъ» too and needs `"mtHere": {"шолъ": "шёл"}`.
 - «мая правда!» is "the truth’s on my side!" here, not the house "I am right", to keep the play on правда.
 - sivko-burko-1, -2 and kosoruchka-1, -2 are still passed over (entry of 2026-12-26; Zev was notified on 2026-12-28).
+
+## 2027-01-01 · pravda-i-krivda-v1-2 (Part I no. 10): published (extra run)
+- Our own readings, worded as such in the notes: «таковище» as токовище, "gathering-ground"; «все на́ все» as "everything there was"; «изъ-за неё» as "from inside her"; «палозилъ» for полазилъ.
+- «падали» (unit 38) is подали; its а implies the stress пода́ли. The line for the voice cannot show that, so the voice may read «па́дали» ("were falling"): listen to this unit when the audio is made.
+- The folk beliefs in the notes of units 6, 16, 37 and 40 (the thundering spring, the gate icon and so on) are general knowledge, not taken from a source in this folder.
+- «пайдешъ» (p. 66) may be «найдешъ» on the blurred page; the notes say so.
+- «придешъ» is придёшь only through `mtHere`: in norka-zver-1 the same letters have a real hard ending. The new shared overrides in -шъ → -шь (увидишъ, помнишъ and others) would need `mtHere` in a later tale that has a hard ending there.
+- sivko-burko-1, -2 and kosoruchka-1, -2 are still passed over (entry of 2026-12-26; Zev was notified on 2026-12-28).

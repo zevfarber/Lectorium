@@ -232,6 +232,14 @@ Egill's verses are the heart of the book. Give them time: prose order, kennings,
 | Þórhallr goði | Þórhallr the goði |
 | Viþorr (in verse) | `l` Viþorr; `i` Odin |
 | Sonatorrek | Sonatorrek (not translated; explained in the note) |
+| Einarr Helgason skálaglamm | Einarr Scale-Clang (note: skál “pan of a balance” + glamm “clang”; the Prose Edda parts keep the Norse) |
+| Hákon jarl Sigurðarson | Jarl Hákon, the son of Sigurðr (note: of Hlaðir; not Hákon the Good) |
+| Haraldr Knútsson, Gull-Haraldr | Haraldr, the son of Knútr; Gold-Haraldr |
+| Vellekla | Vellekla (not translated; note: “Lack of Gold”) |
+| Sigvaldi, Endill, Gylfi, Ingvi, Váfuðr (in verse) | `l` as in the Norse; `i` the sense (Sigvaldi stays); explained in the note |
+| Dalir; Víðimýrr | the Dalir; Víðimýrr (explained in the note) |
+| Þorkell Gunnvaldsson | Þorkell, the son of Gunnvaldr |
+| Rauða-Bjǫrn, Trefill | as in the Norse (notes: rauði “bog iron”; “fringe”) |
 
 Place names stand in the Norse nominative in `l` and `i` (Firðafylki, Gaular, Mœrr, Norðmœrr, Sunnmœrr, Raumsdalr, Naumudalr, Þrándheimr, Vík).
 
@@ -655,3 +663,10 @@ Place names stand in the Norse nominative in `l` and `i` (Firðafylki, Gaular, M
 | vígaferli | killing-dealings | killings |
 | konungaskipti | king-change | change of kings |
 | atgǫrvimaðr | accomplishment-man | man of accomplishments |
+| mæla til vináttu | speak to friendship | promise each other friendship |
+| rúm | place | place (in the hall) |
+| gersemi | treasure | treasure |
+| spengr (on a shield) | bars | strips (of gold) |
+| brúðfǫr | bridal-journey | bridal journey |
+| sýruker | whey-vat | vat of sour whey |
+| Ok enn kvað hann | And further spoke he | And he spoke again |

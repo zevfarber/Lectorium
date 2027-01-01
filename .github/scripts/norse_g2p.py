@@ -49,7 +49,7 @@ LEXICON = {"eptirfǫr": "ˈɛptɪrfɔr", "þorskafirði": "ˈθɔrskafɪrðɪ", 
            "sanngríþr": "ˈsangriːθr", "earnvarþr": "ˈjarnvarθr",
            "útanferðum": "ˈutanfɛrðʊm",
            "allfýsiligr": "ˈalfysɪlɪgr",
-           "fjarðafylki": "ˈfjarðafʏlkɪ", "vígaferlum": "ˈviːgafɛrlʊm",
+           "fjarðafylki": "ˈfjarðafʏlkɪ", "vígaferlum": "ˈviːgafɛrlʊm", "brúðfǫr": "ˈbruðfɔr", "limafirði": "ˈlɪmafɪrðɪ",
            "sæfœrt": "ˈsɛfœrt", "veðrfastir": "ˈvɛðrfastɪr", "alfeigom": "ˈalfaɪgɔm"}
 
 

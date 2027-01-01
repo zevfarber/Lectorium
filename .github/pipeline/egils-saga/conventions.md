@@ -259,6 +259,10 @@ Egill's verses are the heart of the book. Give them time: prose order, kennings,
 | Steinarr Sjónason | `l` Sjóni's-son; `i` Steinarr, Sjóni's son (note: from his father's nickname) |
 | Blundsvatn, Langavatn, Vatn | as in the Norse nominative; explained in the note |
 | Einkunnir, Grísartunga, Stangarholt | as in the Norse nominative; explained in the note |
+| Þorgeirr (of Álptanes) | Þorgeirr (note: not Þorgeirr Blundr; the editor lists them apart) |
+| Þorsteinn hvíti (Egill's son) | Þorsteinn the White |
+| Skrýmir (Steinarr's sword) | Skrýmir |
+| Aurriðaá, Langaholt, Grímsholt, Orrostuhváll, Elliði, Skarðsheiðr | as in the Norse nominative; explained in the note |
 
 Place names stand in the Norse nominative in `l` and `i` (Firðafylki, Gaular, Mœrr, Norðmœrr, Sunnmœrr, Raumsdalr, Naumudalr, Þrándheimr, Vík).
 
@@ -755,3 +759,10 @@ Place names stand in the Norse nominative in `l` and `i` (Firðafylki, Gaular, M
 | einmæli | one-to-one-talk | (speak to him) alone |
 | þingstǫð | the-assembly-place | the assembly place |
 | vetrgata, reiðgata | winter-path, riding-path | winter road, bridle path |
+| haustboð | autumn-feast | autumn feast |
+| melr; bakki | gravel-bank; bank | gravel bank; shore bank |
+| vindskeið | wind-boards | boards over the door (note: sense uncertain) |
+| stóðhestr | stud-horse | stallion |
+| mannaforráð (number of men) | rule-of-men | men at his command |
+| búsifjar | neighbour-dealings | (bad) neighbour |
+| hofsgoði, hoftollr | temple-goði, temple-toll | temple goði, temple dues |

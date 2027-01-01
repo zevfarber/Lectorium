@@ -251,6 +251,8 @@ Egill's verses are the heart of the book. Give them time: prose order, kennings,
 | Steinarr, Dalla, Þorgerðr (Ǫnundr Sjóni's wife), Þorgils, Kormákr; Ǫgmundr Galtason | as in the Norse; `i` Ǫgmundr, the son of Galti |
 | Grani, Þrándr (Steinarr's slaves) | as in the Norse |
 | Leiruvágr, Ánabrekka, Snæfellsstrǫnd, Háfslœkr, Staksmýrr, Granahlið | as in the Norse nominative; explained in the note |
+| Stafaholt; Einarr (of Stafaholt) | as in the Norse nominative; Einarr (note: son of Teitr) |
+| Brekka; Reykjardalr | Brekka (note: = Ánabrekka); Reykjadalr (the note explains the two forms) |
 
 Place names stand in the Norse nominative in `l` and `i` (Firðafylki, Gaular, Mœrr, Norðmœrr, Sunnmœrr, Raumsdalr, Naumudalr, Þrándheimr, Vík).
 
@@ -697,3 +699,22 @@ Place names stand in the Norse nominative in `l` and `i` (Firðafylki, Gaular, M
 | þegn (konungs) | thegn | king's man |
 | kappsmaðr (of Steinarr) | man-of-zeal | contentious |
 | halda til fulls við | hold to the-full against | be a full match for |
+| þingmaðr, þingmenn | thing-man, thing-men | thingman, thingmen |
+| várþing | the-spring-assembly | the spring assembly |
+| goðorðsmaðr | goði-ship-man | (one who) held a goðorð |
+| mannaforráð | the-rule-of-men | authority over men |
+| fjǫrbaugsgarðr | life-ring-yard | the lesser outlawry |
+| skóggangr, skóggangssǫk | forest-going(-suit) | (suit for) full outlawry |
+| láta varða | let be-punishable-with | claim (as the penalty) |
+| þrælsgjǫld | thrall's-payment | the payment for a slave |
+| stefnufǫr | summons-journey | (go) to deliver the summons |
+| koma framm lǫgum | bring forth the-law | carry the law through |
+| tjalda búð | tent a booth | put the tents over a booth |
+| þingbrekka | the-assembly-slope | the assembly slope |
+| þingskǫp | the-assembly-rules | the procedure of the assembly |
+| dómar fara út | the-courts go out | the courts go out to hear the suits |
+| drepa fyrir e-m | kill before one | kill a man (slave) of his |
+| hlíta e-m at | rely on one for (it) | leave it to someone |
+| láta stórliga yfir | let greatly over | speak grandly of |
+| virðingamaðr | man-of-honour | man of standing |
+| náttból | night-quarters | night's lodging |

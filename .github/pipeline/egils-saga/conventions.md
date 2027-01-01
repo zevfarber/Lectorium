@@ -253,6 +253,7 @@ Egill's verses are the heart of the book. Give them time: prose order, kennings,
 | Leiruvágr, Ánabrekka, Snæfellsstrǫnd, Háfslœkr, Staksmýrr, Granahlið | as in the Norse nominative; explained in the note |
 | Stafaholt; Einarr (of Stafaholt) | as in the Norse nominative; Einarr (note: son of Teitr) |
 | Brekka; Reykjardalr | Brekka (note: = Ánabrekka); Reykjadalr (the note explains the two forms) |
+| Gljúfrá | as in the Norse nominative (note: “Gorge River”) |
 
 Place names stand in the Norse nominative in `l` and `i` (Firðafylki, Gaular, Mœrr, Norðmœrr, Sunnmœrr, Raumsdalr, Naumudalr, Þrándheimr, Vík).
 
@@ -718,3 +719,15 @@ Place names stand in the Norse nominative in `l` and `i` (Firðafylki, Gaular, M
 | láta stórliga yfir | let greatly over | speak grandly of |
 | virðingamaðr | man-of-honour | man of standing |
 | náttból | night-quarters | night's lodging |
+| urðarmaðr | scree-man | outlaw among the rocks |
+| etja saman; kapalhestr | goad together; nag-horse | set at each other; nag |
+| vanskǫrungr | lacking-in-mark-man | one of too little spirit |
+| skapa ok skera | shape and cut | shape and settle |
+| gera um (mál) | make (terms) about | set the terms |
+| sættargǫrð | settlement-making | settlement |
+| ór lauss við | out-of (it) free towards | free (of a promise) |
+| hafa í fangi | have in arms | have to wrestle with |
+| krókaspjót | hook-spear | barbed spear |
+| óskorat | uncurtailed | with no conditions |
+| selja mál í hendr | hand case into hands | hand over a case |
+| þingnest | assembly-provisions | food at the assembly |

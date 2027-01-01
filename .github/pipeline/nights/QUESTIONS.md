@@ -7949,3 +7949,10 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - **Kept as printed, for the publishing runs to judge:** P2138L16 قوجدتها (sense فوجدتها); P2140L20 الجيام (sense الخيام); P2141L18 رهو (sense وهو); P2142L06 حيت (sense حيث); P2143L04 بناج (sense بتاج); P2143L21 النفرس (sense النفوس); P2140L15, L23 and P2141L02 الي (sense الى); P2143L23 بالرضي; P2138L09 and P2145L11 شيأ.
 - Two readers (one on PDF 2160, one on PDF 2163) had left out the asterisks printed in the prose; each put them back from the images, and both readings then agreed on every one.
 - Running heads are not transcribed. Nothing waits on the owner.
+
+## Night 734 (published 2027-01-01, extra run, unattended)
+- **Misprints corrected:** P2137L16 المفناج (المفتاح); P2138L16 قوجدتها (فوجدتها).
+- **Kept as printed, with a note:** P2136L12 فَمَارَ اعَنِيْ, wrongly divided; P2136L14 كُنُتُ; P2136L18 وزيرة (sense وزيره); P2136L09 واضرّبها, set as one word; P2137L11 مالا يفي, read mālan with an unexpected accusative.
+- **Least certain readings:** P2137L19 القفيز, some fastening of a door (a guess from the scene; no dictionary was opened); the end of P2136L14 (قَدْ اَحَقَّ وَاَوْجَبَا); P2136L16 ولم يطلع عليها, read yaṭluʿ; P2137L09 لمقتضى ذلك. The notes tell the reader.
+- Drafted by four helpers over separate slices, reviewed once by a fifth who read the Arabic before the draft; its nine points were applied. The page images were not opened again. The Qurʾān references (32:8; 77:20) are from general knowledge and were not looked up.
+- Nothing falls under §0a. No advisory. Nothing waits on the owner.

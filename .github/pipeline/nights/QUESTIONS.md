@@ -7964,3 +7964,11 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - الملك الاعظم is "the Greatest King" in both places (P2139L13, P2141L09).
 - Drafted by four helpers over separate slices, reviewed once by a fifth who read the Arabic before the draft; its nine edits were applied. The page images were not opened again, and no dictionary was opened: the remarks on idioms in the notes (ḥasan al-maḥḍar, makhṭūf) are from general knowledge.
 - Nothing falls under §0a. No advisory. Nothing waits on the owner.
+
+## Night 736 (published 2027-01-01, unattended)
+
+- **Misprints corrected** (`emend.json`): P2142L06 حيت → حيث; P2143L04 بناج → بتاج; P2143L21 النفرس → النفوس.
+- **Kept as printed, with a note:** P2143L18 المكان (perhaps الدكان, 'the shop'); P2143L23 بالرضي for بالرضى.
+- **Least certain reading:** P2142L05 كان يخرب, taken as "would have laid waste". The note tells the reader.
+- Drafted by the run itself, reviewed once by a helper who read the Arabic before the draft; all its edits were applied. The page images were not opened again, and no dictionary was opened.
+- Nothing falls under §0a. No advisory. Nothing waits on the owner.

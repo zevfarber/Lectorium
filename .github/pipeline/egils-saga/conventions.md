@@ -263,6 +263,10 @@ Egill's verses are the heart of the book. Give them time: prose order, kennings,
 | Þorsteinn hvíti (Egill's son) | Þorsteinn the White |
 | Skrýmir (Steinarr's sword) | Skrýmir |
 | Aurriðaá, Langaholt, Grímsholt, Orrostuhváll, Elliði, Skarðsheiðr | as in the Norse nominative; explained in the note |
+| Hákon enn ríki | Hákon the Mighty (note: Jarl Hákon Sigurðarson of Hlaðir; Laxdæla has “the Powerful”) |
+| Syn, Hamþer (in verse) | `l` as in the Norse; `i` the sense; explained in the note (Hamþer = Hamðir) |
+| Tjaldanes, Hrísbrú | as in the Norse nominative; explained in the note |
+| Skapti prestr Þórarinsson | Skapti Þórarinsson the priest (`l` Þórarinn's-son; not the lawspeaker) |
 
 Place names stand in the Norse nominative in `l` and `i` (Firðafylki, Gaular, Mœrr, Norðmœrr, Sunnmœrr, Raumsdalr, Naumudalr, Þrándheimr, Vík).
 
@@ -766,3 +770,15 @@ Place names stand in the Norse nominative in `l` and `i` (Firðafylki, Gaular, M
 | mannaforráð (number of men) | rule-of-men | men at his command |
 | búsifjar | neighbour-dealings | (bad) neighbour |
 | hofsgoði, hoftollr | temple-goði, temple-toll | temple goði, temple dues |
+| matselja | food-woman | the woman who saw to the food |
+| með ǫllu | with all | completely, quite |
+| einn saman | one together | alone, by oneself |
+| lǫgberg | the-Law-Rock | the Law Rock |
+| þjóðráð | people-plan | splendid plan |
+| þingheimr | assembly-world | the whole assembly |
+| sel, selfǫr | shieling, shieling-going | shieling, (use) a shieling |
+| laug, laugar | bath; warm-springs | bath; hot springs |
+| bráðaþeyr | sudden-thaw | sudden thaw |
+| haugaeldr | mound-fire | mound-fire (note) |
+| leiða í lǫg | lead into law | make law |
+| kirkjugarðr | churchyard(-wall) | churchyard (wall) |

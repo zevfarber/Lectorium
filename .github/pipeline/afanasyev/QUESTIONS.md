@@ -1339,3 +1339,11 @@
 - Part 2, for the drafter: «ты ни за данью сюда присланъ» (p. 86) is clear in the print where не is expected; it is kept in the source file, and whether to correct it (emend.json) is still to be decided. «попался» (p. 87) is read with п though the first letter, filled with ink, looks like н. A thin tick over the second ы of «вырыгни» (p. 87) is taken for a speck.
 - Not looked up: the stress of ключарёмъ and «поровнялись»; what the «скотная изба» was used for (the note words it as a guess). What the notes say of the letter that orders its bearer’s death, naming before baptism, soap vats and hanging cradles is general knowledge.
 - sivko-burko-1, -2 and kosoruchka-1, -2 are still passed over (entry of 2026-12-26; Zev was notified on 2026-12-28).
+
+## 2027-01-01 · marko-bogatoy-i-vasily-bezschastnoy-2 (Part I no. 13): published (extra run)
+- «ты ни за данью сюда присланъ» (p. 86): ни is clear in the print. Decided: kept, not entered in emend.json; the note says that it is read as ‘not’.
+- «что́ ни есть числа» (unit 58): the sense is "past counting"; the construction is uncertain, and the note gives two readings. «что́ стои́тъ дубъ», «что́ лежитъ» (11, 20): taken as the conjunction ‘that’ in spite of the accent; ‘why’ is possible.
+- «наймался»: the headword наима́ться and its stress are inferred from Afanasyev’s footnote («Набрался»); the entry says so. «Равно́» is read as "likewise".
+- The village is given as Gavrilovo; «Гавриловѣ» would also fit Gavrilov. Stresses not confirmed: вы́рыгнуть, Гаври́лово, Я́шеров.
+- Shared overrides: «наростетъ» is нарастёт, like выростетъ → вырастет; the older ростетъ → ростёт is the odd one out and was not touched.
+- sivko-burko-1, -2 and kosoruchka-1, -2 are still passed over (entry of 2026-12-26; Zev was notified on 2026-12-28).

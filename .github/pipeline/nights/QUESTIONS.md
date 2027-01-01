@@ -7972,3 +7972,12 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - **Least certain reading:** P2142L05 كان يخرب, taken as "would have laid waste". The note tells the reader.
 - Drafted by the run itself, reviewed once by a helper who read the Arabic before the draft; all its edits were applied. The page images were not opened again, and no dictionary was opened.
 - Nothing falls under §0a. No advisory. Nothing waits on the owner.
+
+## PDF 2168–2175 (pp. 2146–2153, vol. 3 pp. 537–544, archived 2027-01-01, unattended)
+- **Two readings, one helper per page for each, neither seeing the other.** A program found 5 differences. Both readers start from the same machine draft, so a third helper settled the differences and was also asked to read every line of the agreed text against the page bands. Only our own scan was used.
+- **Corrected in agreed text (1):** P2153L21 شهر زاد (medium; set as two words). The run looked at the enlargement and agrees.
+- **Differences:** P2148L23 الذعيش (medium; one word); P2149L16 وتطفيء (medium; a dotted ي with a separate raised hamza after it, seen by the run too); P2150L10 مدينته; P2151L21 ففسه; P2152L13 اوان (medium; the gap is loose type). No low verdicts.
+- **Still a little unsure, left as both readers had it:** P2146L13 جهتى and P2148L23 فى (dots may have merged into the tail); P2148L20 ابنته (one flat speck over the ه); P2153L11 واخي (a blob at the foot of the alif).
+- **Kept as printed, for the publishing runs to judge:** P2146L11 حيٰوة but P2147L21 حيوٰة (the small alif stands over a different letter); P2146L14 بالغه (sense بالغة); P2147L05 علي and P2147L08 الي (sense على, الى); P2147L15 وهني; P2148L23 الذعيش (sense الذ عيش); P2150L05 ألاف beside أٰلاف in L06; P2151L21 ففسه (sense نفسه); P2149L18 كَلَفْتُ and بهَا.
+- The tale of Ardashīr and Ḥayāt al-Nufūs ends at P2149L02; a new tale opens at P2149L03 (ومما يحكى ايضا), King Shahrimān and the sea-girl Jullanār. That is inside Night 738.
+- Running heads are not transcribed. Nothing waits on the owner.

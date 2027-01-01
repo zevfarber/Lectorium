@@ -7925,3 +7925,11 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - **Least certain translation:** the second half of P2130L06 (ما بين مفترق فيها ومتفق). The note tells the reader it is only one way to take it.
 - The Qurʾān references in the notes (12:44; chapters 113 and 114) are from general knowledge and were not looked up.
 - Nothing falls under §0a. No advisory. Nothing waits on the owner.
+
+## Night 732 (published 2027-01-01, unattended)
+- **Misprints corrected:** P2132L23 جلة (حلة); P2133L13 يروعتي (يروعني).
+- **Kept as printed, with a note:** P2130L18 الْفِرَارِ (the sense asks for -u); P2131L15 كَالصَّبْحِ (usually ṣubḥ); P2132L14 تأت, said to a woman (taʾtī expected). Kept without a note: P2131L20 بِطيْفِ, P2131L18 وَهَذاكَ, a vowel missing in each (the glossary says so).
+- **Least certain readings:** P2133L03 محفة, taken as a tool for plucking hair, not a litter; P2132L21 تكتيب and P2133L04 كتبت, taken as tracing designs on the skin; P2131L03 الضيا, whose 'radiance' is not said; P2131L20 كفي الاسى. The notes tell the reader.
+- The Qurʾān reference in the notes (2:156) is from general knowledge and was not looked up.
+- A copy of the unreviewed draft was pushed to the branch claude/zen-hopper-ahwx7t during the run; main has the reviewed text, and the branch can be deleted.
+- Nothing falls under §0a. No advisory. Nothing waits on the owner.

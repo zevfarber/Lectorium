@@ -254,6 +254,11 @@ Egill's verses are the heart of the book. Give them time: prose order, kennings,
 | Stafaholt; Einarr (of Stafaholt) | as in the Norse nominative; Einarr (note: son of Teitr) |
 | Brekka; Reykjardalr | Brekka (note: = Ánabrekka); Reykjadalr (the note explains the two forms) |
 | Gljúfrá | as in the Norse nominative (note: “Gorge River”) |
+| Íri | Íri (note: “Irishman”; Þorsteinn's freedman) |
+| Ǫlvaldr, Ǫlvaldsstaðir | as in the Norse nominative; explained in the note |
+| Steinarr Sjónason | `l` Sjóni's-son; `i` Steinarr, Sjóni's son (note: from his father's nickname) |
+| Blundsvatn, Langavatn, Vatn | as in the Norse nominative; explained in the note |
+| Einkunnir, Grísartunga, Stangarholt | as in the Norse nominative; explained in the note |
 
 Place names stand in the Norse nominative in `l` and `i` (Firðafylki, Gaular, Mœrr, Norðmœrr, Sunnmœrr, Raumsdalr, Naumudalr, Þrándheimr, Vík).
 
@@ -731,3 +736,22 @@ Place names stand in the Norse nominative in `l` and `i` (Firðafylki, Gaular, M
 | óskorat | uncurtailed | with no conditions |
 | selja mál í hendr | hand case into hands | hand over a case |
 | þingnest | assembly-provisions | food at the assembly |
+| lúka upp sættargǫrð | open up the-settlement-making | declare the settlement |
+| mæla lǫgmálum sínum | speak law-cases their | state their cases |
+| hefja upp mál | raise up a case | begin the matter |
+| ættleri | a-disgrace-to-his-kin | unworthy of his family |
+| ræningi e-s | the-robbed-man of | (let himself be) robbed by |
+| falla á verkum sínum | fall on deeds their | bring one's death on oneself by what one did |
+| óbótamaðr | un-compensation-man | one for whom no payment is due |
+| hafa eigi fyrir fé | have not for (it) money | get no money for it |
+| vistafar | lodging | lodging |
+| fardagar | the-moving-days | the moving days (note) |
+| falla óheilagr | fall unhallowed | be killed with no payment due |
+| skapnaðarvirðing | fitting-honour | the honour that was due to them (ironic) |
+| skirra vandræðum | avert troubles | prevent trouble |
+| geldfé | barren-stock | stock that has no young |
+| rétt (f.) / fjárréttr (m.) | the-fold / the-stock-gathering | fold / the gathering |
+| fjárgæzlur | cattle-keepings | care of livestock |
+| einmæli | one-to-one-talk | (speak to him) alone |
+| þingstǫð | the-assembly-place | the assembly place |
+| vetrgata, reiðgata | winter-path, riding-path | winter road, bridle path |

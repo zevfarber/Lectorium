@@ -1321,3 +1321,13 @@
 - «пайдешъ» (p. 66) may be «найдешъ» on the blurred page; the notes say so.
 - «придешъ» is придёшь only through `mtHere`: in norka-zver-1 the same letters have a real hard ending. The new shared overrides in -шъ → -шь (увидишъ, помнишъ and others) would need `mtHere` in a later tale that has a hard ending there.
 - sivko-burko-1, -2 and kosoruchka-1, -2 are still passed over (entry of 2026-12-26; Zev was notified on 2026-12-28).
+
+## 2027-01-01 · vasily-buslavich (Part I no. 11): established and published
+- «не сѣкчѝ, молодой сѣктунъ» (unit 10): meaning not established. Given as "brag / braggart", a guess from the later «разхвастался»; the ѣ points rather to сѣчь ‘to cut, slash’. The note and the glossary give both. Dahl or a dictionary of the Urals dialects might settle it.
+- «Старша́» beside «старшо́мъ» (units 10, 13, 19): no single declension fits both; the note says so.
+- «померъ» (p. 71, the last word): the first letter is blotted and could be н by its shape; п by the sense. «вязомъ.» and «ему:» (p. 70) have a broken tail under the lower point, taken for dirt.
+- Three hyphens are kept as printed: «пиръ-на бесѣду», «его-пьянаго», «народъ-силу».
+- The print gives second forms in brackets. Inside a word one form is chosen for the modern line (Вамильфа, Угрюмище, граду, куда); a whole second word («старику (старишшу)») stays, so the voice reads both. «тайн. совѣтник.» is left abbreviated for the voice too.
+- What the notes say of the epic songs (the crimson elm in Kirsha Danilov, the pilgrim, the skull, the stone, Volkh) is general knowledge, not looked up. The collector Ogaryov is not identified.
+- Stresses not confirmed: Вами́льфа, Угрю́мище, стари́шша, повы́хватать.
+- sivko-burko-1, -2 and kosoruchka-1, -2 are still passed over (entry of 2026-12-26; Zev was notified on 2026-12-28).

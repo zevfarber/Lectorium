@@ -1102,8 +1102,11 @@
    "group": "The Saga",
    "file": "egils-saga-054.json",
    "establish": true,
-   "status": "todo",
-   "after": "ok var þat kyrt síðan."
+   "status": "established",
+   "after": "ok var þat kyrt síðan.",
+   "name": "The feast at Álptanes",
+   "closing": "er allir menn guldu hoftoll til fyrir innan Skarðsheiði.",
+   "sha256": "7fadf3679d6694cacb89e8928d69f80b46ece9fc7dbba8a5f7a8ecf699da2717"
   },
   {
    "id": "egils-saga-055",
@@ -1120,7 +1123,8 @@
    "group": "The Saga",
    "file": "egils-saga-055.json",
    "establish": true,
-   "status": "todo"
+   "status": "todo",
+   "after": "er allir menn guldu hoftoll til fyrir innan Skarðsheiði."
   },
   {
    "id": "egils-saga-056",

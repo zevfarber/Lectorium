@@ -7988,3 +7988,11 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - **Least certain readings:** P2145L03 لم يقدر, taken of what is to come; P2145L17 ورد له الجواب, read as an order (rudda); P2146L08 شكر الملك ذلك الغلام, the king taken as the one who thanks; P2146L16 بالاختيار الى نفسها, loosely joined. The notes tell the reader. P2145L20 ضياعه is read ḍiyāʿihi, "his estates"; that has no note.
 - Drafted by four helpers over separate slices, reviewed once by a fifth who read the Arabic before the draft; its required and optional points were applied. Apart from P2145L13 the page images were not opened again, and no dictionary was opened. The remark on Ḥanafī law in the notes is from general knowledge.
 - Nothing falls under §0a. No advisory. Nothing waits on the owner.
+
+## Night 738 (published 2027-01-01, unattended)
+
+- **The library name of the new tale** is "King Shahramān and Jullanār of the Sea", taken from the print's running titles (الملك شهرمان ملك خراسان; جلناز البحرية, which the print spells with a final z). The running titles were read from the machine draft of our scan, not from the page images. The slave-girl is not yet named in this night. Later nights should keep this name.
+- **Kept as printed, with a note:** P2149L18 كَلَفْتُ (sense كَلِفْتُ); P2149L20 قِوَامٌ; P2148L23 الذعيش, two words set as one. Kept without a note: علي and الي for على and الى (P2147L05, L08); P2150L05 ألاف.
+- **Least certain readings:** P2148L18–19, who embraces and thanks whom at the parting; P2150L04, read takallaftu … waṣaltu, "I had spent", rather than "she cost"; P2147L21 فرح, taken as "wedding". The notes on the first two give the other reading. P2149L11 لم ير is read as a passive (yura), without a note.
+- Drafted by the run itself, reviewed once by a helper who read the Arabic before the draft; its five required corrections and six of its seven optional ones were applied. The page images were not opened again, and no dictionary was opened.
+- Nothing falls under §0a. No advisory. Nothing waits on the owner.

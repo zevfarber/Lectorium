@@ -20436,5 +20436,37 @@
   "status": 200,
   "bytes": 921093,
   "sha256": "b11e94266599e6cf4d0499517730c20f6241d486205afb409a3f630932a21422"
+ },
+ {
+  "url": "https://en.wikipedia.org/w/index.php?title=List+of+Luwian+hieroglyphs&action=raw",
+  "dest": ".github/pipeline/azatiwada/source/ref/wikipedia-list-of-luwian-hieroglyphs.wiki",
+  "at": "2027-01-01T09:03:11Z",
+  "status": 404
+ },
+ {
+  "url": "https://ko.wikisource.org/w/index.php?title=%EC%97%B4%EB%85%80%EC%B6%98%ED%96%A5%EC%88%98%EC%A0%88%EA%B0%80&action=raw",
+  "dest": ".github/pipeline/run3/probe/kowikisource-chunhyang.txt",
+  "at": "2027-01-01T09:03:12Z",
+  "status": 404
+ },
+ {
+  "url": "https://archive.org/download/dhammapadampali00unkngoog/dhammapadampali00unkngoog_page_numbers.json",
+  "dest": ".github/pipeline/dhammapada/source/raw/fausboll1855_page_numbers.json",
+  "at": "2027-01-01T09:03:13Z",
+  "status": 404
+ },
+ {
+  "url": "https://archive.org/download/iii-1860/iii-1860_djvu.txt",
+  "dest": ".github/pipeline/afanasyev/source/raw/iii-1860_djvu.txt",
+  "at": "2027-01-01T09:03:16Z",
+  "status": 404
+ },
+ {
+  "url": "https://archive.org/download/XaaT_shri-shiva-maha-puran-visweswar-samhita-1955-shri-venkateswar-press-mumbai/page/n783.jpg",
+  "dest": ".github/pipeline/shiva-purana/source/pages/n0783.jpg",
+  "at": "2027-01-01T09:03:21Z",
+  "status": 200,
+  "bytes": 879956,
+  "sha256": "438a5202b46a04892f967152e52c9902c2ebed31664493bbf0172921203bff2d"
  }
 ]

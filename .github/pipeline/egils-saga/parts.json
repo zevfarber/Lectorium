@@ -1023,8 +1023,11 @@
    "group": "The Saga",
    "file": "egils-saga-050.json",
    "establish": true,
-   "status": "todo",
-   "after": "aurar gulls í spǫngunum."
+   "status": "established",
+   "after": "aurar gulls í spǫngunum.",
+   "name": "The grazing at Staksmýrr",
+   "closing": "nautum nætr ok daga.",
+   "sha256": "ab8d45d6ca83a8d64ef3745e4f5ab752105ab899be2d8cbb4364e338b5b35b2a"
   },
   {
    "id": "egils-saga-051",
@@ -1040,7 +1043,8 @@
    "group": "The Saga",
    "file": "egils-saga-051.json",
    "establish": true,
-   "status": "todo"
+   "status": "todo",
+   "after": "nautum nætr ok daga."
   },
   {
    "id": "egils-saga-052",

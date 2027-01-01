@@ -1293,3 +1293,14 @@
 - «сила» in «съ нами крестная сила» could not be broadened in the glossary: the published entry already has 257 of 260 characters. The sense stands in the new entry «крестная» and in the note.
 - Inferences, worded as such in the notes: the whips, the blood on the knife, the wedding clothes, the priest’s fear of an unclean spirit, and «спряталъ» as ‘had already hidden’.
 - sivko-burko-1, -2 and kosoruchka-1, -2 are still passed over (entry of 2026-12-26; Zev was notified on 2026-12-28).
+
+## 2027-01-01 · zlaya-zhena-v1 (Part I no. 9): established and published
+- «за ягодамъ» (p. 62): the last letter is a slanted sort of another fount, or damaged. It is not и. Read as ъ, doubtfully (northern dative plural for the instrumental); the note says so.
+- «кусту-къ смородинѣ» (p. 62): a hyphen where a comma or dash is expected. Kept as printed.
+- «возлился» (p. 63): a rare form, or a slip for «возозлился». The print is kept; the note says so.
+- A small tick between н and о of «мною» (p. 62) is taken for a speck.
+- «жона», «жоной» keep their о in the modern line: the stress is not shown, and ё would force one. «жонамъ» is жёнам.
+- «такова-то» has the modern form такого-то for every tale; a feminine «такова-то» would need `mtHere`.
+- The collector is «Н. Чернышевымъ» here (clear on p. 63), but «И. Чернышевымъ» in bayka-o-shchuke-zubastoy, from the same district. That page was not looked at again.
+- Stresses from knowledge, not looked up: бичева́, зе́нки. Left unmarked: шишморникъ, возлился.
+- sivko-burko-1, -2 and kosoruchka-1, -2 are still passed over (entry of 2026-12-26; Zev was notified on 2026-12-28).

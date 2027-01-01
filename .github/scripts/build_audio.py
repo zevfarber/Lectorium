@@ -500,6 +500,10 @@ def main():
     if need and build_pinned.month_cost(cfg["name"], need) > build_pinned.budget():
         build_pinned.block(sid, cfg["name"], need)
         return
+    # New texts keep to the day's share; a correction to a text that already has audio does not wait.
+    if need and not os.path.exists(adir + "/align.json") and build_pinned.over_pace(cfg["name"], need):
+        build_pinned.block(sid, cfg["name"], need, "paced")
+        return
 
     made = restaled = 0
     texts = {}

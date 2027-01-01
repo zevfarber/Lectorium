@@ -240,6 +240,17 @@ Egill's verses are the heart of the book. Give them time: prose order, kennings,
 | Dalir; Víðimýrr | the Dalir; Víðimýrr (explained in the note) |
 | Þorkell Gunnvaldsson | Þorkell, the son of Gunnvaldr |
 | Rauða-Bjǫrn, Trefill | as in the Norse (notes: rauði “bog iron”; “fringe”) |
+| Jófríðr, Gunnarr Hlífarson, Þóroddr (Tungu-Oddr's son) | as in the Norse |
+| Þormóðr (Þorsteinn Þóruson's man) | Þormóðr (not Þormóðr Kleppjárnsson) |
+| Hrifla, Hrafn; Grímr, Skúli, Þorgeirr, Kollsveinn, Hjǫrleifr, Halli, Egill, Þórðr, Þóra (Þorsteinn's children) | as in the Norse nominative |
+| Helga en fagra | Helga the Fair |
+| Skáld-Hrafn; Gunnlaugr ormstunga | Hrafn the Skald; Gunnlaugr Serpent-Tongue (as in Gunnlaugs saga; Laxdæla has Snake-Tongue) |
+| Berudrápa | Berudrápa (not translated) |
+| Mýramannakyn | the kin of the men of Mýrar |
+| Bjǫrn enn digri | Bjǫrn the Stout |
+| Steinarr, Dalla, Þorgerðr (Ǫnundr Sjóni's wife), Þorgils, Kormákr; Ǫgmundr Galtason | as in the Norse; `i` Ǫgmundr, the son of Galti |
+| Grani, Þrándr (Steinarr's slaves) | as in the Norse |
+| Leiruvágr, Ánabrekka, Snæfellsstrǫnd, Háfslœkr, Staksmýrr, Granahlið | as in the Norse nominative; explained in the note |
 
 Place names stand in the Norse nominative in `l` and `i` (Firðafylki, Gaular, Mœrr, Norðmœrr, Sunnmœrr, Raumsdalr, Naumudalr, Þrándheimr, Vík).
 
@@ -670,3 +681,19 @@ Place names stand in the Norse nominative in `l` and `i` (Firðafylki, Gaular, M
 | brúðfǫr | bridal-journey | bridal journey |
 | sýruker | whey-vat | vat of sour whey |
 | Ok enn kvað hann | And further spoke he | And he spoke again |
+| -nautr (after a name) | X's-gift | X's gift |
+| stilla um | arrange about | find one's chance |
+| lǫgbergsganga | the-Law-Rock-procession | procession to the Law Rock |
+| laungetinn | secretly-begotten | born out of wedlock |
+| landamerki | the-land-marks | boundary |
+| taða | home-field-hay | hay from the home field |
+| stǫðull | milking-place | milking-place |
+| holt; holta sundit | rise; the-sound of-the-rises | rise; the low strip between the rises |
+| borg (the hill) | the-hill | the rocky hill |
+| sitja at (nautum) | sit by | watch, stay with |
+| leiða (from leiði “grave”) | lay in grave | bury |
+| alla daga | all days | for whole days on end |
+| hálfu (+ comparative) | by-half | twice as |
+| þegn (konungs) | thegn | king's man |
+| kappsmaðr (of Steinarr) | man-of-zeal | contentious |
+| halda til fulls við | hold to the-full against | be a full match for |

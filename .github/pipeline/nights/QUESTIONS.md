@@ -7911,3 +7911,10 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - P2127L06 مغمي is read maghmī; it may instead stand for مغمى (mughman), which means the same. The note says so.
 - The Qurʾān reference in the note on هذالشيء (11:72) also stands in Night 722; it and the note on guardian angels are from general knowledge and were not looked up.
 - Nothing falls under §0a. No advisory. Nothing waits on the owner.
+
+## PDF 2152–2159 (pp. 2130–2137, vol. 3 pp. 521–528, archived 2027-01-01, unattended)
+- **Two readings, one helper per page for each, neither seeing the other.** A program found 11 differences. Both readers start from the same machine draft, so a third helper settled the differences and was also asked to read every line of the agreed text against the images; it reported nothing to correct there. Only our own scan was used.
+- **Medium among the differences:** P2130L03 مَا (worn fatha); P2130L18 الْفِرَارِ (a kasra, though the other rhyme words are bare); P2131L02 الْعِذَار (the last letter is a broken sort that looks a little like ه); P2131L18 وَهَذاكَ (one fatha, between ه and ذ); P2133L09 قوّ (the other reader had توّ); P2136L09 واضرّبها (set closed up; the sense is واضرّ بها). No low verdicts.
+- **Still a little unsure, left as both readers had it:** P2132L05 به (the ه is deformed, a little like د); P2132L16 تتخضع (an extra dot under the first tooth); P2134L21 فى (the dots may have merged into the tail); P2135L21 اِجْلَالًا (a small upright beside the first fatha, taken as stray type); P2136L16 a mark like "!" after يطلع, left out as stray; P2137L01 the second طلعتك (a speck above the ط).
+- **Kept as printed, for the publishing runs to judge:** P2130L01 وَجَلَّي; P2131L15 كَالصَّبْحِ; P2131L20 بِطيْفِ; P2132L23 جلة (sense حلة); P2133L13 يروعتي (sense يروعني); P2134L06 راجغون (sense راجعون); P2136L02 فَاَعْتَنَقْنَا; P2136L12 فَمَارَ اعَنِيْ (sense فَمَا رَاعَنِيْ); P2136L14 كُنُتُ; P2136L18 وزيرة (sense وزيره); P2137L16 المفناج (sense المفتاح); P2137L19 القفيز.
+- Running heads are not transcribed. Nothing waits on the owner.

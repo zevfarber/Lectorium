@@ -8004,3 +8004,12 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - **Still a little unsure, left as both readers had it:** P2155L22 نبكي (first letter worn, could be ف); P2159L10 شهرزاد as one word (narrow gap; P2157L01 and P2161L21 have two words); P2160L12 ففض (the dot is broad).
 - **Kept as printed, for the publishing runs to judge:** P2155L14 خمسن (sense خمس); P2154L09 اَنْقلب with its marks; P2160L19 نأيتك (sense نأتيك); P2159L13 ما اسمي; P2161L06 شَفِيْتُ and بِسُعْدىٰ; P2161L07 لِلَمُتَقَدِّمِ.
 - Running heads are not transcribed (PDF 2183's runs over two lines). Nothing waits on the owner.
+
+## Night 739 (published 2027-01-01, unattended)
+
+- **Misprint corrected** (`emend.json`): P2151L21 ففسه → نفسه.
+- **The name of the slave-girl:** the print spells it جلناز, with a final z, every time the archive has it so far. The Arabic text and the romanisation keep that (Jullanāz); the English and the library name use the better-known Jullanār. The note at P2153L08 tells the reader. Later nights should do the same.
+- **Kept as printed, with a note:** P2153L16 فقد متني, one word (fa-qaddamtanī) set as two; P2153L10 يسمى صالح, where Classical grammar wants صالحا.
+- **Least certain readings:** P2150L17 تغلق, read active with the chamberlains as subject (as in Night 738); P2150L22 الشمس, read nominative; P2151L21 جارية مليحة, read "how can there be a slave-girl so lovely"; P2153L12 فى القمر, taken as "in the moonlight".
+- Drafted by the run itself, reviewed once by a helper who read the Arabic before the draft; all its points were applied. Two old slips of romanisation in shared glossary entries (يغنين, الانشراح) were put right. The page images were not opened again, and no dictionary was opened: the remarks in the notes on ʿasham, muruwwa and the Persian origin of the name are from general knowledge.
+- Nothing falls under §0a. No advisory. Nothing waits on the owner.

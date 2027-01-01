@@ -1277,3 +1277,11 @@
 - The glossary entry «самой» is too long to broaden for «той-же самой доро̀гою».
 - For the voice, when audio is resumed: «въ крови», «на лугу», «топится», «облапилъ», «доро̀гою», «мо̀лодецъ» and «дѣ̀вица» have a stress that `say` does not show.
 - sivko-burko-1, -2 and kosoruchka-1, -2 are still passed over (entry of 2026-12-26; Zev was notified on 2026-12-28).
+
+## 2027-01-01 · razboyniki-1 (Part I no. 8): established and published
+- The tale is cut at the paragraph «Сѣли верхами и поскакали» (p. 59). The later parts’ `order` numbers in parts.json moved up by one.
+- Accents left out as specks: a tick over the last а of «Аленушка» (p. 56), which looks like an acute but would be a wrong stress, and a nib over the second «надо» (p. 57).
+- «что-жъ здѣсь станемъ ее казнить?» (p. 58) has no comma after «что-жъ». Read as "Well, shall we put her to death here?"; "why put her to death here?" is possible. The note says so.
+- «на дворъ — я простужусь»: the note adds, as possible only, that asking to go out to the yard was also a modest way of saying one had to relieve oneself. That is ours, not Afanasyev’s.
+- «попадьею» now has the modern form попадьёю for every tale. chudesnaya-dudka, already published, has the old form попадьею and would change if it were built again; not touched.
+- sivko-burko-1, -2 and kosoruchka-1, -2 are still passed over (entry of 2026-12-26; Zev was notified on 2026-12-28).

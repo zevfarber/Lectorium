@@ -267,6 +267,9 @@ Egill's verses are the heart of the book. Give them time: prose order, kennings,
 | Syn, Hamþer (in verse) | `l` as in the Norse; `i` the sense; explained in the note (Hamþer = Hamðir) |
 | Tjaldanes, Hrísbrú | as in the Norse nominative; explained in the note |
 | Skapti prestr Þórarinsson | Skapti Þórarinsson the priest (`l` Þórarinn's-son; not the lawspeaker) |
+| Járnbarði (Jarl Eiríkr's ship) | the Járnbarði (not translated; note: járn “iron” + barði, a kind of ship) |
+| Eiríkr jarl Hákonarson | Jarl Eiríkr (note: son of Jarl Hákon the Mighty; not Eiríkr Blood-Axe) |
+| Hallr Guðmundarson | Hallr Guðmundarson (note: son of Kjartan's sister Þuríðr; as in Laxdæla saga) |
 
 Place names stand in the Norse nominative in `l` and `i` (Firðafylki, Gaular, Mœrr, Norðmœrr, Sunnmœrr, Raumsdalr, Naumudalr, Þrándheimr, Vík).
 

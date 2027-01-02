@@ -41,7 +41,7 @@ def main(tid):
     closed = [k for k in here if k.endswith(")")]
     over.update({k: v for k, v in here.items() if k not in closed})
     for k in closed:
-        if over.get(k[:-1]) != here[k]:
+        if A.modern(k[:-1], over) != here[k]:  # the shared overrides are keyed in lower case; a capital is carried over
             fail("mtHere %r: mt-overrides.json must give %r for %r" % (k, here[k], k[:-1]))
 
     # tile: walk blocks in order, consuming units

@@ -1392,3 +1392,11 @@
 - The stress of «скорвада», and of «гладышъ» in this sense, was not confirmed. «окатиться», «катиться» (for окотиться, котиться), «казляточковъ» and «скорваду» are worth a listen.
 - The English title is the same as that of volk-i-koza (Part IV); both translate the printed title.
 - sivko-burko-1, -2 and kosoruchka-1, -2 are still passed over (entry of 2026-12-26; Zev was notified on 2026-12-28).
+
+## 2027-01-02 · mizgir (Part II no. 5) published
+- «строка некошна» (p. 189): read as probably a second, abusive name for the fly, as the verbs are singular; in the piece of the same title in Part VI (no. 39) a wasp falls into the net. The note says so.
+- «кочокъ» (footnote: ‘На кочку?’) and why the bedbug is a «блинникъ» stay open; the notes mark them as guesses.
+- Footnote 3: the print has only a raised dot after «Опыт»; given as a full stop.
+- Stresses not confirmed: соморота, некошна, сиротать, коришшо, молодца. Worth a listen: «по̀ трою», «сѣдь», «коришшо», «отсикли», «въ живѣ».
+- The shared entries «то» and «по̀» have no room left for ‘then’ and ‘each’; the notes to units 5, 8 and 19 carry them.
+- sivko-burko-1, -2 and kosoruchka-1, -2 are still passed over (entry of 2026-12-26; Zev was notified on 2026-12-28).

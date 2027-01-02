@@ -247,7 +247,7 @@
 | shiva-purana-241 |  |  | published |
 | shiva-purana-242 |  |  | published |
 | shiva-purana-243 |  |  | published |
-| shiva-purana-244 |  |  | todo |
+| shiva-purana-244 |  |  | established |
 | shiva-purana-245 |  |  | todo |
 | shiva-purana-246 |  |  | todo |
 | shiva-purana-247 |  |  | todo |

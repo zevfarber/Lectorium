@@ -81,6 +81,22 @@ Zarathushtra · Ahura Mazda · Angra Mainyu · Yima · Spitama · Airyaman · Sr
 | anāpərəθa- | un-atonable | beyond atonement |
 | aiβištar- | overlord | overlord (meaning uncertain) |
 | araθβiia- | untimely | out of its time |
+| vīuuaŋhana | son-of-Vivanghvant | son of Vivanghvant |
+| srīra- (of Yima) | beautiful | beautiful / Yima the beautiful |
+| daēnąm yąm āhūirīm zaraθuštrīm | the-religion, (that) which (is) of-Ahura, of-Zarathushtra | the religion that is Ahura's and Zarathushtra's |
+| azəm yō ahurō mazdā̊ | I who (am) Ahura Mazda | I who am Ahura Mazda |
+| āat̰ mē aēm paitiiaoxta | Then to-me he answered | Then … answered me |
+| gaēθā̊ | living-worlds | living world |
+| θrātāca harətāca aiβiiāxštaca | both-protector and-guardian and-overseer | protector, guardian and overseer |
+| xṣ̌aθra- | dominion | dominion |
+| suβrā- | suvra | suvra (untranslated; meaning uncertain) |
+| aštrā- | whip (?) | whip (?) |
+| pasu- / staora- | small-cattle / large-cattle | small cattle / large cattle |
+| maš́iia- | mortals | mortals |
+| āθrąmca suxrąm saociṇtąm | and-of-fires red, burning | fires red and burning |
+| …satō.zima haṇjasəṇti | …-hundred-winters come-together | … hundred winters … were fulfilled |
+| nōit̰ hīm gātuuō viṇdən | not, (as for) it, places found | found no room on it |
+| spəṇta ārmaiti- | holy Armaiti | holy Armaiti |
 
 ## Sound
 None yet. `langCode` is null. The run never builds audio.

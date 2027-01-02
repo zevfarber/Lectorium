@@ -8013,3 +8013,11 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - **Least certain readings:** P2150L17 تغلق, read active with the chamberlains as subject (as in Night 738); P2150L22 الشمس, read nominative; P2151L21 جارية مليحة, read "how can there be a slave-girl so lovely"; P2153L12 فى القمر, taken as "in the moonlight".
 - Drafted by the run itself, reviewed once by a helper who read the Arabic before the draft; all its points were applied. Two old slips of romanisation in shared glossary entries (يغنين, الانشراح) were put right. The page images were not opened again, and no dictionary was opened: the remarks in the notes on ʿasham, muruwwa and the Persian origin of the name are from general knowledge.
 - Nothing falls under §0a. No advisory. Nothing waits on the owner.
+
+## Night 740 (published 2027-01-02, unattended)
+
+- **Misprint corrected** (`emend.json`): P2155L14 خمسن → خمس.
+- **Least certain readings, each with a note:** P2154L09 انقلب معهم وينقلبون معي, taken as making up the quarrel, though "go back with" is as possible; P2155L01 كنفها, read kanaf, "side, fold of the dress", though kinf, "pouch", is possible; P2156L21 مقام, read muqām, "a stay", though maqām, "a standing", is possible.
+- **Without a note on the alternative:** P2156L01 بنات عمها, read accusative (she kisses her cousins too); nominative, "and her cousins did likewise", is possible. P2155L08 تعزم is pointed taʿzimu, "recites spells", following the shared glossary.
+- Drafted by the run itself, reviewed once by a helper who read the Arabic before the draft; its three required corrections and all its optional ones were applied. The page images were not opened again, and no dictionary was opened: the remarks on kinf, Qamār and qaṭaʿa bi- are from general knowledge.
+- Nothing falls under §0a. No advisory. Nothing waits on the owner.

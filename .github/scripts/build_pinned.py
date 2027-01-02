@@ -68,6 +68,9 @@ PINNED = {
     # 2026-12-23: new Norse texts use de-DE-Wavenet-B, a quarter of the price (Zev). Hávamál keeps the voice in
     # its voice.txt.
     "Old Norse": {"module": "norse_g2p", "voice": "de-DE-Wavenet-B", "lang": "de-DE", "rate": 0.85, "espeak": "de"},
+    # Syriac (Paradise of the Fathers), added 2027-01-02 by the phoneme check: 76%, against 73 for the American English voice,
+    # 69 Spanish and 67 for the best Arabic one reading Arabic letters (syriac_g2p.py; .github/pipeline/paradise/voice.md).
+    "Syriac": {"module": "syriac_g2p", "voice": "de-DE-Wavenet-B", "lang": "de-DE", "rate": 0.85, "espeak": "de"},
     "Old English": {"module": "oe_voice", "voice": "en-US-Neural2-D", "lang": "en-US",
                     "rate": 0.85, "espeak": "en"},
 }

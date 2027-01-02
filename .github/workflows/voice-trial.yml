@@ -7,8 +7,15 @@ name: Voice trial
 # 2026-12-24, Old Norse, sounds heard as intended: German carrier 80% (de-DE-Wavenet-B and de-DE-Neural2-D are
 # the same voice), is-IS-Standard-B 70%, en-US-Wavenet-D 68%, es-ES-Wavenet-E 44%, en-GB-Wavenet-B 42%.
 
+#
+# 2027-01-02: the same button also runs the Syriac trial (.github/listen/syriac_trial.py), by choice of `what`.
+
 on:
   workflow_dispatch:
+    inputs:
+      what:
+        description: "norse or syriac"
+        default: syriac
 
 permissions:
   contents: read
@@ -24,7 +31,9 @@ jobs:
           sparse-checkout: |
             /.github/scripts/
             /.github/listen/
+            /.github/pipeline/paradise/syr.py
             /havamal-*.json
+            /paradise-153.json
             /audio/havamal-gestathattr/
             /audio/havamal-odins-doemi/
           sparse-checkout-cone-mode: false
@@ -39,9 +48,15 @@ jobs:
       - name: Trial
         env:
           GOOGLE_TTS_KEY: ${{ secrets.GOOGLE_TTS_KEY }}
+        if: inputs.what == 'norse'
         run: >
           python3 .github/listen/voice_trial.py --lang "Old Norse" --voice is-IS,es-ES
           --stories havamal-gestathattr,havamal-odins-doemi --sample 30 --out out
+      - name: Syriac trial
+        if: inputs.what == 'syriac'
+        env:
+          GOOGLE_TTS_KEY: ${{ secrets.GOOGLE_TTS_KEY }}
+        run: python3 .github/listen/syriac_trial.py paradise-153 25 out
       - uses: actions/upload-artifact@v4
         with:
           name: voice-trial

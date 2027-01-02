@@ -20,6 +20,6 @@ establish with one: say so in QUESTIONS.md, release the claim, stop.
 4. `python3 hooks.py units <id>`: the units must tile the text, and no form may lack an entry.
 5. **Reviewer** (strongest model, two passes; translates the Syriac before opening the English): RUNBOOK.md, plus every verb form, stem and point named in
    a note or entry, the `tr` of the whole part, every claim of history or Scripture, and echoes of published translations in `i`.
-6. `R3 build paradise <id>`, `validate`, `publish`. No audio.
+6. `R3 build paradise <id>`, `validate`, `publish`. The audio sweep voices it later.
 
 After the last part, `R3 done paradise`.

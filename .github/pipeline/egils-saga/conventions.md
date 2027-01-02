@@ -275,6 +275,13 @@ Egill's verses are the heart of the book. Give them time: prose order, kennings,
 | Nare | Nari (note: Loki's son; his sister is Hel) |
 | Fróþe (in gold kennings) | Fróði (note: a king of Denmark, not Bergǫnundr's companion) |
 | Hǫfuðlausn | Hǫfuðlausn (note: “head-ransom”) |
+| Rǫ́n, Æger (in verse) | Rán, Ægir (notes: goddess of the sea, who takes the drowned; lord of the sea, who brews the gods' ale) |
+| Hergautr, Tveggi; Viþorr (in verse) | `l` as in the Norse; `i` Odin |
+| Víles bróþer, Míms vinr | Vílir's brother, Mímr's friend (`i` names Odin) |
+| Máne (in verse) | `l` Máni; `i` the sense (Mána brúþr: the giantess) |
+| Gautar (Gauta spjalle) | `l` the Gautar's friend; `i` Odin, the friend of men |
+| Goþheimr; Jǫtonheimar | `l` God-home, Jǫtunheimar; `i` the home of the gods, the land of the giants |
+| Hel, hel | Hel the person; small hel is “death” in `i` |
 
 Place names stand in the Norse nominative in `l` and `i` (Firðafylki, Gaular, Mœrr, Norðmœrr, Sunnmœrr, Raumsdalr, Naumudalr, Þrándheimr, Vík).
 
@@ -795,3 +802,10 @@ Place names stand in the Norse nominative in `l` and `i` (Firðafylki, Gaular, M
 | Óþens mjǫþr | Odin's mead | Odin's mead, my poem |
 | Orþstír of gat / Eirekr at þat (refrain) | Word-fame got / Eiríkr at that | Eiríkr / won fame by that |
 | Bauþ ulfom hræ / Eirekr of sæ (refrain) | Offered to-wolves corpses / Eiríkr over the-sea | Eiríkr offered the wolves / corpses out at sea |
+| ljóþpundare | song-steelyard | scales of song |
+| orþhof | word-enclosure | enclosure of words, my mouth |
+| frændgarþr | kin-fence | fence of men, kin |
+| áttar skjǫldr | kin's shield | shield of my family |
+| bǫlva bœtr | of-harms amends | amends for my misfortunes |
+| goþjaþarr | the-gods'-chief | chief of the gods |
+| a line that cannot be understood | (? guess at the words ?) | [one line is not understood], with the reason in the note |

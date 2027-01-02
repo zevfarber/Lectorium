@@ -8060,3 +8060,10 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - Shared glossary: the damaged letters in the entry فَأَحَبَّهُ were repaired; its meaning is unchanged.
 - One reviewer read the whole night; all required and optional corrections were applied. The page images were not opened again.
 - Nothing falls under §0a. No advisory. Nothing waits on the owner.
+
+## Night 745 (P2167L05–P2169L12, published 2027-01-02, unattended)
+- **Corrected (2, in `emend.json`):** P2168L08 البين → البيتين; P2169L02 اتي → اني.
+- **Kept as printed, with a note:** the marks of the pointed verse (P2168L07 اَحَبُ الَيْكُمْ, زُلَالٍ الْمَاءِ, شِرْبَةٌ; P2168L09 مُجْيرِي, وَجَهٍ).
+- **Readings chosen where another is possible:** P2168L14 وذكرنا لاوصافها as a verbal noun, 'our mentioning'; P2168L16–L18, the verbs after دعنا all as jussives; P2169L01 الملك as al-mulk, 'the kingship'.
+- One reviewer read the Arabic before the draft; it had no required corrections, and both its optional ones were applied. The page images were not opened again, and no dictionary was opened.
+- Nothing falls under §0a. No advisory. Nothing waits on the owner.

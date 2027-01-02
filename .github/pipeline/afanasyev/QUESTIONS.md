@@ -1362,3 +1362,10 @@
 - «счасливъ-жа» is счаслив жа in the modern line (the т not supplied, as with безсчасной). Final -шъ after a verb gives -шь (павидишъ, атимешъ); «аддашъ», «падыдешъ» of part 1 still give -ш and could be brought into line.
 - The shared entry for «што» is at 257 characters: “which” and “as” did not fit and are in the notes only.
 - sivko-burko-1, -2 and kosoruchka-1, -2 are still passed over (entry of 2026-12-26; Zev was notified on 2026-12-28).
+
+## 2027-01-02 · kochet-i-kuritsa (Part II no. 1) published
+- «апаръ» (p. 183; footnote: ‘Опару’) has no feminine ending; its gender is left open in the note and the glossary entry.
+- «папалъ», «вышибъ»: the subject may be the cockerel or the nut; the English takes the cockerel, as the hen’s answer does, and the note says so.
+- «залѣсъ» gives залез in the modern line here (mtHere), but залес in pravda-i-krivda-v1-2, published earlier; the two could be brought into line.
+- Stresses and dialect headwords are from knowledge; no dictionary was opened.
+- sivko-burko-1, -2 and kosoruchka-1, -2 are still passed over (entry of 2026-12-26; Zev was notified on 2026-12-28).

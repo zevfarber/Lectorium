@@ -1447,3 +1447,12 @@
 - «шшокѣ» is щеке and «лучшо» лучше in the modern line, as a matter of spelling only; «хозейнъ», «ѣсъ», «вынёсъ», «вывёлъ» stay as the teller says them.
 - Stresses not confirmed: чика, ество. Worth a listen: «хозейна», «потчуётъ», «ес», «вынёсъ», «вывёлъ», «хорошо-само».
 - sivko-burko-1, -2 and kosoruchka-1, -2 are still passed over (entry of 2026-12-26; Zev was notified on 2026-12-28).
+
+## 2027-01-02 · golovikha (Part II no. 12) published
+- «Не ково ишшо» (p. 205): read as никого ‘nobody’; некого ‘there is no one [to choose]’ is also possible by the spelling, and the note says so.
+- «Дакъ что»: read as только что ‘no sooner than’ on the strength of Afanasyev’s footnote («Только») alone.
+- «а баба прятат(ь)ся»: taken as the infinitive, as the bracket has it; without the bracket it could be the dialect present, ‘hides’.
+- That Cossacks were used to press for unpaid taxes is attested for Kazan province; for Perm it is an inference, and the teller does not say why he came.
+- Marks: the dot over «хлѣбомъ-то» is taken for a speck, not a stress; the worn «к» of «батюшко» is read from its gap and two flecks; «мѣшку то» has no hyphen in the print.
+- Stresses not confirmed: головить, ерицой, подушно, бойка. Worth a listen: «ищо», «спрашиват», «скоряй», «ерицой», «головить».
+- sivko-burko-1, -2 and kosoruchka-1, -2 are still passed over (entry of 2026-12-26; Zev was notified on 2026-12-28).

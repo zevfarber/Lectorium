@@ -548,3 +548,5 @@ House renderings added 2027-01-01 (Part I no. 14, dialect of Pogar, for both par
 House renderings added 2027-01-02 (Part I no. 14, part 2): цялющая и живущая вада "healing and life-giving water"; баба (owner of the mares) "the old woman" (`l` ‘woman’); каменёкъ "little stone"; раки "crayfish"; дай мини три зари попастись на расѣ "Let me graze on the dew for three dawns"; ти ѣвъ, ти не ѣвъ "hardly ate a bite"; па крутымъ бедрамъ "on the haunches".
 
 House renderings added 2027-01-02 (Part II no. 1, dialect of Lipetsk district): курычка "little hen"; кычатокъ "cockerel" (кочетъ "the cock"); арѣшня "hazel bush"; хазяйка "the mistress"; апаръ "batter"; на що "Why … ?"; У миня … "… my …".
+
+House renderings added 2027-01-02 (Part II no. 2, dialect of Lipetsk district): Жилъ жилецъ "There dwelt a dweller"; На кустики дварецъ "On a little bush his palace"; Шастой жирибецъ, сямая тёлка "A stallion makes six, a heifer makes seven"; къ старику ни нагой "he never set foot in the old man’s house again"; горя мыкать "to drag out his sorrow".

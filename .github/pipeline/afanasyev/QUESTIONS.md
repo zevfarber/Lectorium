@@ -1369,3 +1369,10 @@
 - «залѣсъ» gives залез in the modern line here (mtHere), but залес in pravda-i-krivda-v1-2, published earlier; the two could be brought into line.
 - Stresses and dialect headwords are from knowledge; no dictionary was opened.
 - sivko-burko-1, -2 and kosoruchka-1, -2 are still passed over (entry of 2026-12-26; Zev was notified on 2026-12-28).
+
+## 2027-01-02 · volk-v2 (Part II no. 2) published
+- «На кустики дварецъ» (p. 184): read as probably на кустикѣ, ‘on a little bush’; дварецъ may be ‘palace’ or ‘little homestead’. The print explains neither, and the note says so.
+- «вазить» (footnote: ‘бить’) taken as probably возить; not checked in a dialect dictionary, nor is the stress of «сямая».
+- «бы̀ла пять» keeps its dialect form in the modern line; the voice has no stress marks and may say была́. Worth a listen.
+- The English title “The Wolf” is the same as that of volk (Part IV); both translate the printed title.
+- sivko-burko-1, -2 and kosoruchka-1, -2 are still passed over (entry of 2026-12-26; Zev was notified on 2026-12-28).

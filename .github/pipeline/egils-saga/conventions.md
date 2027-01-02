@@ -11,7 +11,7 @@ Record: `../text-sources.json`.
 - The editor numbers the sentences inside a chapter (**2.**, **3.** …). Leave the numbers out of the text; they are used only to say where a part begins or ends, and in the logs.
 - The margin has the running chapter number ("Eg. II.") and sometimes a date: not text.
 - Paragraphs are the print's indents. In dialogue every speech is often its own indented line: keep it as its own paragraph.
-- Three long poems follow the saga (pp. 297–315): Hǫfuðlausn, Sonatorrek, Arinbjarnarkviða. Their `# n` lines are the stanza numbers.
+- Three long poems follow the saga (pp. 296–315): Hǫfuðlausn, Sonatorrek, Arinbjarnarkviða. Their `# n` lines are the stanza numbers.
 - The verses are printed in an older spelling than the prose (þ for ð, es for er, and so on). Keep it: it is the edition's way of showing that the verses are older.
 
 ## The verses

@@ -31,6 +31,8 @@ CARRIER = {
 CV = {"de": {"a": "a", "ā": "aː", "e": "ɛ", "ē": "e", "i": "ɪ", "ī": "iː", "o": "ɔ", "ō": "o", "u": "ʊ", "ū": "u"},
       "en": {"a": "ɑ", "ā": "ɑ", "e": "ɛ", "ē": "eɪ", "i": "ɪ", "ī": "i", "o": "ɔ", "ō": "oʊ", "u": "ʊ", "ū": "u"},
       "es": {k: U.normalize("NFD", k)[0] for k in V}}
+CARRIER["de2"], CV["de2"] = dict(CARRIER["de"], **{"ṯ": "θ", "ḏ": "ð"}), CV["de"]        # trial: does the voice take these?
+CARRIER["en2"], CV["en2"] = dict(CARRIER["en"], **{"ḥ": "x", "ḵ": "x"}), CV["en"]
 AR = {"ʾ": "ء", "b": "ب", "ḇ": "و", "g": "ج", "ḡ": "غ", "d": "د", "ḏ": "ذ", "h": "ه", "w": "و", "z": "ز", "ḥ": "خ", "ṭ": "ط", "y": "ي",
       "k": "ك", "ḵ": "خ", "l": "ل", "m": "م", "n": "ن", "s": "س", "ʿ": "ع", "p": "ب", "p̄": "ف", "ṣ": "ص", "q": "ق", "r": "ر", "š": "ش",
       "t": "ت", "ṯ": "ث"}
@@ -45,7 +47,7 @@ def letters(w):
     out = []
     for i, c in enumerate(L):
         out.append(c)
-        if c not in V and c not in NO_DOUBLE and 0 < i < len(L) - 1 and L[i - 1] in "aeu" and L[i + 1] in V and not ONE.match("".join(L[i - 1:])):
+        if c not in V and c not in NO_DOUBLE and 0 < i < len(L) - 1 and L[i - 1] in "aeu" and L[i + 1] in V and not (ONE.match("".join(L[i - 1:])) and (i < 2 or L[i - 2] not in "ntm")):
             out.append(c)
     return out
 

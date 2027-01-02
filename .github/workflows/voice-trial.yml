@@ -55,7 +55,7 @@ jobs:
         if: inputs.what == 'syriac'
         env:
           GOOGLE_TTS_KEY: ${{ secrets.GOOGLE_TTS_KEY }}
-        run: python3 .github/listen/syriac_trial.py paradise-153 25 out
+        run: python3 .github/listen/syriac_trial.py paradise-153 25 out de,de2,en,en2
       - uses: actions/upload-artifact@v4
         with:
           name: voice-trial

@@ -1355,3 +1355,10 @@
 - Inferred, not looked up: the headwords посіда́ти (Ukrainian) for «пасѣдавши» and разгляда́ць (Belarusian) for «разглядавъ»; the stresses of воупасли, сюю and припудя (the entries say so).
 - Part 2, for the drafter: «въ великой пригодѣ» as in unit 29 of part 1. «Онъ» (p. 93) beside the usual «Іонъ»; «јонъ паѣхавъ и ставъ дажидацца» (p. 94) may repeat the verb before by mistake: keep the print and say so.
 - sivko-burko-1, -2 and kosoruchka-1, -2 are still passed over (entry of 2026-12-26; Zev was notified on 2026-12-28).
+
+## 2027-01-02 · fedor-tugarin-i-anastasiya-prekrasnaya-2 (Part I no. 14, part 2) published
+- Stresses not confirmed, and the entries say so: снѣданье, зельё, паѣдавъ, атимешъ. Stresses and dialect headwords are mostly from knowledge; a few were checked on Wiktionary.
+- «јонъ паѣхавъ и ставъ дажидацца» (p. 94): the verb may be repeated by mistake; kept as printed and noted. «Онъ» (p. 93) kept and noted.
+- «счасливъ-жа» is счаслив жа in the modern line (the т not supplied, as with безсчасной). Final -шъ after a verb gives -шь (павидишъ, атимешъ); «аддашъ», «падыдешъ» of part 1 still give -ш and could be brought into line.
+- The shared entry for «што» is at 257 characters: “which” and “as” did not fit and are in the notes only.
+- sivko-burko-1, -2 and kosoruchka-1, -2 are still passed over (entry of 2026-12-26; Zev was notified on 2026-12-28).

@@ -8021,3 +8021,10 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - **Without a note on the alternative:** P2156L01 بنات عمها, read accusative (she kisses her cousins too); nominative, "and her cousins did likewise", is possible. P2155L08 تعزم is pointed taʿzimu, "recites spells", following the shared glossary.
 - Drafted by the run itself, reviewed once by a helper who read the Arabic before the draft; its three required corrections and all its optional ones were applied. The page images were not opened again, and no dictionary was opened: the remarks on kinf, Qamār and qaṭaʿa bi- are from general knowledge.
 - Nothing falls under §0a. No advisory. Nothing waits on the owner.
+
+## Night 741 (published 2027-01-02, extra run, unattended)
+
+- **No misprints.** The print's الهنأ (for الهناء) is kept and noted, and so is the feminine أعينهن said of the brother and the cousins together.
+- **Least certain readings:** P2158L01 تشكرين لنا فضله, taken as "you praise his kindness to us (the hearers)", though "you thank him for us" is possible (the note does not give the alternative); P2158L12 ولم اشك, taken as a true past, "I never doubted", on the reviewer's advice; P2158L11 محبتي عندك, taken as her love for him, with a note.
+- Four drafters, one reviewer who read the Arabic before the draft; all its required and optional corrections were applied. The page images were not opened again, and no dictionary was opened: the remark on the seventh day after a birth is from general knowledge.
+- Nothing falls under §0a. No advisory. Nothing waits on the owner.

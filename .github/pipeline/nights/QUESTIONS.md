@@ -8051,3 +8051,12 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - **Reading chosen where another is possible:** سرير الملك (P2163L10, L13) as al-malik, 'the king's throne'; al-mulk, 'the throne of the kingdom', is as good and perhaps more usual. The first note gives both.
 - One reviewer read the Arabic before the draft; both its required corrections were applied, without its remark that the damaged verse is a syllable short, since the line can be scanned in full. The page images were not opened again, and no dictionary was opened.
 - Nothing falls under §0a. No advisory. Nothing waits on the owner.
+
+## Night 744 (P2164L14–P2167L04, published 2027-01-02, extra run, unattended)
+- **Corrected (2, in `emend.json`):** P2164L18 ياسم → باسم; P2166L16 عضن → غصن. Also P2166L15 الَمها: the fatḥa stands one letter early and is set right in the pointing, with a note (no letter changes, so no `emend.json` entry).
+- **Kept as printed, with a note:** P2165L02 القوي من الضعيف (the two nouns have probably changed places); P2166L03 مَجَاجَةً, doubtful (read as mujāja, 'a mouthful'; perhaps lajāja or majāna); P2166L09 تَعْشِقُ and the misplaced marks of that line; P2167L01 وصف, read as a noun, with a preposition perhaps lost before it; P2165L20 اولا = 'or not'; P2166L08 يقظانا; علي for على twice.
+- **Readings chosen where another is possible:** P2165L01 تاج الملك as al-mulk. الملكة جوهرة is 'the queen' in the literal layer and 'Princess Jawhara' in the idiomatic; later nights should keep it.
+- The notes name Bashshār ibn Burd (P2166L09, second half) and al-ʿAbbās ibn al-Aḥnaf (P2166L03, a similar line) from memory; neither was looked up.
+- Shared glossary: the damaged letters in the entry فَأَحَبَّهُ were repaired; its meaning is unchanged.
+- One reviewer read the whole night; all required and optional corrections were applied. The page images were not opened again.
+- Nothing falls under §0a. No advisory. Nothing waits on the owner.

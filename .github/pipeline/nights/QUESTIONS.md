@@ -8106,3 +8106,10 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - **Least certain word:** P2183L16 اللوج. Its dot is clear but much smaller than a normal one, and may be a speck in اللوح. Kept as both readers had it.
 - **Kept as printed, for the publishing runs to judge:** P2179L14 فرأي and P2180L12 رأي (رأى); P2181L13 and P2185L15 اين (ابن); P2182L04 محي; P2182L09 ارزاتهم (ارزاقهم); P2182L18 اناحي (انا حي); P2183L16 اللوج (اللوح); P2183L21 وضار (وصار); P2185L18 الشيح (الشيخ); P2185L20 تسؤني.
 - Word spacing follows the print only roughly where the type is loosely set. Running heads, including the two-line one on PDF 2205, are not transcribed. No retrain of the draft model was attempted. Nothing waits on the owner.
+
+## Night 749 (P2176L04–P2179L03, published 2027-01-02, unattended)
+- **Corrected (6, in `emend.json`):** P2176L04 والاربعرن → والاربعون; P2176L11 قانا → فانا; P2176L13 فرق → فوق; P2177L01 وجليه → رجليه; P2177L14 بذر → بدر; P2177L21 خلقه → خلفه.
+- **Kept as printed, with a note:** P2178L18 علي for على; عطشانا with -an (twice); P2177L02 لولا before a verb; P2178L09 وقع الحرب; P2178L22 بحيٰوته; P2178L23 تسألي على.
+- **Readings chosen where another is possible:** المعطشة as al-muʿṭisha, 'thirst-giving'; مرسينة as Marsīna; P2178L18–19 الملك as al-mulk, 'the kingship', not al-malik.
+- One reviewer read the whole night; its one required and four optional corrections were applied. The page images were not opened again, and no dictionary was opened: the remarks on marsīn, sāsa and the spelling of ḥayāt are from general knowledge.
+- Nothing falls under §0a. No advisory. Nothing waits on the owner.

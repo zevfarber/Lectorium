@@ -1376,3 +1376,12 @@
 - «бы̀ла пять» keeps its dialect form in the modern line; the voice has no stress marks and may say была́. Worth a listen.
 - The English title “The Wolf” is the same as that of volk (Part IV); both translate the printed title.
 - sivko-burko-1, -2 and kosoruchka-1, -2 are still passed over (entry of 2026-12-26; Zev was notified on 2026-12-28).
+
+## 2027-01-02 · kot-petukh-i-lisa-v2 (Part II no. 3) published
+- «гуменьцы» (p. 185; footnote: ‘Гумно’): read as probably a singular (гуменце); a plural is possible, and the note says so.
+- «сваимъ падворьемъ»: read as most probably ‘in your own homestead, with all your household’; the print does not explain it.
+- «пык(о)латилъ» gives пыколатил in the modern line: the bracket restores a lost letter and the dialect vowels stay. «денешки» gives денежки, taken as spelling only.
+- The stresses of Димеша, Ремеша, Чучилка, Пачучилка and гуменце were not checked in a dictionary; the names are worth a listen.
+- The shared glossary stresses лиса́нька but ли́санькин; not checked, left as it is.
+- The English title is the same as that of kot-petukh-i-lisa (Part IV); both translate the printed title.
+- sivko-burko-1, -2 and kosoruchka-1, -2 are still passed over (entry of 2026-12-26; Zev was notified on 2026-12-28).

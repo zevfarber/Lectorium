@@ -550,3 +550,5 @@ House renderings added 2027-01-02 (Part I no. 14, part 2): цялющая и ж�
 House renderings added 2027-01-02 (Part II no. 1, dialect of Lipetsk district): курычка "little hen"; кычатокъ "cockerel" (кочетъ "the cock"); арѣшня "hazel bush"; хазяйка "the mistress"; апаръ "batter"; на що "Why … ?"; У миня … "… my …".
 
 House renderings added 2027-01-02 (Part II no. 2, dialect of Lipetsk district): Жилъ жилецъ "There dwelt a dweller"; На кустики дварецъ "On a little bush his palace"; Шастой жирибецъ, сямая тёлка "A stallion makes six, a heifer makes seven"; къ старику ни нагой "he never set foot in the old man’s house again"; горя мыкать "to drag out his sorrow".
+
+House renderings added 2027-01-02 (Part II no. 3, dialect of Lipetsk district): качетунюшка "cockerel darling"; котинька "cat dear"; катунюшка "cat darling"; лисынька "fox dear"; за крутыя горы, за быстрыя воды "beyond the steep mountains, beyond the swift waters"; зылаты яблочки катать "roll golden apples"; Чучилка, Пачучилка "Chuchilka, Pachuchilka"; жить ды паживать, ды денешки наживать "to live and thrive, and to lay by their pennies".

@@ -1437,3 +1437,13 @@
 - Stresses not confirmed: тетерька, йдить. Worth a listen: «титерькыю», «пажалывалъ», «кисилю», «исталки», «каня», «рага», «авцу», «утыкъ», «пыварачевыйси».
 - The English title carries “(second telling)”, as elsewhere; the entry for Part VI no. 14 (myena-v6) does not have its suffix yet.
 - sivko-burko-1, -2 and kosoruchka-1, -2 are still passed over (entry of 2026-12-26; Zev was notified on 2026-12-28).
+
+## 2027-01-02 · demyan-muzhichok (Part II no. 11) published
+- «Не(и)чево, нечево!» (p. 204): both words mean ничего ‘never mind’, but the modern line and the voice have “Ничего, нечего”, since one spelling serves every «нечево» of the tale («нечево дѣлать» needs нечего); the note says so.
+- «да лошадь и пробилъ» (p. 204): taken in the sense Dahl gives, ‘to lose a wager or a stake’, with a play on побить; very likely, not proved.
+- «ни чортъ пе(и)халъ, самъ попалъ» (p. 204): names no person; given as “you fell into it yourself”, and the note says so.
+- «хорошо-само лучшо» (p. 204): read by its sense as ‘good, the very best’, though the hyphen joins the first two words.
+- «сотъ полуторыхъ» (p. 204): about a hundred and fifty; that roubles are meant is inferred.
+- «шшокѣ» is щеке and «лучшо» лучше in the modern line, as a matter of spelling only; «хозейнъ», «ѣсъ», «вынёсъ», «вывёлъ» stay as the teller says them.
+- Stresses not confirmed: чика, ество. Worth a listen: «хозейна», «потчуётъ», «ес», «вынёсъ», «вывёлъ», «хорошо-само».
+- sivko-burko-1, -2 and kosoruchka-1, -2 are still passed over (entry of 2026-12-26; Zev was notified on 2026-12-28).

@@ -8067,3 +8067,13 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - **Readings chosen where another is possible:** P2168L14 وذكرنا لاوصافها as a verbal noun, 'our mentioning'; P2168L16–L18, the verbs after دعنا all as jussives; P2169L01 الملك as al-mulk, 'the kingship'.
 - One reviewer read the Arabic before the draft; it had no required corrections, and both its optional ones were applied. The page images were not opened again, and no dictionary was opened.
 - Nothing falls under §0a. No advisory. Nothing waits on the owner.
+
+## PDF 2192–2199 (pp. 2170–2177, vol. 3 pp. 561–568, archived 2027-01-02, extra run, unattended)
+- **Two readings, one helper per page for each, neither seeing the other.** A program found 17 differences. Both readers start from the same machine draft, so a third helper settled the differences and was also asked to read every line of the agreed text against the page bands. Only our own scan was used.
+- **Asterisks on two pages had one reader.** On PDF 2192 the second reader, and on PDF 2193 the first, left out the ornaments between clauses. A script copied them from the other reading (19 and 11), and the third helper checked each one on the page. The other six pages have them from both readers.
+- **Corrected in agreed text (3):** P2172L17 كفؤا; P2173L21 رأٰهم; P2174L16 فرأٰها (medium).
+- **Other medium verdicts:** P2171L21 علي (two dots run together; neither reader had it, and the run saw the same on the enlargement); P2172L01 كنتُ; P2175L10 الّا; P2175L17 اروح; P2176L10 شبرا (battered middle letter); P2176L11 قانا; P2176L14 الى; P2176L15 رأى; P2177L14 بذر (remnant of a dot). No low verdicts.
+- **Least certain word:** P2170L09 مكسووين. The second و is battered and a broken upright mark stands between it and the ي; the mark is not recorded. The sense wants مكسورين.
+- **Kept as printed, for the publishing runs to judge:** P2172L04 جتى (حتى); P2172L10 حتي; P2174L16 فوقغت (فوقعت); P2176L04 والاربعرن (والاربعون); P2176L11 قانا (فانا); P2176L13 فرق (فوق); P2176L19 تفلت is as printed; P2177L01 وجليه (رجليه); P2177L14 بذر (بدر); P2177L21 خلقه (خلفه).
+- **The index:** the label of Night 749 is misprinted, so `tools/nights_index.py` could not read its number. That one spelling was added to its list, as was done for earlier misprinted labels; the check itself is unchanged.
+- Running heads are not transcribed. Nothing waits on the owner.

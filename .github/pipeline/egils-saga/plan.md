@@ -59,7 +59,7 @@
 | egils-saga-053 | Egill gives his judgment | chapters 82–83, pp. 280–284 | published |
 | egils-saga-054 | The feast at Álptanes | chapter 84, pp. 284–288 | published |
 | egils-saga-055 | Egill in old age | chapters 85–86, pp. 288–294 | published |
-| egils-saga-056 |  | chapter 87, pp. 294–295 | todo |
+| egils-saga-056 | The kin of the men of Mýrar | chapter 87, pp. 294–295 | established |
 | egils-saga-057 |  | pp. 297–301 | todo |
 | egils-saga-058 |  | pp. 301–309 | todo |
 | egils-saga-059 |  | pp. 309–315 | todo |

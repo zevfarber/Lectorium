@@ -61,5 +61,5 @@
 | egils-saga-055 | Egill in old age | chapters 85–86, pp. 288–294 | published |
 | egils-saga-056 | The kin of the men of Mýrar | chapter 87, pp. 294–295 | published |
 | egils-saga-057 | Egill’s praise-poem for King Eiríkr | pp. 296–302 | published |
-| egils-saga-058 |  | pp. 302–308 | todo |
+| egils-saga-058 | Egill’s lament for his sons | pp. 302–308 | established |
 | egils-saga-059 |  | pp. 309–315 | todo |

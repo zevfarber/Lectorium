@@ -1,7 +1,10 @@
 #!/usr/bin/env python3
 """Syriac (Paradise of the Fathers) for the voices: from each unit's `tr`, which syr.py makes from the printed vowels.
 
-Three readings of one word (2027-01-02):
+In use: the German voice reading `ipa` (build_pinned.py), first of ten in the phoneme check of 2027-01-02 (syriac_trial.py;
+scores in .github/pipeline/paradise/voice.md). It takes θ and ð, though German has neither.
+
+Three readings of one word:
   ideal_ipa   the convention's own sounds, classical East Syriac: ḇ as w, ḥ and ḵ as ch in loch, ṯ ḏ as in thin, this;
   ipa         the nearest sounds a carrier voice has (de, en, es), for per-word IPA pins;
   arabic      fully vowelled Arabic letters, for an Arabic voice (after say_g2p.uga_arabic).
@@ -9,8 +12,11 @@ Three readings of one word (2027-01-02):
 means that the consonant is doubled (ṣalī = ṣallī), except for the throat sounds, r, and a soft letter.
 Stress is on the last syllable but one.
 """
-import re, unicodedata as U
+import os, re, sys, unicodedata as U
 from xml.sax.saxutils import escape as _esc
+
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "pipeline", "paradise"))
+import syr                                             # noqa: E402  the transliteration, one copy
 
 V = "aāeēiīoōuū"
 LETTER = re.compile(r"p̄|[^\W\d_]|[ʾʿ]")
@@ -21,8 +27,8 @@ IDEAL = {"ʾ": "ʔ", "b": "b", "ḇ": "w", "g": "g", "ḡ": "ɣ", "d": "d", "ḏ
          "r": "r", "š": "ʃ", "t": "t", "ṯ": "θ"}
 VOW = {"a": "a", "ā": "aː", "e": "ɛ", "ē": "eː", "i": "i", "ī": "iː", "o": "ɔ", "ō": "oː", "u": "u", "ū": "uː"}
 CARRIER = {
-    "de": dict({k: IDEAL[k] for k in "bghdzlmnsprtk"}, **{"ʾ": "", "ʿ": "", "ḇ": "w", "ḡ": "g", "ḏ": "d", "w": "w", "ḥ": "x", "ṭ": "t", "y": "j",
-               "ḵ": "x", "p̄": "f", "ṣ": "s", "q": "k", "š": "ʃ", "ṯ": "s"}),
+    "de": dict({k: IDEAL[k] for k in "bghdzlmnsprtk"}, **{"ʾ": "", "ʿ": "", "ḇ": "w", "ḡ": "g", "ḏ": "ð", "w": "w", "ḥ": "x", "ṭ": "t", "y": "j",
+               "ḵ": "x", "p̄": "f", "ṣ": "s", "q": "k", "š": "ʃ", "ṯ": "θ"}),
     "en": dict({k: IDEAL[k] for k in "bghdzlmnspwtk"}, **{"ʾ": "", "ʿ": "", "ḇ": "w", "ḡ": "g", "ḏ": "ð", "ḥ": "h", "ṭ": "t", "y": "j",
                "ḵ": "k", "p̄": "f", "ṣ": "s", "q": "k", "r": "ɹ", "š": "ʃ", "ṯ": "θ"}),
     "es": dict({k: IDEAL[k] for k in "bgdlmnsprtk"}, **{"ʾ": "", "ʿ": "", "ḇ": "w", "w": "w", "ḡ": "g", "ḏ": "d", "h": "x", "z": "s", "ḥ": "x",
@@ -31,8 +37,6 @@ CARRIER = {
 CV = {"de": {"a": "a", "ā": "aː", "e": "ɛ", "ē": "e", "i": "ɪ", "ī": "iː", "o": "ɔ", "ō": "o", "u": "ʊ", "ū": "u"},
       "en": {"a": "ɑ", "ā": "ɑ", "e": "ɛ", "ē": "eɪ", "i": "ɪ", "ī": "i", "o": "ɔ", "ō": "oʊ", "u": "ʊ", "ū": "u"},
       "es": {k: U.normalize("NFD", k)[0] for k in V}}
-CARRIER["de2"], CV["de2"] = dict(CARRIER["de"], **{"ṯ": "θ", "ḏ": "ð"}), CV["de"]        # trial: does the voice take these?
-CARRIER["en2"], CV["en2"] = dict(CARRIER["en"], **{"ḥ": "x", "ḵ": "x"}), CV["en"]
 AR = {"ʾ": "ء", "b": "ب", "ḇ": "و", "g": "ج", "ḡ": "غ", "d": "د", "ḏ": "ذ", "h": "ه", "w": "و", "z": "ز", "ḥ": "خ", "ṭ": "ط", "y": "ي",
       "k": "ك", "ḵ": "خ", "l": "ل", "m": "م", "n": "ن", "s": "س", "ʿ": "ع", "p": "ب", "p̄": "ف", "ṣ": "ص", "q": "ق", "r": "ر", "š": "ش",
       "t": "ت", "ṯ": "ث"}
@@ -108,11 +112,16 @@ def sentence_ssml(s, lang="de"):
     return "<speak>" + out + t[pos:].replace(":", ",") + "</speak>"
 
 
+def word_ipa_map(story, word_key):
+    """{glossary key: pins} for the word clips; a number is its number word or words."""
+    return {word_key(w): " ".join(ipa(x) for x in syr.word(w).split())
+            for s in story["sentences"] for w in syr.WORD.findall(s["t"])}
+
+
 def sentence_arabic(t, persian=False):
     return WORD.sub(lambda m: arabic(m[0], persian), t).replace(":", "،")
 
 
 if __name__ == "__main__":
-    import sys
     for w in sys.argv[1:]:
         print(w, "".join(letters(w)), ideal_ipa(w), *(ipa(w, x) for x in CARRIER), arabic(w))

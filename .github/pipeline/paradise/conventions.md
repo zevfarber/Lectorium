@@ -52,7 +52,8 @@ translation (Ward, Wortley, Chitty, Meyer) is opened by the drafter. The reviewe
 its transliteration in full dictionary form, soft letters included (ܡܕܒܪܐ maḏbrā), verbs in the perfect of the stem used. Entries are general to the form and carry no part numbers.
 
 ## Voice
-Silent for now (`langCode` null). To be chosen by the phoneme check once voicing resumes: see `voice.md`.
+`langCode` is null; the sound comes from `tr` by script (`.github/scripts/syriac_g2p.py`, German voice), made by the audio sweep after a part is published. So a wrong
+`tr` is also a wrong sound. How the voice was chosen: `voice.md`.
 
 ## House renderings (add as they are settled)
 ܣܒܐ sāḇā "old man"; ܣ̈ܒܐ "the elders" in headings · ܐܒܐ before a name "Abba" · ܝܚܝܕܝܐ "solitary" in `l`, "monk" in `i` · ܕܝܪܝܐ "monk" · ܫܠܝܐ "stillness" · ܩܠܝܬܐ "cell" ·

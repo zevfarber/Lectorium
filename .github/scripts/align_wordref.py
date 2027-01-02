@@ -41,7 +41,9 @@ WORD_CLASS = ('A-Za-z\u00c0-\u00d6\u00d8-\u00f6\u00f8-\u00ff\\u0100-\\u024F\\u03
               # Hangul (2026-11-22), as in reader.html and wordre.py
               '\\u1100-\\u11FF\\u3131-\\u318E\\u303B\\uA960-\\uA97F\\uAC00-\\uD7A3\\uD7B0-\\uD7FF'
               # Spacing modifier letters + superscript n (2026-12-22, Hewitt's Mohawk), as in reader.html
-              '\\u02B0-\\u02FF\\u207F')
+              '\\u02B0-\\u02FF\\u207F'
+              # Syriac letters and points (2027-01-02), as in reader.html and wordre.py
+              '\\u0710-\\u074F')
 HAN_CLASS = '\\u3400-\\u4DBF\\u4E00-\\u9FFF\\uF900-\\uFAFF'
 WORD_PAT = '[' + HAN_CLASS + ']|[' + WORD_CLASS + ']+(?:[-\\[\\]()][' + WORD_CLASS + ']+)*'
 WORD_RE = re.compile(WORD_PAT)

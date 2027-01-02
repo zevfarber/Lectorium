@@ -14,8 +14,6 @@ MODELS = ["facebook/wav2vec2-lv-60-espeak-cv-ft", "facebook/wav2vec2-xlsr-53-esp
 CANDIDATES = [("ar-XA-Chirp3-HD-Achernar", "ar", 1.0), ("ar-XA-Chirp3-HD-Achernar", "ar-fa", 1.0), ("ar-XA-Wavenet-A", "ar", 0.9),
               ("ar-XA-Wavenet-B", "ar", 0.9), ("ar-XA-Wavenet-B", "ar-fa", 0.9), ("de-DE-Wavenet-B", "de", 0.85),
               ("en-US-Wavenet-D", "en", 0.85), ("es-ES-Wavenet-E", "es", 0.85)]
-if len(sys.argv) > 4:                                   # only these, by the second name: de,de2,en2
-    CANDIDATES = [c for c in CANDIDATES + [("de-DE-Wavenet-B", "de2", 0.85), ("en-US-Wavenet-D", "en2", 0.85)] if c[1] in sys.argv[4].split(",")]
 SAME = {"v": "w", "ħ": "x"}
 
 

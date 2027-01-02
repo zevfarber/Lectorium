@@ -31,6 +31,7 @@ jobs:
           sparse-checkout: |
             /.github/scripts/
             /.github/listen/
+            /.github/pipeline/paradise/syr.py
             /havamal-*.json
             /paradise-153.json
             /audio/havamal-gestathattr/
@@ -55,7 +56,7 @@ jobs:
         if: inputs.what == 'syriac'
         env:
           GOOGLE_TTS_KEY: ${{ secrets.GOOGLE_TTS_KEY }}
-        run: python3 .github/listen/syriac_trial.py paradise-153 25 out de,de2,en,en2
+        run: python3 .github/listen/syriac_trial.py paradise-153 25 out
       - uses: actions/upload-artifact@v4
         with:
           name: voice-trial

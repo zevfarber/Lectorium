@@ -2,7 +2,7 @@
 
 Generated from the repository by `.github/scripts/build_status.py` on every change to the library or a production folder. **This file is the status. Do not report status from notes, old plans, memory or scheduled-task prompts; read this file (or re-run the script).**
 
-_Last changed: 2027-01-02 13:36 UTC_
+_Last changed: 2027-01-02 14:36 UTC_
 
 Counting rule: a work is finished when its production folder has a `DONE` file, or when it has no production folder at all. Parts listed under "set aside" are in the work's `BLOCKED` file and wait for a decision; the queue moves past them.
 
@@ -37,7 +37,7 @@ Counting rule: a work is finished when its production folder has a `DONE` file, 
 - **Grettis saga** (`grettis-saga`) — FINISHED: 70 of 70 parts published
 - **Laxdæla saga** (`laxdaela-saga`) — FINISHED: 70 of 70 parts published
 - **Völsunga saga** (`volsunga-saga`) — FINISHED: 28 of 28 parts published
-- **The Videvdad (Vendidad)** (`videvdad`) — WORKING NOW: 1 of 49 parts published
+- **The Videvdad (Vendidad)** (`videvdad`) — WORKING NOW: 2 of 49 parts published
 - **The Saga of the Greenlanders** (`graenlendinga-saga`) — waiting in line: 0 of 9 parts published
 - **The Saga of Erik the Red** (`eiriks-saga-rauda`) — waiting in line: 0 of 11 parts published
 - **Gunnlaugs saga** (`gunnlaugs-saga`) — waiting in line: 0 of 12 parts published

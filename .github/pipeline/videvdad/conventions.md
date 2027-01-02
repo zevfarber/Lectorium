@@ -72,6 +72,15 @@ Zarathushtra · Ahura Mazda · Angra Mainyu · Yima · Spitama · Airyaman · Sr
 | druj- | the Lie | the Lie |
 | aṣ̌auuan- / druuaṇt- | righteous / wicked | righteous / wicked |
 | tanu.pərəθa- | body-forfeit | whose body is forfeit |
+| paitiiārəm frākərəṇtat̰ (aŋrō mainiiuš) | a-counter-evil hacked-out | hacked out a plague |
+| frāθβərəsəm (ahurō mazdā̊) | I-shaped-out | I … shaped |
+| pouru.mahrka- | many-deathed | full of death |
+| daēuuō.dāta- | demon-made | made by demons |
+| ṣ̌ōiθra- | dwelling-land | dwelling-land |
+| -ṣ̌aiiana- | …-dwelt | where the … live |
+| anāpərəθa- | un-atonable | beyond atonement |
+| aiβištar- | overlord | overlord (meaning uncertain) |
+| araθβiia- | untimely | out of its time |
 
 ## Sound
 None yet. `langCode` is null. The run never builds audio.

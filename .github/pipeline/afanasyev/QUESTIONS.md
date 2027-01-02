@@ -1400,3 +1400,12 @@
 - Stresses not confirmed: соморота, некошна, сиротать, коришшо, молодца. Worth a listen: «по̀ трою», «сѣдь», «коришшо», «отсикли», «въ живѣ».
 - The shared entries «то» and «по̀» have no room left for ‘then’ and ‘each’; the notes to units 5, 8 and 19 carry them.
 - sivko-burko-1, -2 and kosoruchka-1, -2 are still passed over (entry of 2026-12-26; Zev was notified on 2026-12-28).
+
+## 2027-01-02 · ne-lyubo-ne-slushay-v2 (Part II no. 7) published
+- «сыграй пѣсенку» (p. 194): probably ‘sing’, as in folk speech; the English “Give me a song” leaves ‘play’ open, and the note says “most likely”.
+- «тю-лю-лю лю» (p. 196) has no last hyphen in the print; kept, and the note says that it was probably lost.
+- «грѣшнымъ людямъ» (p. 195): sinners, or simply mortals; the note gives both.
+- Stresses not confirmed: закроптался, щипитъ, тю-лю-лю, камари, комарей, поболѣе. Worth a listen: «свари́тся», «по̀ лбу», «до̀роги», «щипитъ», «ѣзжалъ», «Да-ка», «тю-лю-лю лю».
+- The shared entries «то» (‘now …, now …’) and «по» (‘up’) have no room left; the notes of units 53 and 42 carry them.
+- The English title carries “(second telling)”, as elsewhere, now in parts.json too; the entry for Part VI no. 2 does not have its suffix yet.
+- sivko-burko-1, -2 and kosoruchka-1, -2 are still passed over (entry of 2026-12-26; Zev was notified on 2026-12-28).

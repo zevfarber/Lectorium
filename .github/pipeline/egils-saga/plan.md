@@ -62,4 +62,4 @@
 | egils-saga-056 | The kin of the men of Mýrar | chapter 87, pp. 294–295 | published |
 | egils-saga-057 | Egill’s praise-poem for King Eiríkr | pp. 296–302 | published |
 | egils-saga-058 | Egill’s lament for his sons | pp. 302–308 | published |
-| egils-saga-059 |  | pp. 309–315 | todo |
+| egils-saga-059 | Egill’s praise of his friend Arinbjǫrn | pp. 309–315 | established |

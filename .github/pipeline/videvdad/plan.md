@@ -4,7 +4,7 @@
 
 | part | name | range | status |
 |---|---|---|---|
-| videvdad-01 |  | Vd. 1.1–20 | todo |
+| videvdad-01 | The good lands and their plagues | Vd. 1.1–20 | established |
 | videvdad-02-1 |  | Vd. 2.1–19 | todo |
 | videvdad-02-2 |  | Vd. 2.20–31 | todo |
 | videvdad-02-3 |  | Vd. 2.32–43 | todo |

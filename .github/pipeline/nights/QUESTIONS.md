@@ -8084,3 +8084,10 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - **Readings chosen where another is possible:** P2170L07 اكفاء as accusative after mā; P2170L22 تغلظ as taghluẓa (form I) rather than tughliẓa; P2171L08 حتى انك as ḥattā innaka.
 - One reviewer read the whole night; all three required and four optional corrections were applied. The page images were not opened again, and no dictionary was opened.
 - Nothing falls under §0a. No advisory. Nothing waits on the owner.
+
+## Night 747 (P2171L17–P2174L02, published 2027-01-02, unattended)
+- **Corrected (1, in `emend.json`):** P2172L04 جتى → حتى.
+- **Kept as printed:** P2171L21 علي for على (noted) and P2172L10 حتي for حتى (the print's spelling habit, no note); كاد with ان twice (P2173L06), and من هو انت (P2173L09), each with a note.
+- **Readings chosen where another is possible:** كفؤ as kufuʾ rather than kufʾ; P2172L17 اكثر as accusative, joined to kufuʾan; P2173L21 مجردة as accusative of state; P2172L13 حتى انك as ḥattā innaka, as in Night 746.
+- One reviewer read the Arabic before the draft; both its required corrections and all six optional ones were applied. The page images were not opened again, and no dictionary was opened: the remarks on kufuʾ and on ʿilq are from general knowledge and the shared glossary.
+- Nothing falls under §0a. No advisory. Nothing waits on the owner.

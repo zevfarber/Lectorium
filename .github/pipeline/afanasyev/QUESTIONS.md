@@ -1385,3 +1385,10 @@
 - The shared glossary stresses лиса́нька but ли́санькин; not checked, left as it is.
 - The English title is the same as that of kot-petukh-i-lisa (Part IV); both translate the printed title.
 - sivko-burko-1, -2 and kosoruchka-1, -2 are still passed over (entry of 2026-12-26; Zev was notified on 2026-12-28).
+
+## 2027-01-02 · volk-i-koza-v2 (Part II no. 4) published
+- «тычекъ», «тычки» (p. 188; footnote: ‘Гвоздей?’): given as ‘spikes’, no more certain than Afanasyev’s own guess, and the note says so.
+- «на голосъ» (p. 187): the blot over the а is taken for dirt; «на́ голосъ» is possible. The note gives both.
+- The stress of «скорвада», and of «гладышъ» in this sense, was not confirmed. «окатиться», «катиться» (for окотиться, котиться), «казляточковъ» and «скорваду» are worth a listen.
+- The English title is the same as that of volk-i-koza (Part IV); both translate the printed title.
+- sivko-burko-1, -2 and kosoruchka-1, -2 are still passed over (entry of 2026-12-26; Zev was notified on 2026-12-28).

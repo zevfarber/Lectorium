@@ -1409,3 +1409,11 @@
 - The shared entries «то» (‘now …, now …’) and «по» (‘up’) have no room left; the notes of units 53 and 42 carry them.
 - The English title carries “(second telling)”, as elsewhere, now in parts.json too; the entry for Part VI no. 2 does not have its suffix yet.
 - sivko-burko-1, -2 and kosoruchka-1, -2 are still passed over (entry of 2026-12-26; Zev was notified on 2026-12-28).
+
+## 2027-01-02 · lutonyushka-v2 (Part II no. 8) published
+- «съ дива дались ему» (p. 198): found in no dictionary; given as “were lost in wonder at him” (a turn of диву даться), and the note offers the other reading, that they put themselves in his hands.
+- «рѣзко» (p. 197): Afanasyev’s footnote only points to the Regional Dictionary, p. 195, which was not reached; given as “so hard”, and the note says why.
+- «сыночикъ» is «сыночек» in the modern line, as a matter of spelling only.
+- Stresses not confirmed: Лутоня and its forms, Лутонюшка, полатки. Worth a listen: «до не́льзя» (the voice gets it without the accent), «смятана», «еслибы», «взялъ-залѣзъ».
+- The shared entry «то» has no room left for «и то» ‘true enough’; the entry «и» and the notes of units 12 and 51 carry it. The shared entry «убила» has a Ukrainian infinitive as its headword; the Russian one is only added after it.
+- sivko-burko-1, -2 and kosoruchka-1, -2 are still passed over (entry of 2026-12-26; Zev was notified on 2026-12-28).

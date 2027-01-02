@@ -1417,3 +1417,13 @@
 - Stresses not confirmed: Лутоня and its forms, Лутонюшка, полатки. Worth a listen: «до не́льзя» (the voice gets it without the accent), «смятана», «еслибы», «взялъ-залѣзъ».
 - The shared entry «то» has no room left for «и то» ‘true enough’; the entry «и» and the notes of units 12 and 51 carry it. The shared entry «убила» has a Ukrainian infinitive as its headword; the Russian one is only added after it.
 - sivko-burko-1, -2 and kosoruchka-1, -2 are still passed over (entry of 2026-12-26; Zev was notified on 2026-12-28).
+
+## 2027-01-02 · nabitoy-durak (Part II no. 9) published
+- «канунъ да ладанъ» (p. 199): given as “Funeral honey and incense!”, taking канунъ as the honeyed food or drink in memory of the dead; it can also be the service said for them, and the note says so.
+- «таскать — не перестать!» (p. 199), where the mother had said «не перетаскать»: clear in the print, so kept as the fool’s own slip, not corrected as a misprint.
+- «хохла» (p. 199): “a Ukrainian” in `i`, ‘khokhol’ in `l`; the note says that the word is an insult today. Why the fool speaks of himself so is not known.
+- «сскочили» stays «сскочили» in the modern line, as a folk form; the note gives соскочили.
+- Marks on «ѣду̀» and «подерга̀ли» in the last footnote (p. 200) are read as the printer’s stress marks; the page has stray flecks of the same slant, so they could be dirt. They touch only the source file.
+- The last footnote is a whole second tale, and the note to the last unit but one is long because of it.
+- The shared entries «за» and «то» have no room for «за то» ‘for that’; the note of that unit carries it.
+- sivko-burko-1, -2 and kosoruchka-1, -2 are still passed over (entry of 2026-12-26; Zev was notified on 2026-12-28).

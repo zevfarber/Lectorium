@@ -1427,3 +1427,13 @@
 - The last footnote is a whole second tale, and the note to the last unit but one is long because of it.
 - The shared entries «за» and «то» have no room for «за то» ‘for that’; the note of that unit carries it.
 - sivko-burko-1, -2 and kosoruchka-1, -2 are still passed over (entry of 2026-12-26; Zev was notified on 2026-12-28).
+
+## 2027-01-02 · myena-v2 (Part II no. 10) published
+- «исталки» (p. 201) is read as истолки ‘pound’, and «хужъ (хошь, хочь)» (p. 203) as forms of хоть ‘at least’; the print explains neither, and the notes say so.
+- «у жинѣ (жены)» and «хужъ (хошь, хочь)»: the whole words in brackets are the edition’s, kept in the text, and the voice reads them too.
+- Whether the golden grouse is a live bird or made of gold is left open, as in the tale.
+- In eight verbs the final ь is an italic letter in the print (идёть, нисёть …); written as plain ь, and the first note mentions it.
+- «намъ утку на клюшку.» (p. 203) lacks the closing mark; supplied and noted. The comma missing after «мужичокъ» (p. 202) is left missing.
+- Stresses not confirmed: тетерька, йдить. Worth a listen: «титерькыю», «пажалывалъ», «кисилю», «исталки», «каня», «рага», «авцу», «утыкъ», «пыварачевыйси».
+- The English title carries “(second telling)”, as elsewhere; the entry for Part VI no. 14 (myena-v6) does not have its suffix yet.
+- sivko-burko-1, -2 and kosoruchka-1, -2 are still passed over (entry of 2026-12-26; Zev was notified on 2026-12-28).

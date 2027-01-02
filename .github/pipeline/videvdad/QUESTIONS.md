@@ -9,3 +9,6 @@
   sentence is an old gloss); § 10 aiβiṣ̌uuat̰, sifat̰, nəmaŋha, barəθre. §§ 11, 15, 19 təm: Geldner prints it against nearly all his manuscripts (p. 9, § 11 n. 3); decided meanwhile: his text is translated and the note gives the other reading.
 - 2027-01-02 · videvdad-02-1, suβrā- (§ 6: arrow, ring or seal?) is left as "suvra". It returns in §§ 30 and 38: the next parts must use the same word, and aštrā- "whip (?)" must be settled for the lashings in chapters 3–4.
 - 2027-01-02 · videvdad-02-1, facts in the notes from general knowledge, not checked in the permitted aids: Yima as the later Jamshid and the Indian Yama; Armaiti's care of the earth.
+- 2027-01-02 · videvdad-02-2, § 29 (p. 12, left column, last line): after `vītərətōtanuš` the print has one large round dot by itself, not Geldner's normal stop of three. Decided meanwhile: written as a stop, because
+  the sense breaks there; if it is only a flaw in the type, taking it out changes no word.
+- 2027-01-02 · videvdad-02-2, §§ 25 and 30: the dot in `aiβi.xṣ̌ōiθne` and `aṇtarə.naēmāt̰` is added from the narrow gap only. §§ 33 and 38 (videvdad-02-3) have the same words: write them the same way there.

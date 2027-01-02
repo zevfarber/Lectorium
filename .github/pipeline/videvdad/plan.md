@@ -6,7 +6,7 @@
 |---|---|---|---|
 | videvdad-01 | The good lands and their plagues | Vd. 1.1–20 | published |
 | videvdad-02-1 | Yima makes the earth wider | Vd. 2.1–19 | published |
-| videvdad-02-2 |  | Vd. 2.20–31 | todo |
+| videvdad-02-2 | The great winter foretold, and the enclosure | Vd. 2.20–31 | established |
 | videvdad-02-3 |  | Vd. 2.32–43 | todo |
 | videvdad-03-1 |  | Vd. 3.1–16 | todo |
 | videvdad-03-2 |  | Vd. 3.17–31 | todo |

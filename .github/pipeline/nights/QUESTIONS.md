@@ -8113,3 +8113,10 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - **Readings chosen where another is possible:** المعطشة as al-muʿṭisha, 'thirst-giving'; مرسينة as Marsīna; P2178L18–19 الملك as al-mulk, 'the kingship', not al-malik.
 - One reviewer read the whole night; its one required and four optional corrections were applied. The page images were not opened again, and no dictionary was opened: the remarks on marsīn, sāsa and the spelling of ḥayāt are from general knowledge.
 - Nothing falls under §0a. No advisory. Nothing waits on the owner.
+
+## Night 750 (P2179L04–P2181L09, published 2027-01-02, unattended)
+- **No misprints.**
+- **Kept as printed, with a note:** P2179L09 عطشانا with -an; P2179L11 وليالي; P2179L14 فرأي; P2179L17 ثم أنه with the hamza above; P2180L03 درهما in the accusative; P2181L04 التي of people; P2181L06 تكذبي without its final n. Without a note: P2180L12 رأي (spelling habit).
+- **Readings chosen where another is possible:** P2180L12 وقد رأي taken with the king as subject, though the servant is possible (noted); P2180L17 فبهت as buhita rather than bahita; P2181L04 وزوجك as genitive, 'and your husband', joined to those before whom she need not veil.
+- One reviewer read the Arabic before the draft; its one required and all eight optional corrections were applied, two of them to move the English away from a possible echo of an older translation (from the reviewer's memory; none was opened). The page images were not opened again, and no dictionary was opened: the remarks on tafarraja, on ʿajam and on the eunuchs are from general knowledge.
+- Nothing falls under §0a. No advisory. Nothing waits on the owner.

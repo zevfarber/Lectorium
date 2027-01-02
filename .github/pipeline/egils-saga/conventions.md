@@ -270,6 +270,11 @@ Egill's verses are the heart of the book. Give them time: prose order, kennings,
 | Járnbarði (Jarl Eiríkr's ship) | the Járnbarði (not translated; note: járn “iron” + barði, a kind of ship) |
 | Eiríkr jarl Hákonarson | Jarl Eiríkr (note: son of Jarl Hákon the Mighty; not Eiríkr Blood-Axe) |
 | Hallr Guðmundarson | Hallr Guðmundarson (note: son of Kjartan's sister Þuríðr; as in Laxdæla saga) |
+| Viþrer (in verse) | `l` Viðrir; `i` Odin |
+| Gjalp, Hake, Freke (in verse) | `l` Gjálp, Haki, Freki; `i` the giantess, the sea-king, the wolf |
+| Nare | Nari (note: Loki's son; his sister is Hel) |
+| Fróþe (in gold kennings) | Fróði (note: a king of Denmark, not Bergǫnundr's companion) |
+| Hǫfuðlausn | Hǫfuðlausn (note: “head-ransom”) |
 
 Place names stand in the Norse nominative in `l` and `i` (Firðafylki, Gaular, Mœrr, Norðmœrr, Sunnmœrr, Raumsdalr, Naumudalr, Þrándheimr, Vík).
 
@@ -785,3 +790,8 @@ Place names stand in the Norse nominative in `l` and `i` (Firðafylki, Gaular, M
 | haugaeldr | mound-fire | mound-fire (note) |
 | leiða í lǫg | lead into law | make law |
 | kirkjugarðr | churchyard(-wall) | churchyard (wall) |
+| orþstírr | word-fame | fame |
+| hróþr, mærþ | praise(-poem) | (poem of) praise |
+| Óþens mjǫþr | Odin's mead | Odin's mead, my poem |
+| Orþstír of gat / Eirekr at þat (refrain) | Word-fame got / Eiríkr at that | Eiríkr / won fame by that |
+| Bauþ ulfom hræ / Eirekr of sæ (refrain) | Offered to-wolves corpses / Eiríkr over the-sea | Eiríkr offered the wolves / corpses out at sea |

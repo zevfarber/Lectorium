@@ -8037,3 +8037,10 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - **Still a little unsure, left as both readers had it:** P2162L15 بعَنْبَرٍ (the marks stand to the right of their letters); P2164L12 شهرزاد as one word (narrow gap; P2169L12 has two words); P2165L16 ازوّجه (the shadda stands between ز and و).
 - **Kept as printed, for the publishing runs to judge:** P2162L08 يزيادة (sense بزيادة); P2162L15 لُؤْلُوءٍ; P2162L16 اَذَا (sense اِذَا); P2163L06 ترجلّ; P2163L21 لدلك (sense كذلك or لذلك); P2164L18 ياسم (sense باسم); P2165L03 سنه; P2166L16 عضن (sense غضن); P2168L08 البين (sense البيتين); P2168L09 مُجْيرِي; P2169L02 اتي (sense اني); علي for على at P2163L13, P2164L05, P2164L20 and P2165L04.
 - Running heads are not transcribed. Nothing waits on the owner.
+
+## Night 742 (P2159L11–P2161L21, published 2027-01-02, extra run, unattended)
+- **Corrected (1, in `emend.json`):** P2160L19 نأيتك → نأتيك (two letters exchanged).
+- **Kept as printed:** P2161L06 شَفِيْتُ, P2161L07 الْفَضْلَ and لِلَمُتَقَدِّمِ (odd printed vowels in verse, all in the note); P2161L09 قليل where قليلا is expected.
+- **Readings chosen where another is possible:** the child's name is pointed as a construct, بَدْرَ بَاسِمٍ (Badr Bāsim in English); later nights should keep it. P2160L14 قدر as accusative; P2161L16 ربينا as passive, 'we were brought up'. P2160L14 قصبة من الجواهر is an unclear picture, and its note says so.
+- One reviewer read the whole night; all required and optional corrections were applied. The page images were not opened again.
+- Nothing falls under §0a. No advisory. Nothing waits on the owner.

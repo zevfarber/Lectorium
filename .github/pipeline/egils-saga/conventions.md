@@ -282,6 +282,13 @@ Egill's verses are the heart of the book. Give them time: prose order, kennings,
 | Gautar (Gauta spjalle) | `l` the Gautar's friend; `i` Odin, the friend of men |
 | Goþheimr; Jǫtonheimar | `l` God-home, Jǫtunheimar; `i` the home of the gods, the land of the giants |
 | Hel, hel | Hel the person; small hel is “death” in `i` |
+| Arinbjarnarkviða | Arinbjarnarkviða (not translated; introduction: “the lay of Arinbjǫrn”) |
+| Arenbjǫrn (in verse) | Arinbjǫrn |
+| Yggr (in verse) | `l` Yggr; `i` Odin |
+| Grjótbjǫrn (in verse) | `l` Stone-Bear; `i` Grjótbjǫrn, “Stone-Bear” (note: = Arinbjǫrn, “Hearth-Bear”) |
+| Hróaldr (Arinbjǫrn's grandfather); Véþormr | as in the Norse (note: Véþormr is an unknown friend of Arinbjǫrn) |
+| Draupnir; Rǫkkvi (in verse) | Draupnir, Rǫkkvi (notes: Odin's ring; a sea-king) |
+| Hǫfoþlausn (in verse) | `l` Head-Ransom; `i` Hǫfuðlausn |
 
 Place names stand in the Norse nominative in `l` and `i` (Firðafylki, Gaular, Mœrr, Norðmœrr, Sunnmœrr, Raumsdalr, Naumudalr, Þrándheimr, Vík).
 
@@ -809,3 +816,12 @@ Place names stand in the Norse nominative in `l` and `i` (Firðafylki, Gaular, M
 | bǫlva bœtr | of-harms amends | amends for my misfortunes |
 | goþjaþarr | the-gods'-chief | chief of the gods |
 | a line that cannot be understood | (? guess at the words ?) | [one line is not understood], with the reason in the note |
+| ýgshjalmr | terror-helm | helmet of terror |
+| djarfhǫttr | bold-hat | hat of boldness |
+| Yggjar / Viþors full | Yggr's / Viþorr's cup | Odin's cup, my verse; poetry |
+| hattar staup | the hat's lump | the lump that carries a hat, my head |
+| ómonlokarr | voice-plane | my tongue, the plane of the voice |
+| vindker | wind-vessel | vessel of the winds |
+| málþjónn | speech-servant | my tongue, the servant of speech |
+| lofkǫstr | praise-pile | pile of praise (note: the editor has “mound”) |
+| bragar tún | poetry's home-field | the home field of poetry |

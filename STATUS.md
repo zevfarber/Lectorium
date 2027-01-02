@@ -4,13 +4,13 @@ Provisional flag line: a clip is flagged when more than 15% of its letters (Chin
 
 | Language | Group | Texts | Clips | Checked | Flagged | Texts finished | …with no flag |
 |---|---|---|---|---|---|---|---|
-| Arabic | listened, no-audio | 796 | 23676 | 23676 | 95 | 424 | 349 |
+| Arabic | listened, no-audio | 802 | 23676 | 23676 | 95 | 424 | 349 |
 | Ancient Greek | no-audio, phoneme | 692 | 17564 | 0 | 0 | 0 | 0 |
 | German | listened | 221 | 12723 | 12723 | 1121 | 221 | 164 |
 | Latin | no-audio, phoneme | 253 | 10537 | 0 | 0 | 0 | 0 |
-| Sanskrit | listened, no-audio | 634 | 7888 | 7888 | 2744 | 206 | 0 |
+| Sanskrit | listened, no-audio | 637 | 8119 | 8119 | 2744 | 211 | 0 |
 | Hebrew | listened, no-audio | 412 | 3918 | 3918 | 503 | 376 | 214 |
-| Russian | listened, no-audio | 295 | 3450 | 3450 | 57 | 72 | 41 |
+| Russian | listened, no-audio | 302 | 3450 | 3450 | 57 | 72 | 41 |
 | Ge'ez (Classical Ethiopic) | no-listener | 87 | 2458 | 0 | 0 | 0 | 0 |
 | Classical Chinese | listened | 135 | 2315 | 2315 | 23 | 135 | 118 |
 | Old Spanish | no-listener | 51 | 1513 | 0 | 0 | 0 | 0 |
@@ -20,7 +20,7 @@ Provisional flag line: a clip is flagged when more than 15% of its letters (Chin
 | Korean | listened | 17 | 757 | 757 | 41 | 17 | 1 |
 | Old Persian | no-listener | 23 | 246 | 0 | 0 | 0 | 0 |
 | Old East Slavic | listened | 11 | 177 | 177 | 6 | 11 | 6 |
-| Old Norse | no-audio, no-listener | 406 | 164 | 0 | 0 | 0 | 0 |
+| Old Norse | no-audio, no-listener | 410 | 164 | 0 | 0 | 0 | 0 |
 | Luwian | no-listener | 4 | 76 | 0 | 0 | 0 | 0 |
 | Middle Egyptian | no-audio, no-listener | 58 | 42 | 0 | 0 | 0 | 0 |
 | Ugaritic | no-listener | 1 | 25 | 0 | 0 | 0 | 0 |

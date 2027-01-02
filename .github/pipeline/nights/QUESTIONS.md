@@ -8077,3 +8077,10 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - **Kept as printed, for the publishing runs to judge:** P2172L04 جتى (حتى); P2172L10 حتي; P2174L16 فوقغت (فوقعت); P2176L04 والاربعرن (والاربعون); P2176L11 قانا (فانا); P2176L13 فرق (فوق); P2176L19 تفلت is as printed; P2177L01 وجليه (رجليه); P2177L14 بذر (بدر); P2177L21 خلقه (خلفه).
 - **The index:** the label of Night 749 is misprinted, so `tools/nights_index.py` could not read its number. That one spelling was added to its list, as was done for earlier misprinted labels; the check itself is unchanged.
 - Running heads are not transcribed. Nothing waits on the owner.
+
+## Night 746 (P2169L13–P2171L16, published 2027-01-02, unattended)
+- **Corrected (1, in `emend.json`):** P2170L09 مكسووين → مكسورين.
+- **Kept as printed, with a note:** P2170L09 the n of مكسورين before الخاطر; P2170L12 يموت after ان لم; P2171L03 حملهما لغلمانه with li-.
+- **Readings chosen where another is possible:** P2170L07 اكفاء as accusative after mā; P2170L22 تغلظ as taghluẓa (form I) rather than tughliẓa; P2171L08 حتى انك as ḥattā innaka.
+- One reviewer read the whole night; all three required and four optional corrections were applied. The page images were not opened again, and no dictionary was opened.
+- Nothing falls under §0a. No advisory. Nothing waits on the owner.

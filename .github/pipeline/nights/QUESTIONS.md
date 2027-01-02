@@ -8044,3 +8044,10 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - **Readings chosen where another is possible:** the child's name is pointed as a construct, بَدْرَ بَاسِمٍ (Badr Bāsim in English); later nights should keep it. P2160L14 قدر as accusative; P2161L16 ربينا as passive, 'we were brought up'. P2160L14 قصبة من الجواهر is an unclear picture, and its note says so.
 - One reviewer read the whole night; all required and optional corrections were applied. The page images were not opened again.
 - Nothing falls under §0a. No advisory. Nothing waits on the owner.
+
+## Night 743 (P2162L01–P2164L13, published 2027-01-02, unattended)
+- **Corrected (2, in `emend.json`):** P2162L08 يزيادة → بزيادة; P2163L21 لدلك → كذلك. Also P2163L06 ترجلّ: the shadda stands one letter late and is set right in the pointing, with a note (no letter changes, so no `emend.json` entry).
+- **Kept as printed, with a note:** the end of the verse line P2162L18, فَزَالَ فِيْهِ يَحْتَرِ, probably damaged; the translation is a guess, and the note offers fa-zāda fīhi taḥayyurī as a conjecture. P2164L10 وهم فى الملك, perhaps the end of وعزوهم set a second time at the turn of the line; read al-mulk as it stands. The odd vowels of the first poem (سِبْجِ, اَذَا, الْحُدُقِ), and علي for على twice.
+- **Reading chosen where another is possible:** سرير الملك (P2163L10, L13) as al-malik, 'the king's throne'; al-mulk, 'the throne of the kingdom', is as good and perhaps more usual. The first note gives both.
+- One reviewer read the Arabic before the draft; both its required corrections were applied, without its remark that the damaged verse is a syllable short, since the line can be scanned in full. The page images were not opened again, and no dictionary was opened.
+- Nothing falls under §0a. No advisory. Nothing waits on the owner.

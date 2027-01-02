@@ -8091,3 +8091,10 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - **Readings chosen where another is possible:** كفؤ as kufuʾ rather than kufʾ; P2172L17 اكثر as accusative, joined to kufuʾan; P2173L21 مجردة as accusative of state; P2172L13 حتى انك as ḥattā innaka, as in Night 746.
 - One reviewer read the Arabic before the draft; both its required corrections and all six optional ones were applied. The page images were not opened again, and no dictionary was opened: the remarks on kufuʾ and on ʿilq are from general knowledge and the shared glossary.
 - Nothing falls under §0a. No advisory. Nothing waits on the owner.
+
+## Night 748 (P2174L03–P2176L03, published 2027-01-02, extra run, unattended)
+- **Corrected (1, in `emend.json`):** P2174L16 فوقغت → فوقعت.
+- **Kept as printed, with a note:** P2174L19 حذري, read as 'my guess' (the sense of حزري) and pointed ḥadharī, a choice; P2174L07 هؤلاء with a dual noun; P2175L07 هربت في; P2175L23 عليه فيه, one preposition too many.
+- **Readings chosen where another is possible:** P2175L20 اسر and قتل as passives; P2174L22 الملكة جوهرة as accusative after تكن.
+- One reviewer read the whole night; its one required and four optional corrections were applied. The page images were not opened again, and no dictionary was opened; the Qurʾān references (6:102, 59:24) are from memory.
+- Nothing falls under §0a. No advisory. Nothing waits on the owner.

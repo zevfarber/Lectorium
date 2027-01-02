@@ -8098,3 +8098,11 @@ Pass agents for pp. 495-498 (four of eight pass-1/pass-2 reports) did not open t
 - **Readings chosen where another is possible:** P2175L20 اسر and قتل as passives; P2174L22 الملكة جوهرة as accusative after تكن.
 - One reviewer read the whole night; its one required and four optional corrections were applied. The page images were not opened again, and no dictionary was opened; the Qurʾān references (6:102, 59:24) are from memory.
 - Nothing falls under §0a. No advisory. Nothing waits on the owner.
+
+## PDF 2200–2207 (pp. 2178–2185, vol. 3 pp. 569–576, archived 2027-01-02, extra run, unattended)
+- **Two readings, one helper per page for each, neither seeing the other.** Before the comparison a program wrote the small stroke in a final ى as plain ى and شئ with a dotted ي as شيء in both readings, as in the earlier archives. It then found 11 differences. Both readers start from the same machine draft, so a third helper settled the differences and read every line of the agreed text against the page bands. Only our own scan was used.
+- **Corrected in agreed text (2, both medium):** P2179L14 فرأي (dots fused under the bowl, as in رأي P2180L12); P2185L15 اين (sense ابن; the blob under the tooth is two dots wide, with a separate grey smudge below). The run looked at enlargements of both and agrees.
+- **Other medium verdicts:** P2181L06 تمزحين and P2181L15 بماجرى (word spacing); P2181L09 شهر زاد (spacing); P2183L09 اللوح (the second one; only a hairline speck in the bowl); P2185L18 الشيح (only a hairline trace where the dot of خ would stand). No low verdicts.
+- **Least certain word:** P2183L16 اللوج. Its dot is clear but much smaller than a normal one, and may be a speck in اللوح. Kept as both readers had it.
+- **Kept as printed, for the publishing runs to judge:** P2179L14 فرأي and P2180L12 رأي (رأى); P2181L13 and P2185L15 اين (ابن); P2182L04 محي; P2182L09 ارزاتهم (ارزاقهم); P2182L18 اناحي (انا حي); P2183L16 اللوج (اللوح); P2183L21 وضار (وصار); P2185L18 الشيح (الشيخ); P2185L20 تسؤني.
+- Word spacing follows the print only roughly where the type is loosely set. Running heads, including the two-line one on PDF 2205, are not transcribed. No retrain of the draft model was attempted. Nothing waits on the owner.
